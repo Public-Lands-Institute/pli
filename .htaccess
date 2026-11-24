@@ -11,6 +11,10 @@ Options -Indexes
 </IfModule>
 
 AddType application/octet-stream .RAF .NEF .raf .nef .xmp .XMP
+# Open-data site index (data/pli-sites.*)
+AddType application/geo+json .geojson
+AddType text/csv .csv
+AddCharset utf-8 .geojson .csv
 
 # Retired pages
 # yellow-springs.html was an early combined Clifton Gorge / Glen Helen record,

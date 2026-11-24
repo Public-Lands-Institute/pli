@@ -23,6 +23,9 @@ Outputs:
                         entries in submissions/suggestions.json
   data/suggestions-map.js  SUGGESTIONS geojson (public fields only), loaded by
                         index.html and prospective.html with a ?v= content hash
+  use.html              site-wide reuse terms (counts line from site_counts())
+  data/pli-sites.geojson, data/pli-sites.csv
+                        open-data site index, CC0, same sources as the map
   sitemap.xml           lastmod = each source file's actual last-modified date
   data/nations.geojson  per-(site, nation or culture) points for the map's native
                         layer, derived from sites_meta.json on every mapjs build
@@ -36,14 +39,17 @@ sites-map.js version string into index.html).
 Ends by running tools/validate_pli.py; exits nonzero if validation fails.
 """
 
+import csv
 import datetime
 import hashlib
+import io
 import json
 import os
 import re
 import subprocess
 import sys
 from collections import defaultdict
+from urllib.parse import quote
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 os.chdir(ROOT)
@@ -326,27 +332,42 @@ COPYRIGHT_NOTICE = 'No rights reserved (CC0 1.0)'
 # Address shown in the "Use this image" block for reports of where an image was
 # used. Empty: the block points to the Contribute page instead.
 USE_REPORT_EMAIL = 'contact@publiclandsinstitute.net'
+# Address for requests for a specific frame at a specific size, shown on
+# use.html. Empty: that sentence is left off the page (build prints a notice).
+FRAME_REQUEST_EMAIL = ''
 
 
-def image_alt(site, agency, caption_index):
-    """Plain descriptive alt text: site, state, agency, caption number."""
+def image_alt(site, agency, caption_index, date=''):
+    """Plain descriptive alt text: site, state, capture month, caption number,
+    agency."""
     state = STATE_NAMES.get(site['state'], site['state'])
-    alt = f'Photograph {caption_index}, {site["name"]}, {state}'
+    alt = f'{site["name"]}, {state}: photograph {caption_index}'
+    when = format_obs_date(date[:7]) if date else ''
+    if when:
+        alt += f', {when}'
     if agency:
         alt += f', managed by {agency}'
     return alt
 
 
 def image_object(site, agency, img, total, license_page):
+    """Description leads with the place and capture month, then the site's
+    one-sentence summary (the record's own words), so image search has the
+    place and its central fact rather than only a caption number."""
     state = STATE_NAMES.get(site['state'], site['state'])
-    desc = f'Photograph {img["caption_index"]} of {total}, {site["name"]}, {state}.'
-    if agency:
+    when = format_obs_date(img['date'][:7]) if img.get('date') else ''
+    desc = f'{site["name"]}, {state}'
+    desc += f', photographed {when}.' if when else '.'
+    summary = (site.get('summary') or '').strip()
+    if summary:
+        desc += ' ' + summary
+    elif agency:
         desc += f' Managed by {agency}.'
-    desc += ' Public Lands Institute photographic index.'
+    desc += f' Photograph {img["caption_index"]} of {total} in the Public Lands Institute photographic index.'
     obj = {
         '@type': 'ImageObject',
         'contentUrl': f'{SITE_URL}/{img["jpg"]}',
-        'name': f'{site["name"]} {img["caption_index"]}',
+        'name': f'{site["name"]}, {state}: photograph {img["caption_index"]}',
         'description': desc,
         'license': CC0_URL,
         'acquireLicensePage': license_page,
@@ -356,6 +377,11 @@ def image_object(site, agency, img, total, license_page):
     }
     if img.get('date'):
         obj['dateCreated'] = img['date']
+    place = {'@type': 'Place', 'name': f'{site["name"]}, {state}'}
+    if site.get('lat') is not None and site.get('lng') is not None:
+        place['geo'] = {'@type': 'GeoCoordinates',
+                        'latitude': site['lat'], 'longitude': site['lng']}
+    obj['contentLocation'] = place
     return obj
 
 
@@ -610,6 +636,7 @@ def make_use_block(slug, observations):
   <p>These photographs are in the public domain (CC0 1.0). No permission is required. No credit is required.</p>
   <p>Optional credit line: Public Lands Institute, <a href="{page_url}">{page_url[len("https://"):]}</a></p>
   <p>To tell PLI where an image was used, {report}.</p>
+  <p>Full-resolution and raw files, credit, and reuse: <a href="../use.html">Using these images</a>.</p>
   <ul class="use-list">
 {rows}  </ul>
 </section>
@@ -695,6 +722,7 @@ def make_site_page(site, all_sites, photos, meta=None):
     slug  = site['slug']
     name  = site['name']
     state = site['state']
+    state_name = STATE_NAMES.get(state, state)
     agency = (meta or {}).get(slug, {}).get('agency', '')
     observations = observations_for_site(site, photos.get(slug, []))
     page_url = f'{SITE_URL}/sites/{slug}.html'
@@ -764,7 +792,7 @@ def make_site_page(site, all_sites, photos, meta=None):
             commons_attr = f' data-commons="{img["commons_page"]}"' if img['commons_page'] else ''
             raw_attr = f' data-raw="{img["raw"]}"' if img['raw'] else ''
             xmp_attr = f' data-xmp="{img["xmp"]}"' if img['xmp'] else ''
-            alt = esc(image_alt(site, agency, img['caption_index']))
+            alt = esc(image_alt(site, agency, img['caption_index'], img['date']))
             images_html += f'''    <figure class="ph"{tif_attr}{commons_attr}{raw_attr}{xmp_attr}>
       <a href="../{img["jpg"]}" download title="{caption}">
         <img src="../{img["jpg"]}" alt="{alt}" loading="lazy"/>
@@ -787,11 +815,11 @@ def make_site_page(site, all_sites, photos, meta=None):
   gtag('config', 'G-TMR79M95R4');
 </script>
 <meta charset="utf-8"/>
-<title>{name} · Public Lands Institute</title>
+<title>{name}, {state_name} · Public Lands Institute</title>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <meta content="index, follow" name="robots"/>
 <meta content="{meta_desc}" name="description"/>
-<meta property="og:title" content="{name} · Public Lands Institute"/>
+<meta property="og:title" content="{name}, {state_name} · Public Lands Institute"/>
 <meta property="og:description" content="{meta_desc}"/>
 <meta property="og:type" content="website"/>
 <meta property="og:url" content="https://publiclandsinstitute.net/sites/{slug}.html"/>
@@ -1005,7 +1033,7 @@ def make_site_page(site, all_sites, photos, meta=None):
 <footer>
   <span>Public Lands Institute · ongoing project</span>
   <span>CC0 Public Domain</span>
-  <span><a href="../prospective.html">Prospective sites</a> · <a href="../contribute.html">Contribute</a></span>
+  <span><a href="../prospective.html">Prospective sites</a> · <a href="../contribute.html">Contribute</a> · <a href="../use.html">Use</a></span>
 </footer>
 </div>
 <script src="{lightbox_src('../')}"></script>
@@ -1058,7 +1086,7 @@ def make_gallery_page(all_sites, photos, meta=None):
         for e in g['imgs']:
             img = e['img']
             caption = f'{name} {img["caption_index"]}'
-            alt = esc(image_alt(site, agency, img['caption_index']))
+            alt = esc(image_alt(site, agency, img['caption_index'], img['date']))
             obj = image_object(site, agency, img, n_site, f'{SITE_URL}/sites/{slug}.html#use')
             obj['thumbnailUrl'] = f'{SITE_URL}/{e["thumb"]}'
             ld_objects.append(obj)
@@ -1162,7 +1190,7 @@ def make_gallery_page(all_sites, photos, meta=None):
 <footer>
   <span>Public Lands Institute · ongoing project</span>
   <span>CC0 Public Domain</span>
-  <span><a href="prospective.html">Prospective sites</a> · <a href="contribute.html">Contribute</a></span>
+  <span><a href="prospective.html">Prospective sites</a> · <a href="contribute.html">Contribute</a> · <a href="use.html">Use</a></span>
 </footer>
 </div>
 <script>
@@ -1265,6 +1293,8 @@ def make_archive_page(all_sites, photos):
     margin-bottom: 20px;
     max-width: 640px;
   }}
+  .archive-intro a {{ color: var(--fg); border-bottom: 1px solid var(--border); }}
+  .archive-intro a:hover {{ text-decoration: none; border-bottom-color: var(--fg); }}
   .archive-search {{
     width: 100%;
     max-width: 320px;
@@ -1344,13 +1374,14 @@ def make_archive_page(all_sites, photos):
 </header>
 <div class="divider"></div>
 <p class="archive-intro">All photographs are dedicated to the Public Domain under the Creative Commons CC0 license. Full-resolution TIFFs and RAW files are available for download below.</p>
+<p class="archive-intro">The site index is also open data, CC0: <a href="{OPEN_DATA_GEOJSON}">GeoJSON</a> · <a href="{OPEN_DATA_CSV}">CSV</a>, with each site's agency, acreage, page, and Commons and Internet Archive links.</p>
 <input id="archive-search" class="archive-search" type="text" placeholder="Filter by site or state" autocomplete="off" spellcheck="false">
 <p id="archive-noresults" class="archive-noresults">No sites match your search.</p>
 {rows}
 <footer>
   <span>Public Lands Institute · ongoing project</span>
   <span>CC0 Public Domain</span>
-  <span><a href="prospective.html">Prospective sites</a> · <a href="contribute.html">Contribute</a></span>
+  <span><a href="prospective.html">Prospective sites</a> · <a href="contribute.html">Contribute</a> · <a href="use.html">Use</a></span>
 </footer>
 </div>
 <script>
@@ -1418,6 +1449,214 @@ def update_support_counts(all_sites, photos):
     return new_html != html
 
 
+# ── use.html ───────────────────────────────────────────────────────────────────
+
+COMMONS_CATEGORY_URL = 'https://commons.wikimedia.org/wiki/Category:Public_Lands_Institute'
+IA_SEARCH_URL = 'https://archive.org/search?query=creator%3A%22Public+Lands+Institute%22'
+OPEN_DATA_GEOJSON = 'data/pli-sites.geojson'
+OPEN_DATA_CSV = 'data/pli-sites.csv'
+
+
+def open_data_dataset(all_sites, photos):
+    """schema.org Dataset for the open site index, for Google Dataset Search.
+    No dateModified: it would change the page on every build."""
+    c = site_counts(all_sites, photos)
+    return {
+        '@type': 'Dataset',
+        'name': 'Public Lands Institute site index',
+        'description': (f'Open index of the {c["sites"]} public land sites in the Public Lands '
+                        f'Institute photographic index, across {c["states"]} US states: one record '
+                        'per site with its name, state, managing agency, agency type, acreage, '
+                        'coordinates, number of photographs, site page, and links to the '
+                        'public domain image files on Wikimedia Commons and the Internet Archive.'),
+        'url': f'{SITE_URL}/use.html',
+        'license': CC0_URL,
+        'isAccessibleForFree': True,
+        'creator': {'@type': 'Organization', 'name': CREDIT_TEXT, 'url': f'{SITE_URL}/'},
+        'keywords': ['public lands', 'protected areas', 'national parks', 'state parks',
+                     'nature preserves', 'wildlife refuges', 'land management agencies',
+                     'photography', 'United States'],
+        'spatialCoverage': {'@type': 'Place', 'name': 'United States'},
+        'distribution': [
+            {'@type': 'DataDownload', 'encodingFormat': 'application/geo+json',
+             'contentUrl': f'{SITE_URL}/{OPEN_DATA_GEOJSON}'},
+            {'@type': 'DataDownload', 'encodingFormat': 'text/csv',
+             'contentUrl': f'{SITE_URL}/{OPEN_DATA_CSV}'},
+        ],
+    }
+
+
+def make_use_page(all_sites, photos):
+    """Site-wide reuse terms. The counts line comes from counts_line(), the
+    same figures as contribute.html."""
+    counts = counts_line(all_sites, photos)
+    frame = ''
+    if FRAME_REQUEST_EMAIL:
+        frame = (f' For a specific frame at a specific size, write to '
+                 f'<a href="mailto:{FRAME_REQUEST_EMAIL}">{FRAME_REQUEST_EMAIL}</a>.')
+    note = (f'<a href="mailto:{USE_REPORT_EMAIL}?subject=Where%20a%20PLI%20image%20was%20used">a note saying where</a>'
+            if USE_REPORT_EMAIL else 'a note saying where')
+    desc = ('Every Public Lands Institute photograph is in the public domain under CC0 1.0: '
+            'reuse terms, credit, and where to download full-resolution TIFFs and raw files.')
+    return f'''<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-TMR79M95R4"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){{dataLayer.push(arguments);}}
+  gtag('js', new Date());
+  gtag('config', 'G-TMR79M95R4');
+</script>
+<meta charset="utf-8"/>
+<title>Using these images · Public Lands Institute</title>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="index, follow" name="robots"/>
+<meta content="{desc}" name="description"/>
+<meta property="og:title" content="Using these images · Public Lands Institute"/>
+<meta property="og:description" content="{desc}"/>
+<meta property="og:type" content="website"/>
+<meta property="og:url" content="{SITE_URL}/use.html"/>
+<meta property="og:site_name" content="Public Lands Institute"/>
+<meta property="og:image" content="{SITE_URL}/img/cards/site.jpg"/>
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="630"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<link href="{SITE_URL}/use.html" rel="canonical"/>
+{json_ld([open_data_dataset(all_sites, photos)])}
+<link href="/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="/favicon-16.png" rel="icon" sizes="16x16" type="image/png"/>
+<link href="/apple-touch-icon.png" rel="apple-touch-icon"/>
+{FONT_LINKS}
+<style>
+{SHARED_CSS}
+  .about-body {{ max-width: 760px; }}
+  .about-body h2 {{
+    font-size: 11px; font-weight: 500; text-transform: uppercase;
+    letter-spacing: 0.18em; color: var(--muted); margin: 36px 0 10px 0;
+  }}
+  .about-body h2:first-of-type {{ margin-top: 0; }}
+  .about-body p {{ font-size: 14px; line-height: 1.7; margin-bottom: 14px; }}
+  .about-body a {{ border-bottom: 1px solid var(--border); }}
+  .about-body a:hover {{ text-decoration: none; border-bottom-color: var(--fg); }}
+  .support-counts {{ font-size: 13px; color: var(--muted); margin-bottom: 14px; }}
+</style>
+</head>
+<body>
+<div class="page">
+<h1 class="sr-only">Using these images</h1>
+<header>
+  <div class="logotype"><a href="index.html">Public Lands Institute</a></div>
+  <nav class="header-nav">
+    <a href="index.html">Map</a>
+    <a href="photographs.html">Images</a>
+    <a href="archive.html">Archive</a>
+    <a href="glossary.html">Glossary</a>
+    <a href="about.html">About</a>
+    <a href="contribute.html">Contribute</a>
+  </nav>
+</header>
+<div class="divider"></div>
+<div class="about-body">
+  <p class="support-counts">{counts}</p>
+
+  <h2>Using these images</h2>
+  <p>Every photograph in the Public Lands Institute is released into the public domain under <a href="{CC0_URL}" target="_blank" rel="noopener">CC0 1.0</a>. You may copy, crop, print, publish and adapt them for any purpose, commercial or not, without asking permission or paying a fee. Credit is not required. If you would like to credit the work, use: Jordan Tate / Public Lands Institute.</p>
+  <p>Full-resolution TIFFs for every image are on <a href="{COMMONS_CATEGORY_URL}" target="_blank" rel="noopener">Wikimedia Commons</a>, and the original raw camera files, which are in color, are on the <a href="{IA_SEARCH_URL}" target="_blank" rel="noopener">Internet Archive</a> with their XMP sidecars. Both are linked from each photograph's entry on its site page and in the <a href="archive.html">archive</a>.{frame}</p>
+  <p>Park friends groups, conservation organizations, journalists, teachers and Wikipedia editors use PLI images. If you publish one, {note} helps the project track its reach.</p>
+
+  <h2>Open data</h2>
+  <p>The site index is published as open data under CC0: <a href="{OPEN_DATA_GEOJSON}">GeoJSON</a> and <a href="{OPEN_DATA_CSV}">CSV</a>, one row per site with its agency, acreage, page, and Commons and Internet Archive links.</p>
+</div>
+<footer>
+  <span>Public Lands Institute · ongoing project</span>
+  <span>CC0 Public Domain</span>
+  <span><a href="prospective.html">Prospective sites</a> · <a href="contribute.html">Contribute</a> · <a href="use.html">Use</a></span>
+</footer>
+</div>
+</body>
+</html>'''
+
+
+# ── Open data: data/pli-sites.geojson + data/pli-sites.csv ─────────────────────
+# Same source as the map (sites.json + sites_meta.json + data/photos.json).
+
+def commons_prefix_url(entries):
+    """Commons listing of a site's files: Special:PrefixIndex on the shared
+    upload-name prefix ("Public Lands Institute - <Site> - "), taken from the
+    exact logged filenames in photos.json. None until a file is uploaded."""
+    for e in entries:
+        if e.get('c') and ' - ' in (e.get('f') or ''):
+            prefix = e['f'].rsplit(' - ', 1)[0] + ' - '
+            return ('https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix='
+                    + quote(prefix.replace(' ', '_')) + '&namespace=6')
+    return None
+
+
+def ia_item_url(slug, entries):
+    """Internet Archive item page, when photos.json points RAW files at it."""
+    if any(f'archive.org/download/pli-{slug}/' in (e.get('r') or '') for e in entries):
+        return f'https://archive.org/details/pli-{slug}'
+    return None
+
+
+OPEN_DATA_FIELDS = ['name', 'slug', 'state', 'state_name', 'agency', 'agency_type',
+                    'acreage', 'latitude', 'longitude', 'photographs', 'page_url',
+                    'commons_url', 'internet_archive_url']
+
+
+def open_data_rows(all_sites, meta, photos):
+    rows = []
+    for site in all_sites:
+        slug = site['slug']
+        m = meta.get(slug, {})
+        entries = photos.get(slug, [])
+        rows.append({
+            'name': site['name'],
+            'slug': slug,
+            'state': site['state'],
+            'state_name': STATE_NAMES.get(site['state'], site['state']),
+            'agency': m.get('agency', ''),
+            'agency_type': m.get('agency_type', ''),
+            'acreage': site.get('acreage_n'),
+            'latitude': site.get('lat'),
+            'longitude': site.get('lng'),
+            'photographs': len({camera_filename(e) for e in entries}),
+            'page_url': f'{SITE_URL}/sites/{slug}.html',
+            'commons_url': commons_prefix_url(entries),
+            'internet_archive_url': ia_item_url(slug, entries),
+        })
+    return rows
+
+
+def make_open_data(all_sites, meta, photos):
+    """(geojson text, csv text) for the public site index."""
+    rows = open_data_rows(all_sites, meta, photos)
+    features = []
+    for r in rows:
+        if r['latitude'] is None or r['longitude'] is None:
+            continue
+        props = {k: v for k, v in r.items() if k not in ('latitude', 'longitude')}
+        features.append({'type': 'Feature',
+                         'geometry': {'type': 'Point', 'coordinates': [r['longitude'], r['latitude']]},
+                         'properties': props})
+    gj = {
+        'type': 'FeatureCollection',
+        'name': 'Public Lands Institute site index',
+        'license': CC0_URL,
+        'source': f'{SITE_URL}/',
+        'features': features,
+    }
+    gj_text = json.dumps(gj, ensure_ascii=False, indent=1) + '\n'
+    buf = io.StringIO()
+    w = csv.DictWriter(buf, fieldnames=OPEN_DATA_FIELDS, lineterminator='\n')
+    w.writeheader()
+    for r in rows:
+        w.writerow({k: ('' if r[k] is None else r[k]) for k in OPEN_DATA_FIELDS})
+    return gj_text, buf.getvalue()
+
+
 # ── sitemap.xml ────────────────────────────────────────────────────────────────
 
 BASE_URL = 'https://publiclandsinstitute.net'
@@ -1439,6 +1678,9 @@ def make_sitemap(all_sites, photos=None):
         (f'{BASE_URL}/glossary.html', 'glossary.html'),
         (f'{BASE_URL}/contribute.html', 'contribute.html'),
         (f'{BASE_URL}/prospective.html', 'prospective.html'),
+        (f'{BASE_URL}/use.html', 'use.html'),
+        (f'{BASE_URL}/{OPEN_DATA_GEOJSON}', OPEN_DATA_GEOJSON),
+        (f'{BASE_URL}/{OPEN_DATA_CSV}', OPEN_DATA_CSV),
     ]
     entries += [(f'{BASE_URL}/sites/{s["slug"]}.html', f'sites/{s["slug"]}.html')
                 for s in all_sites]
@@ -1749,7 +1991,7 @@ def make_suggested_page(suggestions):
 <footer>
   <span>Public Lands Institute · ongoing project</span>
   <span>CC0 Public Domain</span>
-  <span><a href="prospective.html">Prospective sites</a> · <a href="contribute.html">Contribute</a></span>
+  <span><a href="prospective.html">Prospective sites</a> · <a href="contribute.html">Contribute</a> · <a href="use.html">Use</a></span>
 </footer>
 </div>
 <script src="vendor/maplibre-gl-4.7.1/maplibre-gl.js"></script>
@@ -1830,7 +2072,7 @@ def make_suggested_page(suggestions):
 # ── Main ───────────────────────────────────────────────────────────────────────
 
 ALL_TARGETS = ['sites', 'archive', 'photographs', 'about', 'support', 'mapjs',
-               'prospective', 'sitemap']
+               'prospective', 'use', 'opendata', 'sitemap']
 
 
 def main(argv):
@@ -1873,6 +2115,16 @@ def main(argv):
             f.write(page)
         version = write_suggestions_map_js(suggestions)
         print(f'prospective.html + data/suggestions-map.js ({len(suggestions)} public, v={version})')
+    if 'use' in targets:
+        write_if_changed('use.html', make_use_page(sites, photos))
+        print('use.html')
+        if not FRAME_REQUEST_EMAIL:
+            print('  notice: FRAME_REQUEST_EMAIL is empty, so the frame-request sentence is left off use.html')
+    if 'opendata' in targets:
+        gj_text, csv_text = make_open_data(sites, meta, photos)
+        write_if_changed(OPEN_DATA_GEOJSON, gj_text)
+        write_if_changed(OPEN_DATA_CSV, csv_text)
+        print(f'{OPEN_DATA_GEOJSON} + {OPEN_DATA_CSV}')
     if 'sitemap' in targets:
         # Last so lastmod reflects the files written above
         with open('sitemap.xml', 'w') as f:

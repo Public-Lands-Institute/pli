@@ -1,0 +1,2239 @@
+{
+ "type": "FeatureCollection",
+ "name": "Public Lands Institute site index",
+ "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "source": "https://publiclandsinstitute.net/",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -83.1222,
+     38.3739
+    ]
+   },
+   "properties": {
+    "name": "Carter Caves State Resort Park",
+    "slug": "carter-caves-state-resort-park",
+    "state": "KY",
+    "state_name": "Kentucky",
+    "agency": "Kentucky Department of Parks",
+    "agency_type": "State park",
+    "acreage": 1820,
+    "photographs": 11,
+    "page_url": "https://publiclandsinstitute.net/sites/carter-caves-state-resort-park.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_Carter_Caves_State_Resort_Park_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-carter-caves-state-resort-park"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -83.4308,
+     39.0264
+    ]
+   },
+   "properties": {
+    "name": "Serpent Mound",
+    "slug": "serpent-mound",
+    "state": "OH",
+    "state_name": "Ohio",
+    "agency": "Ohio History Connection",
+    "agency_type": "State historic site",
+    "acreage": 60,
+    "photographs": 5,
+    "page_url": "https://publiclandsinstitute.net/sites/serpent-mound.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_Serpent_Mound_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-serpent-mound"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -85.6332,
+     38.4247
+    ]
+   },
+   "properties": {
+    "name": "Charlestown State Park",
+    "slug": "charlestown-state-park",
+    "state": "IN",
+    "state_name": "Indiana",
+    "agency": "Indiana Department of Natural Resources, Division of State Parks",
+    "agency_type": "State park",
+    "acreage": 4048,
+    "photographs": 5,
+    "page_url": "https://publiclandsinstitute.net/sites/charlestown-state-park.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_Charlestown_State_Park_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-charlestown-state-park"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -86.539,
+     38.2774
+    ]
+   },
+   "properties": {
+    "name": "Hemlock Cliffs",
+    "slug": "hemlock-cliffs",
+    "state": "IN",
+    "state_name": "Indiana",
+    "agency": "USDA Forest Service (Hoosier National Forest, Tell City Ranger District)",
+    "agency_type": "USFS",
+    "acreage": 1860,
+    "photographs": 5,
+    "page_url": "https://publiclandsinstitute.net/sites/hemlock-cliffs.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_Hemlock_Cliffs_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-hemlock-cliffs"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -86.5222,
+     38.623
+    ]
+   },
+   "properties": {
+    "name": "Wesley Chapel Gulf",
+    "slug": "wesley-chapel-gulf",
+    "state": "IN",
+    "state_name": "Indiana",
+    "agency": "USDA Forest Service (Hoosier National Forest, Brownstown Ranger District)",
+    "agency_type": "USFS",
+    "acreage": 188,
+    "photographs": 4,
+    "page_url": "https://publiclandsinstitute.net/sites/wesley-chapel-gulf.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_Wesley_Chapel_Gulf_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-wesley-chapel-gulf"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -86.42,
+     38.7333
+    ]
+   },
+   "properties": {
+    "name": "Spring Mill State Park",
+    "slug": "spring-mill-state-park",
+    "state": "IN",
+    "state_name": "Indiana",
+    "agency": "Indiana Department of Natural Resources, Division of State Parks",
+    "agency_type": "State park",
+    "acreage": 1358,
+    "photographs": 5,
+    "page_url": "https://publiclandsinstitute.net/sites/spring-mill-state-park.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_Spring_Mill_State_Park_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-spring-mill-state-park"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.0903,
+     39.4078
+    ]
+   },
+   "properties": {
+    "name": "Fort Ancient Earthworks and Nature Preserve",
+    "slug": "fort-ancient-earthworks",
+    "state": "OH",
+    "state_name": "Ohio",
+    "agency": "Ohio History Connection (operated by the Dayton Society of Natural History)",
+    "agency_type": "State historic site",
+    "acreage": 764,
+    "photographs": 7,
+    "page_url": "https://publiclandsinstitute.net/sites/fort-ancient-earthworks.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_Fort_Ancient_Earthworks_and_Nature_Preserve_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-fort-ancient-earthworks"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.2809,
+     39.6276
+    ]
+   },
+   "properties": {
+    "name": "Miamisburg Mound",
+    "slug": "miamisburg-mound",
+    "state": "OH",
+    "state_name": "Ohio",
+    "agency": "Ohio History Connection (maintained by the City of Miamisburg)",
+    "agency_type": "State historic site",
+    "acreage": 37,
+    "photographs": 4,
+    "page_url": "https://publiclandsinstitute.net/sites/miamisburg-mound.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_Miamisburg_Mound_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-miamisburg-mound"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.0135,
+     39.5756
+    ]
+   },
+   "properties": {
+    "name": "Spring Valley Wildlife Area",
+    "slug": "spring-valley-wildlife-area",
+    "state": "OH",
+    "state_name": "Ohio",
+    "agency": "Ohio DNR Division of Wildlife",
+    "agency_type": "State wildlife area",
+    "acreage": 842,
+    "photographs": 5,
+    "page_url": "https://publiclandsinstitute.net/sites/spring-valley-wildlife-area.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_Spring_Valley_Wildlife_Area_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-spring-valley-wildlife-area"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.0658,
+     39.8033
+    ]
+   },
+   "properties": {
+    "name": "Huffman Prairie Flying Field",
+    "slug": "huffman-prairie-flying-field",
+    "state": "OH",
+    "state_name": "Ohio",
+    "agency": "National Park Service (Dayton Aviation Heritage National Historical Park), on Wright-Patterson Air Force Base land",
+    "agency_type": "NPS",
+    "acreage": 84,
+    "photographs": 4,
+    "page_url": "https://publiclandsinstitute.net/sites/huffman-prairie-flying-field.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_Huffman_Prairie_Flying_Field_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-huffman-prairie-flying-field"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.4924,
+     39.2016
+    ]
+   },
+   "properties": {
+    "name": "Caldwell Nature Preserve",
+    "slug": "caldwell-nature-preserve",
+    "state": "OH",
+    "state_name": "Ohio",
+    "agency": "Cincinnati Parks",
+    "agency_type": "Municipal park",
+    "acreage": 123,
+    "photographs": 5,
+    "page_url": "https://publiclandsinstitute.net/sites/caldwell-nature-preserve.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_Caldwell_Nature_Preserve_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-caldwell-nature-preserve"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -88.6561,
+     37.5186
+    ]
+   },
+   "properties": {
+    "name": "Bell Smith Springs Recreation Area",
+    "slug": "bell-smith-springs",
+    "state": "IL",
+    "state_name": "Illinois",
+    "agency": "USDA Forest Service (Shawnee National Forest, Hidden Springs Ranger District)",
+    "agency_type": "USFS",
+    "acreage": 1300,
+    "photographs": 7,
+    "page_url": "https://publiclandsinstitute.net/sites/bell-smith-springs.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_Bell_Smith_Springs_Recreation_Area_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-bell-smith-springs"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -87.9333,
+     37.8167
+    ]
+   },
+   "properties": {
+    "name": "Hovey Lake Fish and Wildlife Area",
+    "slug": "hovey-lake-fish-and-wildlife-area",
+    "state": "IN",
+    "state_name": "Indiana",
+    "agency": "Indiana Department of Natural Resources, Division of Fish and Wildlife",
+    "agency_type": "State fish and wildlife area",
+    "acreage": 7404,
+    "photographs": 7,
+    "page_url": "https://publiclandsinstitute.net/sites/hovey-lake-fish-and-wildlife-area.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_Hovey_Lake_Fish_and_Wildlife_Area_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-hovey-lake-fish-and-wildlife-area"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -85.7636,
+     38.2756
+    ]
+   },
+   "properties": {
+    "name": "Falls of the Ohio State Park",
+    "slug": "falls-of-the-ohio-state-park",
+    "state": "IN",
+    "state_name": "Indiana",
+    "agency": "Indiana Department of Natural Resources, Division of State Parks",
+    "agency_type": "State park",
+    "acreage": 165,
+    "photographs": 7,
+    "page_url": "https://publiclandsinstitute.net/sites/falls-of-the-ohio-state-park.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_Falls_of_the_Ohio_State_Park_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-falls-of-the-ohio-state-park"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -88.1558,
+     37.4686
+    ]
+   },
+   "properties": {
+    "name": "Cave-in-Rock State Park",
+    "slug": "cave-in-rock-state-park",
+    "state": "IL",
+    "state_name": "Illinois",
+    "agency": "Illinois Department of Natural Resources",
+    "agency_type": "State park",
+    "acreage": 204,
+    "photographs": 7,
+    "page_url": "https://publiclandsinstitute.net/sites/cave-in-rock-state-park.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_Cave-in-Rock_State_Park_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-cave-in-rock-state-park"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -85.1542,
+     38.6706
+    ]
+   },
+   "properties": {
+    "name": "General Butler State Resort Park",
+    "slug": "general-butler-state-resort-park",
+    "state": "KY",
+    "state_name": "Kentucky",
+    "agency": "Kentucky Department of Parks",
+    "agency_type": "State park",
+    "acreage": 791,
+    "photographs": 7,
+    "page_url": "https://publiclandsinstitute.net/sites/general-butler-state-resort-park.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_General_Butler_State_Resort_Park_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-general-butler-state-resort-park"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -85.39,
+     39.005
+    ]
+   },
+   "properties": {
+    "name": "Big Oaks National Wildlife Refuge",
+    "slug": "big-oaks-national-wildlife-refuge",
+    "state": "IN",
+    "state_name": "Indiana",
+    "agency": "U.S. Fish and Wildlife Service (land owned by the U.S. Army; ~1,000-acre inholding managed by the Indiana Air National Guard)",
+    "agency_type": "USFWS",
+    "acreage": 50000,
+    "photographs": 7,
+    "page_url": "https://publiclandsinstitute.net/sites/big-oaks-national-wildlife-refuge.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_Big_Oaks_National_Wildlife_Refuge_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-big-oaks-national-wildlife-refuge"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -85.2155,
+     39.0614
+    ]
+   },
+   "properties": {
+    "name": "Versailles State Park",
+    "slug": "versailles-state-park",
+    "state": "IN",
+    "state_name": "Indiana",
+    "agency": "Indiana Department of Natural Resources, Division of State Parks",
+    "agency_type": "State park",
+    "acreage": 5988,
+    "photographs": 4,
+    "page_url": "https://publiclandsinstitute.net/sites/versailles-state-park.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_Versailles_State_Park_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-versailles-state-park"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -83.4914,
+     38.0814
+    ]
+   },
+   "properties": {
+    "name": "Cave Run Lake",
+    "slug": "cave-run-lake",
+    "state": "KY",
+    "state_name": "Kentucky",
+    "agency": "U.S. Army Corps of Engineers (Louisville District); recreation managed by USDA Forest Service (Daniel Boone National Forest, Cumberland Ranger District)",
+    "agency_type": "USACE reservoir",
+    "acreage": 8270,
+    "photographs": 6,
+    "page_url": "https://publiclandsinstitute.net/sites/cave-run-lake.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_Cave_Run_Lake_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-cave-run-lake"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -86.5111,
+     43.6786
+    ]
+   },
+   "properties": {
+    "name": "Silver Lake State Park",
+    "slug": "silver-lake-state-park",
+    "state": "MI",
+    "state_name": "Michigan",
+    "agency": "Michigan Department of Natural Resources, Parks and Recreation Division",
+    "agency_type": "State park",
+    "acreage": 2936,
+    "photographs": 9,
+    "page_url": "https://publiclandsinstitute.net/sites/silver-lake-state-park.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_Silver_Lake_State_Park_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-silver-lake-state-park"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -86.202,
+     42.7059
+    ]
+   },
+   "properties": {
+    "name": "Saugatuck Dunes State Park",
+    "slug": "saugatuck-dunes-state-park",
+    "state": "MI",
+    "state_name": "Michigan",
+    "agency": "Michigan Department of Natural Resources, Parks and Recreation Division",
+    "agency_type": "State park",
+    "acreage": 1000,
+    "photographs": 9,
+    "page_url": "https://publiclandsinstitute.net/sites/saugatuck-dunes-state-park.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_Saugatuck_Dunes_State_Park_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-saugatuck-dunes-state-park"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -86.274,
+     43.129
+    ]
+   },
+   "properties": {
+    "name": "P.J. Hoffmaster State Park",
+    "slug": "pj-hoffmaster-state-park",
+    "state": "MI",
+    "state_name": "Michigan",
+    "agency": "Michigan Department of Natural Resources, Parks and Recreation Division",
+    "agency_type": "State park",
+    "acreage": 1200,
+    "photographs": 7,
+    "page_url": "https://publiclandsinstitute.net/sites/pj-hoffmaster-state-park.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_P.J._Hoffmaster_State_Park_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-pj-hoffmaster-state-park"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -86.59,
+     41.906
+    ]
+   },
+   "properties": {
+    "name": "Warren Dunes State Park",
+    "slug": "warren-dunes-state-park",
+    "state": "MI",
+    "state_name": "Michigan",
+    "agency": "Michigan Department of Natural Resources, Parks and Recreation Division",
+    "agency_type": "State park",
+    "acreage": 1952,
+    "photographs": 6,
+    "page_url": "https://publiclandsinstitute.net/sites/warren-dunes-state-park.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_Warren_Dunes_State_Park_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-warren-dunes-state-park"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -85.3806,
+     41.3331
+    ]
+   },
+   "properties": {
+    "name": "Chain O'Lakes State Park",
+    "slug": "chain-o-lakes-state-park",
+    "state": "IN",
+    "state_name": "Indiana",
+    "agency": "Indiana DNR",
+    "agency_type": "State park",
+    "acreage": 2718,
+    "photographs": 5,
+    "page_url": "https://publiclandsinstitute.net/sites/chain-o-lakes-state-park.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_Chain_O%27Lakes_State_Park_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-chain-o-lakes-state-park"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -85.2317,
+     41.0333
+    ]
+   },
+   "properties": {
+    "name": "Eagle Marsh Nature Preserve",
+    "slug": "eagle-marsh-nature-preserve",
+    "state": "IN",
+    "state_name": "Indiana",
+    "agency": "Little River Wetlands Project (nonprofit land trust)",
+    "agency_type": "Private preserve",
+    "acreage": 831,
+    "photographs": 5,
+    "page_url": "https://publiclandsinstitute.net/sites/eagle-marsh-nature-preserve.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_Eagle_Marsh_Nature_Preserve_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-eagle-marsh-nature-preserve"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -83.5365,
+     35.6857
+    ]
+   },
+   "properties": {
+    "name": "Great Smoky Mountains National Park",
+    "slug": "great-smoky-mountains-national-park",
+    "state": "TN",
+    "state_name": "Tennessee",
+    "agency": "National Park Service",
+    "agency_type": "NPS",
+    "acreage": 522427,
+    "photographs": 8,
+    "page_url": "https://publiclandsinstitute.net/sites/great-smoky-mountains-national-park.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_Great_Smoky_Mountains_National_Park_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-great-smoky-mountains-national-park"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -83.5604,
+     35.1804
+    ]
+   },
+   "properties": {
+    "name": "Nantahala National Forest",
+    "slug": "nantahala-national-forest",
+    "state": "NC",
+    "state_name": "North Carolina",
+    "agency": "USDA Forest Service (National Forests in North Carolina)",
+    "agency_type": "USFS",
+    "acreage": 531148,
+    "photographs": 9,
+    "page_url": "https://publiclandsinstitute.net/sites/nantahala-national-forest.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_Nantahala_National_Forest_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-nantahala-national-forest"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -83.9357,
+     34.7372
+    ]
+   },
+   "properties": {
+    "name": "Blood Mountain Wilderness",
+    "slug": "blood-mountain-wilderness",
+    "state": "GA",
+    "state_name": "Georgia",
+    "agency": "USDA Forest Service (Chattahoochee-Oconee National Forests)",
+    "agency_type": "USFS",
+    "acreage": 7800,
+    "photographs": 4,
+    "page_url": "https://publiclandsinstitute.net/sites/blood-mountain-wilderness.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_Blood_Mountain_Wilderness_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-blood-mountain-wilderness"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -83.9153,
+     34.7066
+    ]
+   },
+   "properties": {
+    "name": "Chattahoochee National Forest",
+    "slug": "chattahoochee-national-forest",
+    "state": "GA",
+    "state_name": "Georgia",
+    "agency": "USDA Forest Service (Chattahoochee-Oconee National Forests)",
+    "agency_type": "USFS",
+    "acreage": 751069,
+    "photographs": 8,
+    "page_url": "https://publiclandsinstitute.net/sites/chattahoochee-national-forest.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_Chattahoochee_National_Forest_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-chattahoochee-national-forest"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -83.6022,
+     32.8382
+    ]
+   },
+   "properties": {
+    "name": "Ocmulgee Mounds National Historical Park",
+    "slug": "ocmulgee-mounds-national-historical-park",
+    "state": "GA",
+    "state_name": "Georgia",
+    "agency": "National Park Service",
+    "agency_type": "NPS",
+    "acreage": 3336,
+    "photographs": 5,
+    "page_url": "https://publiclandsinstitute.net/sites/ocmulgee-mounds-national-historical-park.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_Ocmulgee_Mounds_National_Historical_Park_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-ocmulgee-mounds-national-historical-park"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.0205,
+     33.1783
+    ]
+   },
+   "properties": {
+    "name": "High Falls State Park",
+    "slug": "high-falls-state-park",
+    "state": "GA",
+    "state_name": "Georgia",
+    "agency": "Georgia Department of Natural Resources, State Parks Division",
+    "agency_type": "State park",
+    "acreage": 1050,
+    "photographs": 6,
+    "page_url": "https://publiclandsinstitute.net/sites/high-falls-state-park.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_High_Falls_State_Park_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-high-falls-state-park"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -82.4179,
+     32.5989
+    ]
+   },
+   "properties": {
+    "name": "Ohoopee Dunes Wildlife Management Area",
+    "slug": "ohoopee-dunes-wildlife-management-area",
+    "state": "GA",
+    "state_name": "Georgia",
+    "agency": "Georgia Department of Natural Resources, Wildlife Resources Division",
+    "agency_type": "State wildlife management area",
+    "acreage": 9271,
+    "photographs": 7,
+    "page_url": "https://publiclandsinstitute.net/sites/ohoopee-dunes-wildlife-management-area.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_Ohoopee_Dunes_Wildlife_Management_Area_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-ohoopee-dunes-wildlife-management-area"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -80.7643,
+     32.2494
+    ]
+   },
+   "properties": {
+    "name": "Pinckney Island National Wildlife Refuge",
+    "slug": "pinckney-island-national-wildlife-refuge",
+    "state": "SC",
+    "state_name": "South Carolina",
+    "agency": "U.S. Fish and Wildlife Service (Savannah Coastal Refuges Complex)",
+    "agency_type": "USFWS",
+    "acreage": 4053,
+    "photographs": 6,
+    "page_url": "https://publiclandsinstitute.net/sites/pinckney-island-national-wildlife-refuge.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_Pinckney_Island_National_Wildlife_Refuge_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-pinckney-island-national-wildlife-refuge"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.2734,
+     37.7287
+    ]
+   },
+   "properties": {
+    "name": "Chisholm Creek Park",
+    "slug": "chisholm-creek-park",
+    "state": "KS",
+    "state_name": "Kansas",
+    "agency": "City of Wichita Park and Recreation (Great Plains Nature Center cooperative with USFWS and Kansas Department of Wildlife and Parks)",
+    "agency_type": "Municipal park",
+    "acreage": 282,
+    "photographs": 4,
+    "page_url": "https://publiclandsinstitute.net/sites/chisholm-creek-park.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_Chisholm_Creek_Park_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-chisholm-creek-park"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.8404,
+     37.61
+    ]
+   },
+   "properties": {
+    "name": "Lathrop State Park",
+    "slug": "lathrop-state-park",
+    "state": "CO",
+    "state_name": "Colorado",
+    "agency": "Colorado Parks and Wildlife",
+    "agency_type": "State park",
+    "acreage": 1451,
+    "photographs": 10,
+    "page_url": "https://publiclandsinstitute.net/sites/lathrop-state-park.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_Lathrop_State_Park_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-lathrop-state-park"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -108.473,
+     37.1675
+    ]
+   },
+   "properties": {
+    "name": "Mesa Verde National Park",
+    "slug": "mesa-verde-national-park",
+    "state": "CO",
+    "state_name": "Colorado",
+    "agency": "National Park Service",
+    "agency_type": "NPS",
+    "acreage": 52485,
+    "photographs": 15,
+    "page_url": "https://publiclandsinstitute.net/sites/mesa-verde-national-park.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_Mesa_Verde_National_Park_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-mesa-verde-national-park"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -109.6325,
+     37.5221
+    ]
+   },
+   "properties": {
+    "name": "Bears Ears National Monument",
+    "slug": "bears-ears-national-monument",
+    "state": "UT",
+    "state_name": "Utah",
+    "agency": "Bureau of Land Management and USDA Forest Service (co-managed with the Bears Ears Commission)",
+    "agency_type": "National monument",
+    "acreage": 1360000,
+    "photographs": 10,
+    "page_url": "https://publiclandsinstitute.net/sites/bears-ears-national-monument.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_Bears_Ears_National_Monument_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-bears-ears-national-monument"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -109.54,
+     38.7281
+    ]
+   },
+   "properties": {
+    "name": "Arches National Park",
+    "slug": "arches-national-park",
+    "state": "UT",
+    "state_name": "Utah",
+    "agency": "National Park Service",
+    "agency_type": "NPS",
+    "acreage": 76679,
+    "photographs": 21,
+    "page_url": "https://publiclandsinstitute.net/sites/arches-national-park.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_Arches_National_Park_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-arches-national-park"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.1677,
+     37.6283
+    ]
+   },
+   "properties": {
+    "name": "Bryce Canyon National Park",
+    "slug": "bryce-canyon-national-park",
+    "state": "UT",
+    "state_name": "Utah",
+    "agency": "National Park Service",
+    "agency_type": "NPS",
+    "acreage": 35835,
+    "photographs": 15,
+    "page_url": "https://publiclandsinstitute.net/sites/bryce-canyon-national-park.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_Bryce_Canyon_National_Park_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-bryce-canyon-national-park"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -110.5,
+     44.6
+    ]
+   },
+   "properties": {
+    "name": "Yellowstone National Park",
+    "slug": "yellowstone-national-park",
+    "state": "WY",
+    "state_name": "Wyoming",
+    "agency": "National Park Service",
+    "agency_type": "NPS",
+    "acreage": 2219791,
+    "photographs": 22,
+    "page_url": "https://publiclandsinstitute.net/sites/yellowstone-national-park.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_Yellowstone_National_Park_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-yellowstone-national-park"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -107.5081,
+     44.7878
+    ]
+   },
+   "properties": {
+    "name": "Bighorn National Forest",
+    "slug": "bighorn-national-forest",
+    "state": "WY",
+    "state_name": "Wyoming",
+    "agency": "USDA Forest Service",
+    "agency_type": "USFS",
+    "acreage": 1115171,
+    "photographs": 8,
+    "page_url": "https://publiclandsinstitute.net/sites/bighorn-national-forest.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_Bighorn_National_Forest_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-bighorn-national-forest"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -103.4595,
+     43.8791
+    ]
+   },
+   "properties": {
+    "name": "Mount Rushmore National Memorial",
+    "slug": "mount-rushmore-national-memorial",
+    "state": "SD",
+    "state_name": "South Dakota",
+    "agency": "National Park Service",
+    "agency_type": "NPS",
+    "acreage": 1278,
+    "photographs": 10,
+    "page_url": "https://publiclandsinstitute.net/sites/mount-rushmore-national-memorial.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_Mount_Rushmore_National_Memorial_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-mount-rushmore-national-memorial"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -103.8072,
+     44.4197
+    ]
+   },
+   "properties": {
+    "name": "Black Hills National Forest",
+    "slug": "black-hills-national-forest",
+    "state": "SD",
+    "state_name": "South Dakota",
+    "agency": "USDA Forest Service",
+    "agency_type": "USFS",
+    "acreage": 1253308,
+    "photographs": 10,
+    "page_url": "https://publiclandsinstitute.net/sites/black-hills-national-forest.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_Black_Hills_National_Forest_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-black-hills-national-forest"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -102.3397,
+     43.8554
+    ]
+   },
+   "properties": {
+    "name": "Badlands National Park",
+    "slug": "badlands-national-park",
+    "state": "SD",
+    "state_name": "South Dakota",
+    "agency": "National Park Service",
+    "agency_type": "NPS",
+    "acreage": 242756,
+    "photographs": 13,
+    "page_url": "https://publiclandsinstitute.net/sites/badlands-national-park.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_Badlands_National_Park_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-badlands-national-park"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -96.325,
+     44.0133
+    ]
+   },
+   "properties": {
+    "name": "Pipestone National Monument",
+    "slug": "pipestone-national-monument",
+    "state": "MN",
+    "state_name": "Minnesota",
+    "agency": "National Park Service",
+    "agency_type": "NPS",
+    "acreage": 301,
+    "photographs": 9,
+    "page_url": "https://publiclandsinstitute.net/sites/pipestone-national-monument.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_Pipestone_National_Monument_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-pipestone-national-monument"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -96.514,
+     43.69
+    ]
+   },
+   "properties": {
+    "name": "Palisades State Park",
+    "slug": "palisades-state-park",
+    "state": "SD",
+    "state_name": "South Dakota",
+    "agency": "South Dakota Game, Fish and Parks",
+    "agency_type": "State park",
+    "acreage": 435,
+    "photographs": 8,
+    "page_url": "https://publiclandsinstitute.net/sites/palisades-state-park.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_Palisades_State_Park_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-palisades-state-park"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -93.3089,
+     43.6372
+    ]
+   },
+   "properties": {
+    "name": "Myre-Big Island State Park",
+    "slug": "myre-big-island-state-park",
+    "state": "MN",
+    "state_name": "Minnesota",
+    "agency": "Minnesota DNR",
+    "agency_type": "State park",
+    "acreage": 1578,
+    "photographs": 5,
+    "page_url": "https://publiclandsinstitute.net/sites/myre-big-island-state-park.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_Myre-Big_Island_State_Park_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-myre-big-island-state-park"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -90.7678,
+     42.1203
+    ]
+   },
+   "properties": {
+    "name": "Maquoketa Caves State Park",
+    "slug": "maquoketa-caves-state-park",
+    "state": "IA",
+    "state_name": "Iowa",
+    "agency": "Iowa DNR",
+    "agency_type": "State park",
+    "acreage": 370,
+    "photographs": 11,
+    "page_url": "https://publiclandsinstitute.net/sites/maquoketa-caves-state-park.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_Maquoketa_Caves_State_Park_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-maquoketa-caves-state-park"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -90.159,
+     42.1384
+    ]
+   },
+   "properties": {
+    "name": "Mississippi Palisades State Park",
+    "slug": "mississippi-palisades-state-park",
+    "state": "IL",
+    "state_name": "Illinois",
+    "agency": "Illinois DNR",
+    "agency_type": "State park",
+    "acreage": 2500,
+    "photographs": 6,
+    "page_url": "https://publiclandsinstitute.net/sites/mississippi-palisades-state-park.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_Mississippi_Palisades_State_Park_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-mississippi-palisades-state-park"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -85.6201,
+     40.0958
+    ]
+   },
+   "properties": {
+    "name": "Mounds State Park",
+    "slug": "mounds-state-park",
+    "state": "IN",
+    "state_name": "Indiana",
+    "agency": "Indiana DNR",
+    "agency_type": "State park",
+    "acreage": 290,
+    "photographs": 10,
+    "page_url": "https://publiclandsinstitute.net/sites/mounds-state-park.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_Mounds_State_Park_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-mounds-state-park"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -87.049,
+     39.9423
+    ]
+   },
+   "properties": {
+    "name": "Pine Hills Nature Preserve",
+    "slug": "pine-hills-nature-preserve",
+    "state": "IN",
+    "state_name": "Indiana",
+    "agency": "Indiana DNR",
+    "agency_type": "State nature preserve",
+    "acreage": 480,
+    "photographs": 6,
+    "page_url": "https://publiclandsinstitute.net/sites/pine-hills-nature-preserve.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_Pine_Hills_Nature_Preserve_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-pine-hills-nature-preserve"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -86.8425,
+     40.4973
+    ]
+   },
+   "properties": {
+    "name": "Prophetstown State Park",
+    "slug": "prophetstown-state-park",
+    "state": "IN",
+    "state_name": "Indiana",
+    "agency": "Indiana DNR",
+    "agency_type": "State park",
+    "acreage": 2000,
+    "photographs": 7,
+    "page_url": "https://publiclandsinstitute.net/sites/prophetstown-state-park.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_Prophetstown_State_Park_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-prophetstown-state-park"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -87.0748,
+     39.9326
+    ]
+   },
+   "properties": {
+    "name": "Shades State Park",
+    "slug": "shades-state-park",
+    "state": "IN",
+    "state_name": "Indiana",
+    "agency": "Indiana DNR",
+    "agency_type": "State park",
+    "acreage": 3082,
+    "photographs": 13,
+    "page_url": "https://publiclandsinstitute.net/sites/shades-state-park.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_Shades_State_Park_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-shades-state-park"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -83.4063,
+     39.1131
+    ]
+   },
+   "properties": {
+    "name": "Fort Hill State Memorial",
+    "slug": "fort-hill-state-memorial",
+    "state": "OH",
+    "state_name": "Ohio",
+    "agency": "Ohio History Connection",
+    "agency_type": "State historic site",
+    "acreage": 1300,
+    "photographs": 7,
+    "page_url": "https://publiclandsinstitute.net/sites/fort-hill-state-memorial.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_Fort_Hill_State_Memorial_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-fort-hill-state-memorial"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -81.5497,
+     41.2417
+    ]
+   },
+   "properties": {
+    "name": "Cuyahoga Valley National Park",
+    "slug": "cuyahoga-valley-national-park",
+    "state": "OH",
+    "state_name": "Ohio",
+    "agency": "National Park Service",
+    "agency_type": "NPS",
+    "acreage": 32950,
+    "photographs": 8,
+    "page_url": "https://publiclandsinstitute.net/sites/cuyahoga-valley-national-park.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_Cuyahoga_Valley_National_Park_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-cuyahoga-valley-national-park"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -81.5449,
+     41.272
+    ]
+   },
+   "properties": {
+    "name": "Krejci Dump, Cuyahoga Valley National Park",
+    "slug": "krejci-dump",
+    "state": "OH",
+    "state_name": "Ohio",
+    "agency": "National Park Service",
+    "agency_type": "NPS",
+    "acreage": 200,
+    "photographs": 5,
+    "page_url": "https://publiclandsinstitute.net/sites/krejci-dump.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_Krejci_Dump%2C_Cuyahoga_Valley_National_Park_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-krejci-dump"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -82.2095,
+     39.9848
+    ]
+   },
+   "properties": {
+    "name": "Flint Ridge State Memorial",
+    "slug": "flint-ridge-state-memorial",
+    "state": "OH",
+    "state_name": "Ohio",
+    "agency": "Ohio History Connection",
+    "agency_type": "State historic site",
+    "acreage": 533,
+    "photographs": 4,
+    "page_url": "https://publiclandsinstitute.net/sites/flint-ridge-state-memorial.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_Flint_Ridge_State_Memorial_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-flint-ridge-state-memorial"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -82.4278,
+     40.0403
+    ]
+   },
+   "properties": {
+    "name": "Octagon Earthworks",
+    "slug": "octagon-earthworks",
+    "state": "OH",
+    "state_name": "Ohio",
+    "agency": "Ohio History Connection",
+    "agency_type": "State historic site",
+    "acreage": 70,
+    "photographs": 4,
+    "page_url": "https://publiclandsinstitute.net/sites/octagon-earthworks.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_Octagon_Earthworks_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-octagon-earthworks"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -82.4301,
+     40.0422
+    ]
+   },
+   "properties": {
+    "name": "Newark Earthworks",
+    "slug": "newark-earthworks",
+    "state": "OH",
+    "state_name": "Ohio",
+    "agency": "Ohio History Connection",
+    "agency_type": "State historic site",
+    "acreage": 206,
+    "photographs": 9,
+    "page_url": "https://publiclandsinstitute.net/sites/newark-earthworks.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_Newark_Earthworks_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-newark-earthworks"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -83.1632,
+     41.6156
+    ]
+   },
+   "properties": {
+    "name": "Magee Marsh Wildlife Area",
+    "slug": "magee-marsh-wildlife-area",
+    "state": "OH",
+    "state_name": "Ohio",
+    "agency": "Ohio DNR",
+    "agency_type": "State wildlife area",
+    "acreage": 2202,
+    "photographs": 8,
+    "page_url": "https://publiclandsinstitute.net/sites/magee-marsh-wildlife-area.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_Magee_Marsh_Wildlife_Area_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-magee-marsh-wildlife-area"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -83.8518,
+     41.5545
+    ]
+   },
+   "properties": {
+    "name": "Oak Openings Metropark",
+    "slug": "oak-openings-metropark",
+    "state": "OH",
+    "state_name": "Ohio",
+    "agency": "Metroparks Toledo",
+    "agency_type": "County park",
+    "acreage": 5000,
+    "photographs": 9,
+    "page_url": "https://publiclandsinstitute.net/sites/oak-openings-metropark.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_Oak_Openings_Metropark_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-oak-openings-metropark"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -83.3412,
+     41.8977
+    ]
+   },
+   "properties": {
+    "name": "Ford Marsh Unit, Detroit River International Wildlife Refuge",
+    "slug": "ford-marsh-unit",
+    "state": "MI",
+    "state_name": "Michigan",
+    "agency": "U.S. Fish and Wildlife Service",
+    "agency_type": "USFWS",
+    "acreage": 485,
+    "photographs": 4,
+    "page_url": "https://publiclandsinstitute.net/sites/ford-marsh-unit.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_Ford_Marsh_Unit%2C_Detroit_River_International_Wildlife_Refuge_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-ford-marsh-unit"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -83.3335,
+     41.9156
+    ]
+   },
+   "properties": {
+    "name": "William C. Sterling State Park",
+    "slug": "william-c-sterling-state-park",
+    "state": "MI",
+    "state_name": "Michigan",
+    "agency": "Michigan DNR",
+    "agency_type": "State park",
+    "acreage": 1300,
+    "photographs": 7,
+    "page_url": "https://publiclandsinstitute.net/sites/william-c-sterling-state-park.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_William_C._Sterling_State_Park_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-william-c-sterling-state-park"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -83.315,
+     40.7158
+    ]
+   },
+   "properties": {
+    "name": "Killdeer Plains Wildlife Area",
+    "slug": "killdeer-plains-wildlife-area",
+    "state": "OH",
+    "state_name": "Ohio",
+    "agency": "Ohio DNR",
+    "agency_type": "State wildlife area",
+    "acreage": 9054,
+    "photographs": 4,
+    "page_url": "https://publiclandsinstitute.net/sites/killdeer-plains-wildlife-area.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_Killdeer_Plains_Wildlife_Area_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-killdeer-plains-wildlife-area"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -83.198,
+     42.0117
+    ]
+   },
+   "properties": {
+    "name": "Pointe Mouillee State Game Area",
+    "slug": "pointe-mouillee-state-game-area",
+    "state": "MI",
+    "state_name": "Michigan",
+    "agency": "Michigan DNR",
+    "agency_type": "State game area",
+    "acreage": 4040,
+    "photographs": 12,
+    "page_url": "https://publiclandsinstitute.net/sites/pointe-mouillee-state-game-area.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_Pointe_Mouillee_State_Game_Area_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-pointe-mouillee-state-game-area"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -83.384,
+     38.7924
+    ]
+   },
+   "properties": {
+    "name": "Edge of Appalachia Preserve",
+    "slug": "edge-of-appalachia",
+    "state": "OH",
+    "state_name": "Ohio",
+    "agency": "The Nature Conservancy / Cincinnati Museum Center",
+    "agency_type": "Private preserve",
+    "acreage": 21000,
+    "photographs": 16,
+    "page_url": "https://publiclandsinstitute.net/sites/edge-of-appalachia.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_Edge_of_Appalachia_Preserve_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-edge-of-appalachia"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.3708,
+     39.0343
+    ]
+   },
+   "properties": {
+    "name": "St. Anne's Woods and Wetlands",
+    "slug": "st-annes-woods-and-wetlands",
+    "state": "KY",
+    "state_name": "Kentucky",
+    "agency": "Campbell County Conservation District",
+    "agency_type": "Conservation district",
+    "acreage": 165,
+    "photographs": 11,
+    "page_url": "https://publiclandsinstitute.net/sites/st-annes-woods-and-wetlands.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_St._Anne%27s_Woods_and_Wetlands_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-st-annes-woods-and-wetlands"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -83.6078,
+     37.8339
+    ]
+   },
+   "properties": {
+    "name": "Red River Gorge Geological Area",
+    "slug": "red-river-gorge-geological-area",
+    "state": "KY",
+    "state_name": "Kentucky",
+    "agency": "USDA Forest Service (Daniel Boone National Forest)",
+    "agency_type": "USFS",
+    "acreage": 29000,
+    "photographs": 11,
+    "page_url": "https://publiclandsinstitute.net/sites/red-river-gorge-geological-area.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_Red_River_Gorge_Geological_Area_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-red-river-gorge-geological-area"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -83.2214,
+     39.2417
+    ]
+   },
+   "properties": {
+    "name": "Seip Earthworks",
+    "slug": "seip-earthworks",
+    "state": "OH",
+    "state_name": "Ohio",
+    "agency": "National Park Service",
+    "agency_type": "NPS",
+    "acreage": 121,
+    "photographs": 8,
+    "page_url": "https://publiclandsinstitute.net/sites/seip-earthworks.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_Seip_Earthworks_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-seip-earthworks"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -83.472,
+     39.1861
+    ]
+   },
+   "properties": {
+    "name": "Rocky Fork State Park",
+    "slug": "rocky-fork-state-park",
+    "state": "OH",
+    "state_name": "Ohio",
+    "agency": "Ohio DNR",
+    "agency_type": "State park",
+    "acreage": 3464,
+    "photographs": 5,
+    "page_url": "https://publiclandsinstitute.net/sites/rocky-fork-state-park.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_Rocky_Fork_State_Park_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-rocky-fork-state-park"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -83.0064,
+     39.3758
+    ]
+   },
+   "properties": {
+    "name": "Hopewell Culture National Historical Park",
+    "slug": "hopewell-culture-national-historical-park",
+    "state": "OH",
+    "state_name": "Ohio",
+    "agency": "National Park Service",
+    "agency_type": "NPS",
+    "acreage": 1170,
+    "photographs": 9,
+    "page_url": "https://publiclandsinstitute.net/sites/hopewell-culture-national-historical-park.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_Hopewell_Culture_National_Historical_Park_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-hopewell-culture-national-historical-park"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -81.0758,
+     38.07
+    ]
+   },
+   "properties": {
+    "name": "New River Gorge National Park and Preserve",
+    "slug": "new-river-gorge-national-park",
+    "state": "WV",
+    "state_name": "West Virginia",
+    "agency": "National Park Service",
+    "agency_type": "NPS",
+    "acreage": 72808,
+    "photographs": 18,
+    "page_url": "https://publiclandsinstitute.net/sites/new-river-gorge-national-park.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_New_River_Gorge_National_Park_and_Preserve_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-new-river-gorge-national-park"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.7474,
+     38.8838
+    ]
+   },
+   "properties": {
+    "name": "Big Bone Lick State Historic Site",
+    "slug": "big-bone-lick",
+    "state": "KY",
+    "state_name": "Kentucky",
+    "agency": "Kentucky State Parks",
+    "agency_type": "State historic site",
+    "acreage": 525,
+    "photographs": 8,
+    "page_url": "https://publiclandsinstitute.net/sites/big-bone-lick.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_Big_Bone_Lick_State_Historic_Site_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-big-bone-lick"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.8153,
+     38.9989
+    ]
+   },
+   "properties": {
+    "name": "Dinsmore Woods State Nature Preserve",
+    "slug": "dinsmore-woods",
+    "state": "KY",
+    "state_name": "Kentucky",
+    "agency": "Boone County Parks / Office of Kentucky Nature Preserves",
+    "agency_type": "State nature preserve",
+    "acreage": 107,
+    "photographs": 5,
+    "page_url": "https://publiclandsinstitute.net/sites/dinsmore-woods.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_Dinsmore_Woods_State_Nature_Preserve_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-dinsmore-woods"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.0365,
+     39.5146
+    ]
+   },
+   "properties": {
+    "name": "Caesar Creek State Park",
+    "slug": "caesar-creek",
+    "state": "OH",
+    "state_name": "Ohio",
+    "agency": "Ohio DNR",
+    "agency_type": "State park",
+    "acreage": 7530,
+    "photographs": 4,
+    "page_url": "https://publiclandsinstitute.net/sites/caesar-creek.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_Caesar_Creek_State_Park_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-caesar-creek"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.8084,
+     39.1207
+    ]
+   },
+   "properties": {
+    "name": "Shawnee Lookout",
+    "slug": "shawnee-lookout",
+    "state": "OH",
+    "state_name": "Ohio",
+    "agency": "Great Parks of Hamilton County",
+    "agency_type": "County park",
+    "acreage": 2179,
+    "photographs": 5,
+    "page_url": "https://publiclandsinstitute.net/sites/shawnee-lookout.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_Shawnee_Lookout_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-shawnee-lookout"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.6878,
+     39.2922
+    ]
+   },
+   "properties": {
+    "name": "Fernald Preserve",
+    "slug": "fernald-preserve",
+    "state": "OH",
+    "state_name": "Ohio",
+    "agency": "U.S. Department of Energy, Office of Legacy Management",
+    "agency_type": "DOE legacy site",
+    "acreage": 1050,
+    "photographs": 6,
+    "page_url": "https://publiclandsinstitute.net/sites/fernald-preserve.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_Fernald_Preserve_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-fernald-preserve"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -85.4188,
+     38.7608
+    ]
+   },
+   "properties": {
+    "name": "Clifty Falls State Park",
+    "slug": "clifty-falls-state-park",
+    "state": "IN",
+    "state_name": "Indiana",
+    "agency": "Indiana DNR",
+    "agency_type": "State park",
+    "acreage": 1416,
+    "photographs": 10,
+    "page_url": "https://publiclandsinstitute.net/sites/clifty-falls-state-park.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_Clifty_Falls_State_Park_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-clifty-falls-state-park"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.4233,
+     39.1991
+    ]
+   },
+   "properties": {
+    "name": "French Park",
+    "slug": "french-park",
+    "state": "OH",
+    "state_name": "Ohio",
+    "agency": "Cincinnati Parks",
+    "agency_type": "Municipal park",
+    "acreage": 275,
+    "photographs": 12,
+    "page_url": "https://publiclandsinstitute.net/sites/french-park.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_French_Park_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-french-park"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.7025,
+     36.5072
+    ]
+   },
+   "properties": {
+    "name": "Big South Fork National River and Recreation Area",
+    "slug": "big-south-fork-national-river-and-recreation-area",
+    "state": "TN",
+    "state_name": "Tennessee",
+    "agency": "National Park Service",
+    "agency_type": "NPS",
+    "acreage": 125000,
+    "photographs": 8,
+    "page_url": "https://publiclandsinstitute.net/sites/big-south-fork-national-river-and-recreation-area.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_Big_South_Fork_National_River_and_Recreation_Area_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-big-south-fork-national-river-and-recreation-area"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -86.1,
+     37.1877
+    ]
+   },
+   "properties": {
+    "name": "Mammoth Cave National Park",
+    "slug": "mammoth-cave-national-park",
+    "state": "KY",
+    "state_name": "Kentucky",
+    "agency": "National Park Service",
+    "agency_type": "NPS",
+    "acreage": 54012,
+    "photographs": 28,
+    "page_url": "https://publiclandsinstitute.net/sites/mammoth-cave-national-park.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_Mammoth_Cave_National_Park_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-mammoth-cave-national-park"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -93.9308,
+     29.6776
+    ]
+   },
+   "properties": {
+    "name": "Sea Rim State Park",
+    "slug": "sea-rim-state-park",
+    "state": "TX",
+    "state_name": "Texas",
+    "agency": "Texas Parks and Wildlife",
+    "agency_type": "State park",
+    "acreage": 4141,
+    "photographs": 4,
+    "page_url": "https://publiclandsinstitute.net/sites/sea-rim-state-park.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_Sea_Rim_State_Park_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-sea-rim-state-park"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -101.0578,
+     33.9778
+    ]
+   },
+   "properties": {
+    "name": "Caprock Canyons State Park",
+    "slug": "caprock-canyon",
+    "state": "TX",
+    "state_name": "Texas",
+    "agency": "Texas Parks and Wildlife",
+    "agency_type": "State park",
+    "acreage": 15313,
+    "photographs": 11,
+    "page_url": "https://publiclandsinstitute.net/sites/caprock-canyon.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_Caprock_Canyon_State_Park_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-caprock-canyon"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -101.6713,
+     34.8873
+    ]
+   },
+   "properties": {
+    "name": "Palo Duro Canyon State Park",
+    "slug": "palo-duro-canyon",
+    "state": "TX",
+    "state_name": "Texas",
+    "agency": "Texas Parks and Wildlife",
+    "agency_type": "State park",
+    "acreage": 29182,
+    "photographs": 13,
+    "page_url": "https://publiclandsinstitute.net/sites/palo-duro-canyon.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_Palo_Duro_Canyon_State_Park_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-palo-duro-canyon"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -90.848,
+     37.553
+    ]
+   },
+   "properties": {
+    "name": "Johnson's Shut-Ins State Park",
+    "slug": "johnsons-shut-ins-state-park",
+    "state": "MO",
+    "state_name": "Missouri",
+    "agency": "Missouri State Parks",
+    "agency_type": "State park",
+    "acreage": 8916,
+    "photographs": 7,
+    "page_url": "https://publiclandsinstitute.net/sites/johnsons-shut-ins-state-park.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_Johnson%27s_Shut-Ins_State_Park_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-johnsons-shut-ins-state-park"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -90.726,
+     37.637
+    ]
+   },
+   "properties": {
+    "name": "Elephant Rocks State Park",
+    "slug": "elephant-rocks-state-park",
+    "state": "MO",
+    "state_name": "Missouri",
+    "agency": "Missouri State Parks",
+    "agency_type": "State park",
+    "acreage": 132,
+    "photographs": 5,
+    "page_url": "https://publiclandsinstitute.net/sites/elephant-rocks-state-park.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_Elephant_Rocks_State_Park_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-elephant-rocks-state-park"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -98.688,
+     34.726
+    ]
+   },
+   "properties": {
+    "name": "Charon's Garden Wilderness Area",
+    "slug": "charons-garden-wilderness-area",
+    "state": "OK",
+    "state_name": "Oklahoma",
+    "agency": "U.S. Fish and Wildlife Service",
+    "agency_type": "USFWS",
+    "acreage": 5723,
+    "photographs": 4,
+    "page_url": "https://publiclandsinstitute.net/sites/charons-garden-wilderness-area.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_Charon%27s_Garden_Wilderness_Area_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-charons-garden-wilderness-area"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -98.673,
+     34.769
+    ]
+   },
+   "properties": {
+    "name": "Wichita Mountains National Wildlife Refuge",
+    "slug": "wichita-mountains-national-wildlife-refuge",
+    "state": "OK",
+    "state_name": "Oklahoma",
+    "agency": "U.S. Fish and Wildlife Service",
+    "agency_type": "USFWS",
+    "acreage": 59020,
+    "photographs": 15,
+    "page_url": "https://publiclandsinstitute.net/sites/wichita-mountains-national-wildlife-refuge.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_Wichita_Mountains_National_Wildlife_Refuge_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-wichita-mountains-national-wildlife-refuge"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -83.831,
+     39.796
+    ]
+   },
+   "properties": {
+    "name": "John Bryan State Park",
+    "slug": "john-bryan-state-park",
+    "state": "OH",
+    "state_name": "Ohio",
+    "agency": "Ohio DNR",
+    "agency_type": "State park",
+    "acreage": 1020,
+    "photographs": 7,
+    "page_url": "https://publiclandsinstitute.net/sites/john-bryan-state-park.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_John_Bryan_State_Park_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-john-bryan-state-park"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -82.5408,
+     39.4354
+    ]
+   },
+   "properties": {
+    "name": "Hocking Hills State Park",
+    "slug": "hocking-hills",
+    "state": "OH",
+    "state_name": "Ohio",
+    "agency": "Ohio DNR",
+    "agency_type": "State park",
+    "acreage": 11623,
+    "photographs": 14,
+    "page_url": "https://publiclandsinstitute.net/sites/hocking-hills.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_Hocking_Hills_State_Park_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-hocking-hills"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -83.54,
+     38.82
+    ]
+   },
+   "properties": {
+    "name": "Arc of Appalachia",
+    "slug": "arc-of-appalachia",
+    "state": "OH",
+    "state_name": "Ohio",
+    "agency": "Arc of Appalachia Preserve System",
+    "agency_type": "Private preserve",
+    "acreage": 15677,
+    "photographs": 5,
+    "page_url": "https://publiclandsinstitute.net/sites/arc-of-appalachia.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_Arc_of_Appalachia_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-arc-of-appalachia"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.587,
+     39.168
+    ]
+   },
+   "properties": {
+    "name": "Mount Airy Forest",
+    "slug": "mount-airy-forest",
+    "state": "OH",
+    "state_name": "Ohio",
+    "agency": "Cincinnati Parks",
+    "agency_type": "Municipal park",
+    "acreage": 1459,
+    "photographs": 3,
+    "page_url": "https://publiclandsinstitute.net/sites/mount-airy-forest.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_Mount_Airy_Forest_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-mount-airy-forest"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -83.8328,
+     39.7993
+    ]
+   },
+   "properties": {
+    "name": "Clifton Gorge State Nature Preserve",
+    "slug": "clifton-gorge-state-nature-preserve",
+    "state": "OH",
+    "state_name": "Ohio",
+    "agency": "Ohio DNR",
+    "agency_type": "State nature preserve",
+    "acreage": 268,
+    "photographs": 5,
+    "page_url": "https://publiclandsinstitute.net/sites/clifton-gorge-state-nature-preserve.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_Clifton_Gorge_State_Nature_Preserve_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-clifton-gorge-state-nature-preserve"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.5348,
+     39.1709
+    ]
+   },
+   "properties": {
+    "name": "Parker Woods",
+    "slug": "parker-woods",
+    "state": "OH",
+    "state_name": "Ohio",
+    "agency": "Cincinnati Parks",
+    "agency_type": "Municipal park",
+    "acreage": 63,
+    "photographs": 6,
+    "page_url": "https://publiclandsinstitute.net/sites/parker-woods.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_Parker_Woods_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-parker-woods"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -83.891,
+     39.803
+    ]
+   },
+   "properties": {
+    "name": "Glen Helen Nature Preserve",
+    "slug": "glen-helen-nature-preserve",
+    "state": "OH",
+    "state_name": "Ohio",
+    "agency": "Glen Helen Association",
+    "agency_type": "Private preserve",
+    "acreage": 1000,
+    "photographs": 8,
+    "page_url": "https://publiclandsinstitute.net/sites/glen-helen-nature-preserve.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_Glen_Helen_Nature_Preserve_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-glen-helen-nature-preserve"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.428,
+     39.102
+    ]
+   },
+   "properties": {
+    "name": "Otto Armleder Memorial Park",
+    "slug": "otto-armleder-memorial-park",
+    "state": "OH",
+    "state_name": "Ohio",
+    "agency": "Cincinnati Parks",
+    "agency_type": "Municipal park",
+    "acreage": 347,
+    "photographs": 4,
+    "page_url": "https://publiclandsinstitute.net/sites/otto-armleder-memorial-park.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_Otto_Armleder_Memorial_Park_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-otto-armleder-memorial-park"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.62,
+     39.11
+    ]
+   },
+   "properties": {
+    "name": "Bender Mountain Nature Preserve",
+    "slug": "bender-mountain-nature-preserve",
+    "state": "OH",
+    "state_name": "Ohio",
+    "agency": "Cincinnati Parks",
+    "agency_type": "Municipal park",
+    "acreage": 130,
+    "photographs": 6,
+    "page_url": "https://publiclandsinstitute.net/sites/bender-mountain-nature-preserve.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_Bender_Mountain_Nature_Preserve_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-bender-mountain-nature-preserve"
+   }
+  }
+ ]
+}
