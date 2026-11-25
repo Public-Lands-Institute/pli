@@ -12,7 +12,7 @@ Host: DreamHost (SFTP port 22, credentials in .env)
 
 ## Key files
 - build.py — master generator, run with: python3 build.py. Writes sites/*.html, archive.html, photographs.html, the About stats sentence, sitemap.xml, and data/sites-map.js (loaded by index.html with a ?v= content hash), then runs tools/validate_pli.py and exits nonzero if validation fails
-- data/photos.json — single source of truth for images (per-slug entries: f, d, thumb, large, t, r, x, c, commons_n). build.py does NOT scan image folders; new images must get entries here (tools/sync_photos.py does this)
+- data/photos.json — single source of truth for images (per-slug entries: f, d, thumb, large, t, r, x, c, commons_n, optional desc: a short plain description of what the frame shows, used in alt text and image search data). build.py does NOT scan image folders; new images must get entries here (tools/sync_photos.py does this)
 - data/nations.geojson — per-(site, nation) features for the map's Indigenous territories layer
 - sites.json — location metadata (includes lat/lng/inat_radius_km, acreage_n)
 - sites_meta.json — agency, agency_type, territory data used by the map index (index.html)

@@ -9,7 +9,8 @@
       "r": "https://archive.org/download/pli-great-smoky-mountains-national-park/_DSF3933.RAF",
       "x": "https://archive.org/download/pli-great-smoky-mountains-national-park/_DSF3933.xmp",
       "c": "https://commons.wikimedia.org/wiki/File:Public_Lands_Institute_-_Great_Smoky_Mountains_National_Park_-_001.tif",
-      "commons_n": 1
+      "commons_n": 1,
+      "desc": "Spruce and fir on a high ridge, cloud filling the valley beyond"
     },
     {
       "f": "Public Lands Institute - Great Smoky Mountains National Park - 002.tif",
@@ -20,7 +21,8 @@
       "r": "https://archive.org/download/pli-great-smoky-mountains-national-park/_DSF3937.RAF",
       "x": "https://archive.org/download/pli-great-smoky-mountains-national-park/_DSF3937.xmp",
       "c": "https://commons.wikimedia.org/wiki/File:Public_Lands_Institute_-_Great_Smoky_Mountains_National_Park_-_002.tif",
-      "commons_n": 2
+      "commons_n": 2,
+      "desc": "Rocky mountain stream through summer hardwood forest"
     },
     {
       "f": "Public Lands Institute - Great Smoky Mountains National Park - 003.tif",
@@ -31,7 +33,8 @@
       "r": "https://archive.org/download/pli-great-smoky-mountains-national-park/_DSF3940.RAF",
       "x": "https://archive.org/download/pli-great-smoky-mountains-national-park/_DSF3940.xmp",
       "c": "https://commons.wikimedia.org/wiki/File:Public_Lands_Institute_-_Great_Smoky_Mountains_National_Park_-_003.tif",
-      "commons_n": 3
+      "commons_n": 3,
+      "desc": "Misty forest floor with a fallen log among tall trunks"
     },
     {
       "f": "Public Lands Institute - Great Smoky Mountains National Park - 004.tif",
@@ -42,7 +45,8 @@
       "r": "https://archive.org/download/pli-great-smoky-mountains-national-park/_DSF3947.RAF",
       "x": "https://archive.org/download/pli-great-smoky-mountains-national-park/_DSF3947.xmp",
       "c": "https://commons.wikimedia.org/wiki/File:Public_Lands_Institute_-_Great_Smoky_Mountains_National_Park_-_004.tif",
-      "commons_n": 4
+      "commons_n": 4,
+      "desc": "Thin cascade over a seeping rock face, rhododendron at right"
     },
     {
       "f": "Public Lands Institute - Great Smoky Mountains National Park - 005.tif",
@@ -53,7 +57,8 @@
       "r": "https://archive.org/download/pli-great-smoky-mountains-national-park/_DSF3949.RAF",
       "x": "https://archive.org/download/pli-great-smoky-mountains-national-park/_DSF3949.xmp",
       "c": "https://commons.wikimedia.org/wiki/File:Public_Lands_Institute_-_Great_Smoky_Mountains_National_Park_-_005.tif",
-      "commons_n": 5
+      "commons_n": 5,
+      "desc": "Shaded stream through dense summer forest"
     },
     {
       "f": "Public Lands Institute - Great Smoky Mountains National Park - 006.tif",
@@ -64,7 +69,8 @@
       "r": "https://archive.org/download/pli-great-smoky-mountains-national-park/_DSF3950.RAF",
       "x": "https://archive.org/download/pli-great-smoky-mountains-national-park/_DSF3950.xmp",
       "c": "https://commons.wikimedia.org/wiki/File:Public_Lands_Institute_-_Great_Smoky_Mountains_National_Park_-_006.tif",
-      "commons_n": 6
+      "commons_n": 6,
+      "desc": "Rocky stream with a fallen tree leaning across it"
     },
     {
       "f": "Public Lands Institute - Great Smoky Mountains National Park - 007.tif",
@@ -75,7 +81,8 @@
       "r": "https://archive.org/download/pli-great-smoky-mountains-national-park/_DSF3963.RAF",
       "x": "https://archive.org/download/pli-great-smoky-mountains-national-park/_DSF3963.xmp",
       "c": "https://commons.wikimedia.org/wiki/File:Public_Lands_Institute_-_Great_Smoky_Mountains_National_Park_-_007.tif",
-      "commons_n": 7
+      "commons_n": 7,
+      "desc": "Boulder-strewn stream descending through dense forest"
     },
     {
       "f": "Public Lands Institute - Great Smoky Mountains National Park - 008.tif",
@@ -86,7 +93,8 @@
       "r": "https://archive.org/download/pli-great-smoky-mountains-national-park/_DSF3969.RAF",
       "x": "https://archive.org/download/pli-great-smoky-mountains-national-park/_DSF3969.xmp",
       "c": "https://commons.wikimedia.org/wiki/File:Public_Lands_Institute_-_Great_Smoky_Mountains_National_Park_-_008.tif",
-      "commons_n": 8
+      "commons_n": 8,
+      "desc": "Small cascade under fallen logs, rhododendron on the bank"
     }
   ],
   "nantahala-national-forest": [
@@ -3070,7 +3078,8 @@
       "r": "https://archive.org/download/pli-cuyahoga-valley-national-park/_DSF2130.RAF",
       "x": "https://archive.org/download/pli-cuyahoga-valley-national-park/_DSF2130.xmp",
       "c": "https://commons.wikimedia.org/wiki/File:Public_Lands_Institute_-_Cuyahoga_Valley_National_Park_-_001.tif",
-      "commons_n": 1
+      "commons_n": 1,
+      "desc": "Trail through hemlock woods past a sandstone ledge"
     },
     {
       "f": "Public Lands Institute - Cuyahoga Valley National Park - 002.tif",
@@ -3081,7 +3090,8 @@
       "r": "https://archive.org/download/pli-cuyahoga-valley-national-park/_DSF2131.RAF",
       "x": "https://archive.org/download/pli-cuyahoga-valley-national-park/_DSF2131.xmp",
       "c": "https://commons.wikimedia.org/wiki/File:Public_Lands_Institute_-_Cuyahoga_Valley_National_Park_-_002.tif",
-      "commons_n": 2
+      "commons_n": 2,
+      "desc": "Hemlock-lined trail among sandstone boulders"
     },
     {
       "f": "Public Lands Institute - Cuyahoga Valley National Park - 003.tif",
@@ -3092,7 +3102,8 @@
       "r": "https://archive.org/download/pli-cuyahoga-valley-national-park/_DSF2144.RAF",
       "x": "https://archive.org/download/pli-cuyahoga-valley-national-park/_DSF2144.xmp",
       "c": "https://commons.wikimedia.org/wiki/File:Public_Lands_Institute_-_Cuyahoga_Valley_National_Park_-_003.tif",
-      "commons_n": 3
+      "commons_n": 3,
+      "desc": "Narrow crevice between cross-bedded sandstone walls"
     },
     {
       "f": "Public Lands Institute - Cuyahoga Valley National Park - 004.tif",
@@ -3103,7 +3114,8 @@
       "r": "https://archive.org/download/pli-cuyahoga-valley-national-park/_DSF2152.RAF",
       "x": "https://archive.org/download/pli-cuyahoga-valley-national-park/_DSF2152.xmp",
       "c": "https://commons.wikimedia.org/wiki/File:Public_Lands_Institute_-_Cuyahoga_Valley_National_Park_-_004.tif",
-      "commons_n": 4
+      "commons_n": 4,
+      "desc": "Layered sandstone ledge with hemlocks at its base"
     },
     {
       "f": "Public Lands Institute - Cuyahoga Valley National Park - 005.tif",
@@ -3114,7 +3126,8 @@
       "r": "https://archive.org/download/pli-cuyahoga-valley-national-park/_DSF2170.RAF",
       "x": "https://archive.org/download/pli-cuyahoga-valley-national-park/_DSF2170.xmp",
       "c": "https://commons.wikimedia.org/wiki/File:Public_Lands_Institute_-_Cuyahoga_Valley_National_Park_-_005.tif",
-      "commons_n": 5
+      "commons_n": 5,
+      "desc": "Ferns and fallen logs on the forest floor under hemlocks"
     },
     {
       "f": "Public Lands Institute - Cuyahoga Valley National Park - 006.tif",
@@ -3125,7 +3138,8 @@
       "r": "https://archive.org/download/pli-cuyahoga-valley-national-park/_DSF2176.RAF",
       "x": "https://archive.org/download/pli-cuyahoga-valley-national-park/_DSF2176.xmp",
       "c": "https://commons.wikimedia.org/wiki/File:Public_Lands_Institute_-_Cuyahoga_Valley_National_Park_-_006.tif",
-      "commons_n": 6
+      "commons_n": 6,
+      "desc": "Sandstone ledge and passage among hemlocks"
     },
     {
       "f": "Public Lands Institute - Cuyahoga Valley National Park - 007.tif",
@@ -3136,7 +3150,8 @@
       "r": "https://archive.org/download/pli-cuyahoga-valley-national-park/_DSF2178.RAF",
       "x": "https://archive.org/download/pli-cuyahoga-valley-national-park/_DSF2178.xmp",
       "c": "https://commons.wikimedia.org/wiki/File:Public_Lands_Institute_-_Cuyahoga_Valley_National_Park_-_007.tif",
-      "commons_n": 7
+      "commons_n": 7,
+      "desc": "Tree roots over a weathered sandstone face"
     },
     {
       "f": "Public Lands Institute - Cuyahoga Valley National Park - 008.tif",
@@ -3147,7 +3162,8 @@
       "r": "https://archive.org/download/pli-cuyahoga-valley-national-park/_DSF2201.RAF",
       "x": "https://archive.org/download/pli-cuyahoga-valley-national-park/_DSF2201.xmp",
       "c": "https://commons.wikimedia.org/wiki/File:Public_Lands_Institute_-_Cuyahoga_Valley_National_Park_-_008.tif",
-      "commons_n": 8
+      "commons_n": 8,
+      "desc": "Wooded wetland pool with fallen logs in spring"
     }
   ],
   "krejci-dump": [
@@ -4477,7 +4493,8 @@
       "r": "https://archive.org/download/pli-hopewell-culture-national-historical-park/_DSF1437.RAF",
       "x": "https://archive.org/download/pli-hopewell-culture-national-historical-park/_DSF1437.xmp",
       "c": "https://commons.wikimedia.org/wiki/File:Public_Lands_Institute_-_Hopewell_Culture_National_Historical_Park_-_001.tif",
-      "commons_n": 1
+      "commons_n": 1,
+      "desc": "Mown field with a low mound and tree line under spring clouds"
     },
     {
       "f": "Public Lands Institute - Hopewell Culture National Historical Park - 002.tif",
@@ -4488,7 +4505,8 @@
       "r": "https://archive.org/download/pli-hopewell-culture-national-historical-park/_DSF1444.RAF",
       "x": "https://archive.org/download/pli-hopewell-culture-national-historical-park/_DSF1444.xmp",
       "c": "https://commons.wikimedia.org/wiki/File:Public_Lands_Institute_-_Hopewell_Culture_National_Historical_Park_-_002.tif",
-      "commons_n": 2
+      "commons_n": 2,
+      "desc": "Two grass-covered mounds in a mown field, tree line behind"
     },
     {
       "f": "Public Lands Institute - Hopewell Culture National Historical Park - 003.tif",
@@ -4499,7 +4517,8 @@
       "r": "https://archive.org/download/pli-hopewell-culture-national-historical-park/_DSF1451.RAF",
       "x": "https://archive.org/download/pli-hopewell-culture-national-historical-park/_DSF1451.xmp",
       "c": "https://commons.wikimedia.org/wiki/File:Public_Lands_Institute_-_Hopewell_Culture_National_Historical_Park_-_003.tif",
-      "commons_n": 3
+      "commons_n": 3,
+      "desc": "Path through spring floodplain woodland"
     },
     {
       "f": "Public Lands Institute - Hopewell Culture National Historical Park - 004.tif",
@@ -4510,7 +4529,8 @@
       "r": "https://archive.org/download/pli-hopewell-culture-national-historical-park/_DSF1452.RAF",
       "x": "https://archive.org/download/pli-hopewell-culture-national-historical-park/_DSF1452.xmp",
       "c": "https://commons.wikimedia.org/wiki/File:Public_Lands_Institute_-_Hopewell_Culture_National_Historical_Park_-_004.tif",
-      "commons_n": 4
+      "commons_n": 4,
+      "desc": "Single rounded grass-covered mound in a mown field"
     },
     {
       "f": "Public Lands Institute - Hopewell Culture National Historical Park - 005.tif",
@@ -4521,7 +4541,8 @@
       "r": "https://archive.org/download/pli-hopewell-culture-national-historical-park/_DSF1455.RAF",
       "x": "https://archive.org/download/pli-hopewell-culture-national-historical-park/_DSF1455.xmp",
       "c": "https://commons.wikimedia.org/wiki/File:Public_Lands_Institute_-_Hopewell_Culture_National_Historical_Park_-_005.tif",
-      "commons_n": 5
+      "commons_n": 5,
+      "desc": "Paired grass-covered mounds against a spring sky"
     },
     {
       "f": "Public Lands Institute - Hopewell Culture National Historical Park - 006.tif",
@@ -4532,7 +4553,8 @@
       "r": "https://archive.org/download/pli-hopewell-culture-national-historical-park/_DSF1458.RAF",
       "x": "https://archive.org/download/pli-hopewell-culture-national-historical-park/_DSF1458.xmp",
       "c": "https://commons.wikimedia.org/wiki/File:Public_Lands_Institute_-_Hopewell_Culture_National_Historical_Park_-_006.tif",
-      "commons_n": 6
+      "commons_n": 6,
+      "desc": "Two low mounds at the edge of a mown field, woods behind"
     },
     {
       "f": "Public Lands Institute - Hopewell Culture National Historical Park - 007.tif",
@@ -4543,7 +4565,8 @@
       "r": "https://archive.org/download/pli-hopewell-culture-national-historical-park/_DSF1467.RAF",
       "x": "https://archive.org/download/pli-hopewell-culture-national-historical-park/_DSF1467.xmp",
       "c": "https://commons.wikimedia.org/wiki/File:Public_Lands_Institute_-_Hopewell_Culture_National_Historical_Park_-_007.tif",
-      "commons_n": 7
+      "commons_n": 7,
+      "desc": "Large grass-covered mound rising from mown grass, a lower mound to its left"
     },
     {
       "f": "Public Lands Institute - Hopewell Culture National Historical Park - 008.tif",
@@ -4554,7 +4577,8 @@
       "r": "https://archive.org/download/pli-hopewell-culture-national-historical-park/_DSF1469.RAF",
       "x": "https://archive.org/download/pli-hopewell-culture-national-historical-park/_DSF1469.xmp",
       "c": "https://commons.wikimedia.org/wiki/File:Public_Lands_Institute_-_Hopewell_Culture_National_Historical_Park_-_008.tif",
-      "commons_n": 8
+      "commons_n": 8,
+      "desc": "Low earthen rise at the wooded edge of a mown field"
     },
     {
       "f": "Public Lands Institute - Hopewell Culture National Historical Park - 009.tif",
@@ -4565,7 +4589,8 @@
       "r": "https://archive.org/download/pli-hopewell-culture-national-historical-park/_DSF1471.RAF",
       "x": "https://archive.org/download/pli-hopewell-culture-national-historical-park/_DSF1471.xmp",
       "c": "https://commons.wikimedia.org/wiki/File:Public_Lands_Institute_-_Hopewell_Culture_National_Historical_Park_-_009.tif",
-      "commons_n": 9
+      "commons_n": 9,
+      "desc": "Grass-covered earthen mound among spring trees"
     }
   ],
   "new-river-gorge-national-park": [
@@ -6484,7 +6509,8 @@
       "r": "https://archive.org/download/pli-hocking-hills/_DSF0264.RAF",
       "x": "https://archive.org/download/pli-hocking-hills/_DSF0264.xmp",
       "c": "https://commons.wikimedia.org/wiki/File:Public_Lands_Institute_-_Hocking_Hills_State_Park_-_001.tif",
-      "commons_n": 1
+      "commons_n": 1,
+      "desc": "Backlit hemlock slope in morning haze below a sandstone cliff"
     },
     {
       "f": "Public Lands Institute - Hocking Hills State Park - 002.tif",
@@ -6495,7 +6521,8 @@
       "r": "https://archive.org/download/pli-hocking-hills/_DSF0284.RAF",
       "x": "https://archive.org/download/pli-hocking-hills/_DSF0284.xmp",
       "c": "https://commons.wikimedia.org/wiki/File:Public_Lands_Institute_-_Hocking_Hills_State_Park_-_002.tif",
-      "commons_n": 2
+      "commons_n": 2,
+      "desc": "Hemlocks between two sandstone pillars on the gorge rim"
     },
     {
       "f": "Public Lands Institute - Hocking Hills State Park - 003.tif",
@@ -6506,7 +6533,8 @@
       "r": "https://archive.org/download/pli-hocking-hills/_DSF0292.RAF",
       "x": "https://archive.org/download/pli-hocking-hills/_DSF0292.xmp",
       "c": "https://commons.wikimedia.org/wiki/File:Public_Lands_Institute_-_Hocking_Hills_State_Park_-_003.tif",
-      "commons_n": 3
+      "commons_n": 3,
+      "desc": "Trail through a narrow passage between sandstone walls"
     },
     {
       "f": "Public Lands Institute - Hocking Hills State Park - 004.tif",
@@ -6517,7 +6545,8 @@
       "r": "https://archive.org/download/pli-hocking-hills/_DSF0300.RAF",
       "x": "https://archive.org/download/pli-hocking-hills/_DSF0300.xmp",
       "c": "https://commons.wikimedia.org/wiki/File:Public_Lands_Institute_-_Hocking_Hills_State_Park_-_004.tif",
-      "commons_n": 4
+      "commons_n": 4,
+      "desc": "Trail along the base of a sandstone cliff, hemlocks in front"
     },
     {
       "f": "Public Lands Institute - Hocking Hills State Park - 005.tif",
@@ -6528,7 +6557,8 @@
       "r": "https://archive.org/download/pli-hocking-hills/_DSF0303.RAF",
       "x": "https://archive.org/download/pli-hocking-hills/_DSF0303.xmp",
       "c": "https://commons.wikimedia.org/wiki/File:Public_Lands_Institute_-_Hocking_Hills_State_Park_-_005.tif",
-      "commons_n": 5
+      "commons_n": 5,
+      "desc": "Honeycomb weathering on a sandstone face"
     },
     {
       "f": "Public Lands Institute - Hocking Hills State Park - 006.tif",
@@ -6539,7 +6569,8 @@
       "r": "https://archive.org/download/pli-hocking-hills/_DSF0304.RAF",
       "x": "https://archive.org/download/pli-hocking-hills/_DSF0304.xmp",
       "c": "https://commons.wikimedia.org/wiki/File:Public_Lands_Institute_-_Hocking_Hills_State_Park_-_006.tif",
-      "commons_n": 6
+      "commons_n": 6,
+      "desc": "Eroded sandstone walls meeting in a narrow cleft"
     },
     {
       "f": "Public Lands Institute - Hocking Hills State Park - 007.tif",
@@ -6550,7 +6581,8 @@
       "r": "https://archive.org/download/pli-hocking-hills/_DSF0316.RAF",
       "x": "https://archive.org/download/pli-hocking-hills/_DSF0316.xmp",
       "c": "https://commons.wikimedia.org/wiki/File:Public_Lands_Institute_-_Hocking_Hills_State_Park_-_007.tif",
-      "commons_n": 7
+      "commons_n": 7,
+      "desc": "Tree root running down a crack in a layered sandstone ledge"
     },
     {
       "f": "Public Lands Institute - Hocking Hills State Park - 008.tif",
@@ -6561,7 +6593,8 @@
       "r": "https://archive.org/download/pli-hocking-hills/_DSF0326.RAF",
       "x": "https://archive.org/download/pli-hocking-hills/_DSF0326.xmp",
       "c": "https://commons.wikimedia.org/wiki/File:Public_Lands_Institute_-_Hocking_Hills_State_Park_-_008.tif",
-      "commons_n": 8
+      "commons_n": 8,
+      "desc": "Overhanging sandstone wall with honeycomb weathering, gorge forest beyond"
     },
     {
       "f": "Public Lands Institute - Hocking Hills State Park - 009.tif",
@@ -6572,7 +6605,8 @@
       "r": "https://archive.org/download/pli-hocking-hills/_DSF0349.RAF",
       "x": "https://archive.org/download/pli-hocking-hills/_DSF0349.xmp",
       "c": "https://commons.wikimedia.org/wiki/File:Public_Lands_Institute_-_Hocking_Hills_State_Park_-_009.tif",
-      "commons_n": 9
+      "commons_n": 9,
+      "desc": "Daylight through an opening in a sandstone cave, seen from inside"
     },
     {
       "f": "Public Lands Institute - Hocking Hills State Park - 010.tif",
@@ -6583,7 +6617,8 @@
       "r": "https://archive.org/download/pli-hocking-hills/_DSF0360.RAF",
       "x": "https://archive.org/download/pli-hocking-hills/_DSF0360.xmp",
       "c": "https://commons.wikimedia.org/wiki/File:Public_Lands_Institute_-_Hocking_Hills_State_Park_-_010.tif",
-      "commons_n": 10
+      "commons_n": 10,
+      "desc": "Sandstone cave passage opening onto daylight"
     },
     {
       "f": "Public Lands Institute - Hocking Hills State Park - 011.tif",
@@ -6594,7 +6629,8 @@
       "r": "https://archive.org/download/pli-hocking-hills/_DSF0392.RAF",
       "x": "https://archive.org/download/pli-hocking-hills/_DSF0392.xmp",
       "c": "https://commons.wikimedia.org/wiki/File:Public_Lands_Institute_-_Hocking_Hills_State_Park_-_011.tif",
-      "commons_n": 11
+      "commons_n": 11,
+      "desc": "Recess at the foot of a layered sandstone cliff"
     },
     {
       "f": "Public Lands Institute - Hocking Hills State Park - 012.tif",
@@ -6605,7 +6641,8 @@
       "r": "https://archive.org/download/pli-hocking-hills/_DSF0400.RAF",
       "x": "https://archive.org/download/pli-hocking-hills/_DSF0400.xmp",
       "c": "https://commons.wikimedia.org/wiki/File:Public_Lands_Institute_-_Hocking_Hills_State_Park_-_012.tif",
-      "commons_n": 12
+      "commons_n": 12,
+      "desc": "Still pool below a stepped sandstone ledge"
     },
     {
       "f": "Public Lands Institute - Hocking Hills State Park - 013.tif",
@@ -6616,7 +6653,8 @@
       "r": "https://archive.org/download/pli-hocking-hills/_DSF0413.RAF",
       "x": "https://archive.org/download/pli-hocking-hills/_DSF0413.xmp",
       "c": "https://commons.wikimedia.org/wiki/File:Public_Lands_Institute_-_Hocking_Hills_State_Park_-_013.tif",
-      "commons_n": 13
+      "commons_n": 13,
+      "desc": "Bare sandstone creek bed with a small stone arch bridge at right"
     },
     {
       "f": "Public Lands Institute - Hocking Hills State Park - 014.tif",
@@ -6627,7 +6665,8 @@
       "r": "https://archive.org/download/pli-hocking-hills/_DSF0414.RAF",
       "x": "https://archive.org/download/pli-hocking-hills/_DSF0414.xmp",
       "c": "https://commons.wikimedia.org/wiki/File:Public_Lands_Institute_-_Hocking_Hills_State_Park_-_014.tif",
-      "commons_n": 14
+      "commons_n": 14,
+      "desc": "Shallow pools on a sandstone gorge floor between overhanging walls"
     }
   ],
   "arc-of-appalachia": [
@@ -8169,7 +8208,8 @@
       "r": "https://archive.org/download/pli-fort-ancient-earthworks/_DSF4649.RAF",
       "x": "https://archive.org/download/pli-fort-ancient-earthworks/_DSF4649.xmp",
       "c": "https://commons.wikimedia.org/wiki/File:Public_Lands_Institute_-_Fort_Ancient_Earthworks_and_Nature_Preserve_-_001.tif",
-      "commons_n": 1
+      "commons_n": 1,
+      "desc": "Low grass-covered mound at the edge of the woods, with mown lawn in front"
     },
     {
       "f": "Public Lands Institute - Fort Ancient Earthworks and Nature Preserve - 002.tif",
@@ -8180,7 +8220,8 @@
       "r": "https://archive.org/download/pli-fort-ancient-earthworks/_DSF4653.RAF",
       "x": "https://archive.org/download/pli-fort-ancient-earthworks/_DSF4653.xmp",
       "c": "https://commons.wikimedia.org/wiki/File:Public_Lands_Institute_-_Fort_Ancient_Earthworks_and_Nature_Preserve_-_002.tif",
-      "commons_n": 2
+      "commons_n": 2,
+      "desc": "Ravine head dropping away through second-growth forest"
     },
     {
       "f": "Public Lands Institute - Fort Ancient Earthworks and Nature Preserve - 003.tif",
@@ -8191,7 +8232,8 @@
       "r": "https://archive.org/download/pli-fort-ancient-earthworks/_DSF4654.RAF",
       "x": "https://archive.org/download/pli-fort-ancient-earthworks/_DSF4654.xmp",
       "c": "https://commons.wikimedia.org/wiki/File:Public_Lands_Institute_-_Fort_Ancient_Earthworks_and_Nature_Preserve_-_003.tif",
-      "commons_n": 3
+      "commons_n": 3,
+      "desc": "Open hardwood forest floor with a broken snag and fallen logs"
     },
     {
       "f": "Public Lands Institute - Fort Ancient Earthworks and Nature Preserve - 004.tif",
@@ -8202,7 +8244,8 @@
       "r": "https://archive.org/download/pli-fort-ancient-earthworks/_DSF4657.RAF",
       "x": "https://archive.org/download/pli-fort-ancient-earthworks/_DSF4657.xmp",
       "c": "https://commons.wikimedia.org/wiki/File:Public_Lands_Institute_-_Fort_Ancient_Earthworks_and_Nature_Preserve_-_004.tif",
-      "commons_n": 4
+      "commons_n": 4,
+      "desc": "Wooded earthen wall rising behind a path through the forest"
     },
     {
       "f": "Public Lands Institute - Fort Ancient Earthworks and Nature Preserve - 005.tif",
@@ -8213,7 +8256,8 @@
       "r": "https://archive.org/download/pli-fort-ancient-earthworks/_DSF4659.RAF",
       "x": "https://archive.org/download/pli-fort-ancient-earthworks/_DSF4659.xmp",
       "c": "https://commons.wikimedia.org/wiki/File:Public_Lands_Institute_-_Fort_Ancient_Earthworks_and_Nature_Preserve_-_005.tif",
-      "commons_n": 5
+      "commons_n": 5,
+      "desc": "Wooded ravine below an earthen embankment"
     },
     {
       "f": "Public Lands Institute - Fort Ancient Earthworks and Nature Preserve - 006.tif",
@@ -8224,7 +8268,8 @@
       "r": "https://archive.org/download/pli-fort-ancient-earthworks/_DSF4672.RAF",
       "x": "https://archive.org/download/pli-fort-ancient-earthworks/_DSF4672.xmp",
       "c": "https://commons.wikimedia.org/wiki/File:Public_Lands_Institute_-_Fort_Ancient_Earthworks_and_Nature_Preserve_-_006.tif",
-      "commons_n": 6
+      "commons_n": 6,
+      "desc": "Steep earthen wall rising out of the forest undergrowth"
     },
     {
       "f": "Public Lands Institute - Fort Ancient Earthworks and Nature Preserve - 007.tif",
@@ -8235,7 +8280,8 @@
       "r": "https://archive.org/download/pli-fort-ancient-earthworks/_DSF4674.RAF",
       "x": "https://archive.org/download/pli-fort-ancient-earthworks/_DSF4674.xmp",
       "c": "https://commons.wikimedia.org/wiki/File:Public_Lands_Institute_-_Fort_Ancient_Earthworks_and_Nature_Preserve_-_007.tif",
-      "commons_n": 7
+      "commons_n": 7,
+      "desc": "Wooded embankment slope with a trail railing beyond"
     }
   ],
   "miamisburg-mound": [
@@ -8397,7 +8443,8 @@
       "r": "https://archive.org/download/pli-serpent-mound/_DSF4727.RAF",
       "x": "https://archive.org/download/pli-serpent-mound/_DSF4727.xmp",
       "c": "https://commons.wikimedia.org/wiki/File:Public_Lands_Institute_-_Serpent_Mound_-_001.tif",
-      "commons_n": 1
+      "commons_n": 1,
+      "desc": "Low curving earthen embankment of the effigy in mown grass, with a grove of bare hardwoods behind it"
     },
     {
       "f": "Public Lands Institute - Serpent Mound - 002.tif",
@@ -8408,7 +8455,8 @@
       "r": "https://archive.org/download/pli-serpent-mound/_DSF4753.RAF",
       "x": "https://archive.org/download/pli-serpent-mound/_DSF4753.xmp",
       "c": "https://commons.wikimedia.org/wiki/File:Public_Lands_Institute_-_Serpent_Mound_-_002.tif",
-      "commons_n": 2
+      "commons_n": 2,
+      "desc": "Ohio Brush Creek below the bluff, shallow and clear, lined with autumn hardwoods and an overhanging sycamore limb"
     },
     {
       "f": "Public Lands Institute - Serpent Mound - 003.tif",
@@ -8419,7 +8467,8 @@
       "r": "https://archive.org/download/pli-serpent-mound/_DSF4757.RAF",
       "x": "https://archive.org/download/pli-serpent-mound/_DSF4757.xmp",
       "c": "https://commons.wikimedia.org/wiki/File:Public_Lands_Institute_-_Serpent_Mound_-_003.tif",
-      "commons_n": 3
+      "commons_n": 3,
+      "desc": "Dolomite outcrop on the wooded bluff slope, among young trees and autumn undergrowth"
     },
     {
       "f": "Public Lands Institute - Serpent Mound - 004.tif",
@@ -8430,7 +8479,8 @@
       "r": "https://archive.org/download/pli-serpent-mound/_DSF4770.RAF",
       "x": "https://archive.org/download/pli-serpent-mound/_DSF4770.xmp",
       "c": "https://commons.wikimedia.org/wiki/File:Public_Lands_Institute_-_Serpent_Mound_-_004.tif",
-      "commons_n": 4
+      "commons_n": 4,
+      "desc": "Mown embankment of the effigy under tree shadow, with bare hardwoods along the rise"
     },
     {
       "f": "Public Lands Institute - Serpent Mound - 005.tif",
@@ -8441,7 +8491,8 @@
       "r": "https://archive.org/download/pli-serpent-mound/_DSF4772.RAF",
       "x": "https://archive.org/download/pli-serpent-mound/_DSF4772.xmp",
       "c": "https://commons.wikimedia.org/wiki/File:Public_Lands_Institute_-_Serpent_Mound_-_005.tif",
-      "commons_n": 5
+      "commons_n": 5,
+      "desc": "Two rises of the effigy body in mown grass, with hardwoods and evergreens behind"
     }
   ],
   "charlestown-state-park": [

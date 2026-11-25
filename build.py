@@ -253,6 +253,21 @@ def camera_filename(entry):
     raise ValueError(f'cannot derive camera filename for entry {entry!r}')
 
 
+def commons_download_url(filepath_url):
+    """Direct upload.wikimedia.org URL with ?download for a Special:FilePath
+    TIFF link. Commons stores originals under the md5 of the underscored file
+    name, and ?download makes the server send Content-Disposition: attachment,
+    so the TIFF saves without leaving the page (Special:FilePath drops the
+    query string on its redirect, so it cannot do this itself)."""
+    if not filepath_url or 'Special:FilePath/' not in filepath_url:
+        return filepath_url or None
+    from urllib.parse import unquote
+    name = unquote(filepath_url.split('Special:FilePath/', 1)[1]).replace(' ', '_')
+    h = hashlib.md5(name.encode('utf-8')).hexdigest()
+    return (f'https://upload.wikimedia.org/wikipedia/commons/{h[0]}/{h[:2]}/'
+            f'{quote(name, safe="()!*,;:@$~")}?download')
+
+
 def image_records(slug, entries):
     """Template-facing view of a site's photos.json entries, in caption order."""
     out = []
@@ -264,9 +279,11 @@ def image_records(slug, entries):
             'caption_index': str(i + 1),
             'date': e.get('d', '') or '',
             'tif_url': e.get('t') or None,
+            'tif_download': commons_download_url(e.get('t')),
             'commons_page': e.get('c') or None,
             'raw': e.get('r') or None,
             'xmp': e.get('x') or None,
+            'desc': (e.get('desc') or '').strip().rstrip('.'),
         })
     return out
 
@@ -337,12 +354,18 @@ USE_REPORT_EMAIL = 'contact@publiclandsinstitute.net'
 FRAME_REQUEST_EMAIL = ''
 
 
-def image_alt(site, agency, caption_index, date=''):
-    """Plain descriptive alt text: site, state, capture month, caption number,
-    agency."""
+def image_alt(site, agency, caption_index, date='', desc=''):
+    """Plain descriptive alt text. With a per-photo description (photos.json
+    "desc": what the frame shows) it leads with that, then site, state and
+    month; without one, site, state, month, caption number and agency."""
     state = STATE_NAMES.get(site['state'], site['state'])
-    alt = f'{site["name"]}, {state}: photograph {caption_index}'
     when = format_obs_date(date[:7]) if date else ''
+    if desc:
+        alt = f'{desc}. {site["name"]}, {state}'
+        if when:
+            alt += f', {when}'
+        return alt
+    alt = f'{site["name"]}, {state}: photograph {caption_index}'
     if when:
         alt += f', {when}'
     if agency:
@@ -356,7 +379,8 @@ def image_object(site, agency, img, total, license_page):
     place and its central fact rather than only a caption number."""
     state = STATE_NAMES.get(site['state'], site['state'])
     when = format_obs_date(img['date'][:7]) if img.get('date') else ''
-    desc = f'{site["name"]}, {state}'
+    desc = f'{img["desc"]}. ' if img.get('desc') else ''
+    desc += f'{site["name"]}, {state}'
     desc += f', photographed {when}.' if when else '.'
     summary = (site.get('summary') or '').strip()
     if summary:
@@ -611,18 +635,21 @@ def observations_for_site(site, entries):
 
 
 def make_use_block(slug, observations):
-    """'Use this image' terms + per-image TIFF / Commons links."""
+    """'Use this image' terms + per-image TIFF / RAW / XMP download links."""
     page_url = f'{SITE_URL}/sites/{slug}.html'
     rows = ''
     for obs in observations:
         for img in obs['images']:
-            links = ''
-            if img['tif_url']:
-                links += f'<a href="{img["tif_url"]}">TIFF</a>'
-            if img['commons_page']:
-                links += f'<a href="{img["commons_page"]}" target="_blank" rel="noopener">Commons</a>'
-            if not links:
+            if img['tif_download']:
+                ext = img['tif_download'].split('?')[0].rsplit('.', 1)[-1].upper()
+                label = 'TIFF' if ext in ('TIF', 'TIFF') else ext
+                links = f'<a href="{img["tif_download"]}" download>{label}</a>'
+            else:
                 links = '<span class="use-pending">Uploading</span>'
+            links += (f'<a href="{img["raw"]}" download>RAW</a>' if img['raw']
+                      else '<span></span>')
+            links += (f'<a href="{img["xmp"]}" download>XMP</a>' if img['xmp']
+                      else '<span></span>')
             rows += (f'      <li><span class="use-n">{img["caption_index"]}</span>'
                      f'<span class="use-file">{img["camera_filename"]}</span>{links}</li>\n')
     if not rows:
@@ -788,11 +815,11 @@ def make_site_page(site, all_sites, photos, meta=None):
         for img in obs['images']:
             caption = f'{name} {img["caption_index"]}'
             date_str = f' &middot; {img["date"]}' if img['date'] else ''
-            tif_attr = f' data-tif="{img["tif_url"]}"' if img['tif_url'] else ''
+            tif_attr = f' data-tif="{img["tif_download"]}"' if img['tif_download'] else ''
             commons_attr = f' data-commons="{img["commons_page"]}"' if img['commons_page'] else ''
             raw_attr = f' data-raw="{img["raw"]}"' if img['raw'] else ''
             xmp_attr = f' data-xmp="{img["xmp"]}"' if img['xmp'] else ''
-            alt = esc(image_alt(site, agency, img['caption_index'], img['date']))
+            alt = esc(image_alt(site, agency, img['caption_index'], img['date'], img['desc']))
             images_html += f'''    <figure class="ph"{tif_attr}{commons_attr}{raw_attr}{xmp_attr}>
       <a href="../{img["jpg"]}" download title="{caption}">
         <img src="../{img["jpg"]}" alt="{alt}" loading="lazy"/>
@@ -844,7 +871,7 @@ def make_site_page(site, all_sites, photos, meta=None):
   .use-list {{ list-style: none; margin-top: 14px; }}
   .use-list li {{
     display: grid;
-    grid-template-columns: 2.5em 1fr max-content max-content;
+    grid-template-columns: 2.5em 1fr max-content max-content max-content;
     gap: 18px;
     align-items: baseline;
     padding: 4px 0;
@@ -1086,7 +1113,7 @@ def make_gallery_page(all_sites, photos, meta=None):
         for e in g['imgs']:
             img = e['img']
             caption = f'{name} {img["caption_index"]}'
-            alt = esc(image_alt(site, agency, img['caption_index'], img['date']))
+            alt = esc(image_alt(site, agency, img['caption_index'], img['date'], img['desc']))
             obj = image_object(site, agency, img, n_site, f'{SITE_URL}/sites/{slug}.html#use')
             obj['thumbnailUrl'] = f'{SITE_URL}/{e["thumb"]}'
             ld_objects.append(obj)
