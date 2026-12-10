@@ -61,7 +61,7 @@ html, body { height: 100%; font-family: 'Inter', sans-serif; background: var(--i
 #suggest-toggle a { color: inherit; opacity: 0.6; margin-left: 6px; text-transform: none; letter-spacing: 0.04em; }
 #intro { position: fixed; bottom: 44px; right: 32px; z-index: 5; max-width: 340px; margin: 0; padding: 12px 14px; background: rgba(18,18,18,0.85); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); border: 1px solid rgba(255,255,255,0.15); font-family: 'Inter', sans-serif; font-size: 11px; font-weight: 300; line-height: 1.55; letter-spacing: 0.02em; color: rgba(232,232,232,0.72); pointer-events: none; }
 #intro .intro-asof { display: block; margin-top: 4px; color: rgba(232,232,232,0.5); }
-#legend[style*="block"] ~ #intro { display: none; }
+#legend.visible ~ #intro, body.touched #intro { display: none; }
 #legend { position: fixed; bottom: 32px; right: 32px; z-index: 10; background: rgba(18,18,18,0.85); backdrop-filter: blur(8px); border: 1px solid rgba(255,255,255,0.15); padding: 14px 16px; min-width: 200px; display: none; max-height: calc(100vh - 64px); overflow-y: auto; }
 .legend-item .legend-n { margin-left: auto; padding-left: 14px; opacity: 0.5; font-variant-numeric: tabular-nums; }
 #legend.visible { display: block; }
@@ -839,6 +839,7 @@ searchInput.addEventListener('keydown', e => {
   else if (e.key==='Escape') { clearSearch(); searchInput.blur(); }
 });
 document.addEventListener('click', e => { if (!searchBox.contains(e.target)) searchResults.classList.remove('visible'); });
+document.addEventListener('click', () => document.body.classList.add('touched'), { capture: true, once: true });
 </script>
 </body>
 </html>
