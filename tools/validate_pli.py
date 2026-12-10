@@ -269,6 +269,18 @@ def main():
     else:
         report(6, 'PASS', 'every site has narrative text or the exact standard none-found text')
 
+    # ── Check 7: calendar notation is BCE/CE, never BC/AD ─────────────────────
+    era_rx = re.compile(r'\d\s*(?:BC|AD)\b|\bAD\s*\d')
+    era_problems = [f'{s["slug"]}: {k}' for s in sites for k, v in s.items()
+                    if isinstance(v, str) and era_rx.search(v)]
+    with open(os.path.join(ROOT, 'glossary.html')) as f:
+        if era_rx.search(f.read()):
+            era_problems.append('glossary.html')
+    if era_problems:
+        report(7, 'FAIL', 'BC/AD dates (use BCE/CE):\n    ' + '\n    '.join(era_problems))
+    else:
+        report(7, 'PASS', 'dates use BCE/CE')
+
     if failures:
         print(f'\n{failures} check(s) failed')
         return 1

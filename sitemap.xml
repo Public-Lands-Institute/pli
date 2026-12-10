@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <url><loc>https://publiclandsinstitute.net/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://publiclandsinstitute.net/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://publiclandsinstitute.net/photographs.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://publiclandsinstitute.net/archive.html</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://publiclandsinstitute.net/about.html</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://publiclandsinstitute.net/glossary.html</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://publiclandsinstitute.net/contribute.html</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://publiclandsinstitute.net/prospective.html</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://publiclandsinstitute.net/use.html</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://publiclandsinstitute.net/press.html</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://publiclandsinstitute.net/changes.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://publiclandsinstitute.net/about.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://publiclandsinstitute.net/glossary.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://publiclandsinstitute.net/contribute.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://publiclandsinstitute.net/prospective.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://publiclandsinstitute.net/use.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://publiclandsinstitute.net/press.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://publiclandsinstitute.net/changes.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://publiclandsinstitute.net/data/pli-sites.geojson</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://publiclandsinstitute.net/data/pli-sites.csv</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://publiclandsinstitute.net/sites/carter-caves-state-resort-park.html</loc><lastmod>2026-12-09</lastmod>
@@ -47,7 +47,7 @@
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/hemlock-cliffs/_DSF4807.jpg</image:loc></image:image>
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/hemlock-cliffs/_DSF4813.jpg</image:loc></image:image>
   </url>
-  <url><loc>https://publiclandsinstitute.net/sites/wesley-chapel-gulf.html</loc><lastmod>2026-12-09</lastmod>
+  <url><loc>https://publiclandsinstitute.net/sites/wesley-chapel-gulf.html</loc><lastmod>2026-12-10</lastmod>
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/wesley-chapel-gulf/_DSF4834.jpg</image:loc></image:image>
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/wesley-chapel-gulf/_DSF4837.jpg</image:loc></image:image>
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/wesley-chapel-gulf/_DSF4838.jpg</image:loc></image:image>
@@ -303,7 +303,7 @@
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/lathrop-state-park/_DSF3669.jpg</image:loc></image:image>
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/lathrop-state-park/_DSF3671.jpg</image:loc></image:image>
   </url>
-  <url><loc>https://publiclandsinstitute.net/sites/mesa-verde-national-park.html</loc><lastmod>2026-12-09</lastmod>
+  <url><loc>https://publiclandsinstitute.net/sites/mesa-verde-national-park.html</loc><lastmod>2026-12-10</lastmod>
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/mesa-verde-national-park/_DSF3509.jpg</image:loc></image:image>
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/mesa-verde-national-park/_DSF3512.jpg</image:loc></image:image>
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/mesa-verde-national-park/_DSF3517.jpg</image:loc></image:image>
@@ -320,7 +320,7 @@
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/mesa-verde-national-park/_DSF3613.jpg</image:loc></image:image>
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/mesa-verde-national-park/_DSF3618.jpg</image:loc></image:image>
   </url>
-  <url><loc>https://publiclandsinstitute.net/sites/bears-ears-national-monument.html</loc><lastmod>2026-12-09</lastmod>
+  <url><loc>https://publiclandsinstitute.net/sites/bears-ears-national-monument.html</loc><lastmod>2026-12-10</lastmod>
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/bears-ears-national-monument/_DSF3451.jpg</image:loc></image:image>
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/bears-ears-national-monument/_DSF3454.jpg</image:loc></image:image>
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/bears-ears-national-monument/_DSF3462.jpg</image:loc></image:image>
@@ -332,7 +332,7 @@
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/bears-ears-national-monument/_DSF3483.jpg</image:loc></image:image>
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/bears-ears-national-monument/_DSF3494.jpg</image:loc></image:image>
   </url>
-  <url><loc>https://publiclandsinstitute.net/sites/arches-national-park.html</loc><lastmod>2026-12-09</lastmod>
+  <url><loc>https://publiclandsinstitute.net/sites/arches-national-park.html</loc><lastmod>2026-12-10</lastmod>
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/arches-national-park/_DSF3254.jpg</image:loc></image:image>
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/arches-national-park/_DSF3257.jpg</image:loc></image:image>
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/arches-national-park/_DSF3261.jpg</image:loc></image:image>
@@ -494,7 +494,7 @@
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/mississippi-palisades-state-park/_DSF2494.jpg</image:loc></image:image>
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/mississippi-palisades-state-park/_DSF2495.jpg</image:loc></image:image>
   </url>
-  <url><loc>https://publiclandsinstitute.net/sites/mounds-state-park.html</loc><lastmod>2026-12-09</lastmod>
+  <url><loc>https://publiclandsinstitute.net/sites/mounds-state-park.html</loc><lastmod>2026-12-10</lastmod>
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/mounds-state-park/_DSF2411.jpg</image:loc></image:image>
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/mounds-state-park/_DSF2419.jpg</image:loc></image:image>
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/mounds-state-park/_DSF2421.jpg</image:loc></image:image>
@@ -506,7 +506,7 @@
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/mounds-state-park/_DSF2449.jpg</image:loc></image:image>
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/mounds-state-park/_DSF2454.jpg</image:loc></image:image>
   </url>
-  <url><loc>https://publiclandsinstitute.net/sites/pine-hills-nature-preserve.html</loc><lastmod>2026-12-09</lastmod>
+  <url><loc>https://publiclandsinstitute.net/sites/pine-hills-nature-preserve.html</loc><lastmod>2026-12-10</lastmod>
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/pine-hills-nature-preserve/_DSF2289.jpg</image:loc></image:image>
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/pine-hills-nature-preserve/_DSF2291.jpg</image:loc></image:image>
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/pine-hills-nature-preserve/_DSF2294.jpg</image:loc></image:image>
@@ -523,7 +523,7 @@
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/prophetstown-state-park/_DSF2390.jpg</image:loc></image:image>
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/prophetstown-state-park/_DSF2406.jpg</image:loc></image:image>
   </url>
-  <url><loc>https://publiclandsinstitute.net/sites/shades-state-park.html</loc><lastmod>2026-12-09</lastmod>
+  <url><loc>https://publiclandsinstitute.net/sites/shades-state-park.html</loc><lastmod>2026-12-10</lastmod>
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/shades-state-park/_DSF2249.jpg</image:loc></image:image>
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/shades-state-park/_DSF2255.jpg</image:loc></image:image>
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/shades-state-park/_DSF2258.jpg</image:loc></image:image>
@@ -538,7 +538,7 @@
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/shades-state-park/_DSF2280.jpg</image:loc></image:image>
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/shades-state-park/_DSF2284.jpg</image:loc></image:image>
   </url>
-  <url><loc>https://publiclandsinstitute.net/sites/fort-hill-state-memorial.html</loc><lastmod>2026-12-09</lastmod>
+  <url><loc>https://publiclandsinstitute.net/sites/fort-hill-state-memorial.html</loc><lastmod>2026-12-10</lastmod>
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/fort-hill-state-memorial/_DSF2221.jpg</image:loc></image:image>
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/fort-hill-state-memorial/_DSF2222.jpg</image:loc></image:image>
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/fort-hill-state-memorial/_DSF2224.jpg</image:loc></image:image>
@@ -547,7 +547,7 @@
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/fort-hill-state-memorial/_DSF2236.jpg</image:loc></image:image>
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/fort-hill-state-memorial/_DSF2244.jpg</image:loc></image:image>
   </url>
-  <url><loc>https://publiclandsinstitute.net/sites/cuyahoga-valley-national-park.html</loc><lastmod>2026-12-09</lastmod>
+  <url><loc>https://publiclandsinstitute.net/sites/cuyahoga-valley-national-park.html</loc><lastmod>2026-12-10</lastmod>
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/cuyahoga-valley-national-park/_DSF2130.jpg</image:loc></image:image>
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/cuyahoga-valley-national-park/_DSF2131.jpg</image:loc></image:image>
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/cuyahoga-valley-national-park/_DSF2144.jpg</image:loc></image:image>
@@ -564,19 +564,19 @@
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/krejci-dump/_DSF2109.jpg</image:loc></image:image>
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/krejci-dump/_DSF2110.jpg</image:loc></image:image>
   </url>
-  <url><loc>https://publiclandsinstitute.net/sites/flint-ridge-state-memorial.html</loc><lastmod>2026-12-09</lastmod>
+  <url><loc>https://publiclandsinstitute.net/sites/flint-ridge-state-memorial.html</loc><lastmod>2026-12-10</lastmod>
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/flint-ridge-state-memorial/_DSF2066.jpg</image:loc></image:image>
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/flint-ridge-state-memorial/_DSF2071.jpg</image:loc></image:image>
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/flint-ridge-state-memorial/_DSF2074.jpg</image:loc></image:image>
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/flint-ridge-state-memorial/_DSF2079.jpg</image:loc></image:image>
   </url>
-  <url><loc>https://publiclandsinstitute.net/sites/octagon-earthworks.html</loc><lastmod>2026-12-09</lastmod>
+  <url><loc>https://publiclandsinstitute.net/sites/octagon-earthworks.html</loc><lastmod>2026-12-10</lastmod>
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/octagon-earthworks/_DSF2041.jpg</image:loc></image:image>
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/octagon-earthworks/_DSF2048.jpg</image:loc></image:image>
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/octagon-earthworks/_DSF2050.jpg</image:loc></image:image>
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/octagon-earthworks/_DSF2052.jpg</image:loc></image:image>
   </url>
-  <url><loc>https://publiclandsinstitute.net/sites/newark-earthworks.html</loc><lastmod>2026-12-09</lastmod>
+  <url><loc>https://publiclandsinstitute.net/sites/newark-earthworks.html</loc><lastmod>2026-12-10</lastmod>
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/newark-earthworks/_DSF2000.jpg</image:loc></image:image>
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/newark-earthworks/_DSF2001.jpg</image:loc></image:image>
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/newark-earthworks/_DSF2002.jpg</image:loc></image:image>
@@ -643,7 +643,7 @@
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/pointe-mouillee-state-game-area/_DSF1853.jpg</image:loc></image:image>
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/pointe-mouillee-state-game-area/_DSF1855.jpg</image:loc></image:image>
   </url>
-  <url><loc>https://publiclandsinstitute.net/sites/edge-of-appalachia.html</loc><lastmod>2026-12-09</lastmod>
+  <url><loc>https://publiclandsinstitute.net/sites/edge-of-appalachia.html</loc><lastmod>2026-12-10</lastmod>
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/edge-of-appalachia/_DSF1641.jpg</image:loc></image:image>
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/edge-of-appalachia/_DSF1644.jpg</image:loc></image:image>
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/edge-of-appalachia/_DSF1651.jpg</image:loc></image:image>
@@ -661,7 +661,7 @@
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/edge-of-appalachia/_DSF1691.jpg</image:loc></image:image>
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/edge-of-appalachia/_DSF1693.jpg</image:loc></image:image>
   </url>
-  <url><loc>https://publiclandsinstitute.net/sites/st-annes-woods-and-wetlands.html</loc><lastmod>2026-12-09</lastmod>
+  <url><loc>https://publiclandsinstitute.net/sites/st-annes-woods-and-wetlands.html</loc><lastmod>2026-12-10</lastmod>
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/st-annes-woods-and-wetlands/_DSF1610.jpg</image:loc></image:image>
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/st-annes-woods-and-wetlands/_DSF1611.jpg</image:loc></image:image>
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/st-annes-woods-and-wetlands/_DSF1615.jpg</image:loc></image:image>
@@ -674,7 +674,7 @@
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/st-annes-woods-and-wetlands/_DSF1637.jpg</image:loc></image:image>
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/st-annes-woods-and-wetlands/_DSF1640.jpg</image:loc></image:image>
   </url>
-  <url><loc>https://publiclandsinstitute.net/sites/red-river-gorge-geological-area.html</loc><lastmod>2026-12-09</lastmod>
+  <url><loc>https://publiclandsinstitute.net/sites/red-river-gorge-geological-area.html</loc><lastmod>2026-12-10</lastmod>
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/red-river-gorge-geological-area/_DSF1505.jpg</image:loc></image:image>
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/red-river-gorge-geological-area/_DSF1542.jpg</image:loc></image:image>
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/red-river-gorge-geological-area/_DSF1564.jpg</image:loc></image:image>
@@ -687,7 +687,7 @@
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/red-river-gorge-geological-area/_DSF1603.jpg</image:loc></image:image>
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/red-river-gorge-geological-area/_DSF1606.jpg</image:loc></image:image>
   </url>
-  <url><loc>https://publiclandsinstitute.net/sites/seip-earthworks.html</loc><lastmod>2026-12-09</lastmod>
+  <url><loc>https://publiclandsinstitute.net/sites/seip-earthworks.html</loc><lastmod>2026-12-10</lastmod>
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/seip-earthworks/_DSF1388.jpg</image:loc></image:image>
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/seip-earthworks/_DSF1394.jpg</image:loc></image:image>
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/seip-earthworks/_DSF1399.jpg</image:loc></image:image>
@@ -697,14 +697,14 @@
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/seip-earthworks/_DSF1423.jpg</image:loc></image:image>
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/seip-earthworks/_DSF1426.jpg</image:loc></image:image>
   </url>
-  <url><loc>https://publiclandsinstitute.net/sites/rocky-fork-state-park.html</loc><lastmod>2026-12-09</lastmod>
+  <url><loc>https://publiclandsinstitute.net/sites/rocky-fork-state-park.html</loc><lastmod>2026-12-10</lastmod>
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/rocky-fork-state-park/_DSF1473.jpg</image:loc></image:image>
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/rocky-fork-state-park/_DSF1479.jpg</image:loc></image:image>
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/rocky-fork-state-park/_DSF1480.jpg</image:loc></image:image>
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/rocky-fork-state-park/_DSF1482.jpg</image:loc></image:image>
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/rocky-fork-state-park/_DSF1483.jpg</image:loc></image:image>
   </url>
-  <url><loc>https://publiclandsinstitute.net/sites/hopewell-culture-national-historical-park.html</loc><lastmod>2026-12-09</lastmod>
+  <url><loc>https://publiclandsinstitute.net/sites/hopewell-culture-national-historical-park.html</loc><lastmod>2026-12-10</lastmod>
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/hopewell-culture-national-historical-park/_DSF1437.jpg</image:loc></image:image>
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/hopewell-culture-national-historical-park/_DSF1444.jpg</image:loc></image:image>
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/hopewell-culture-national-historical-park/_DSF1451.jpg</image:loc></image:image>
@@ -745,7 +745,7 @@
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/big-bone-lick/_DSF1229.jpg</image:loc></image:image>
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/big-bone-lick/_DSF1232.jpg</image:loc></image:image>
   </url>
-  <url><loc>https://publiclandsinstitute.net/sites/dinsmore-woods.html</loc><lastmod>2026-12-09</lastmod>
+  <url><loc>https://publiclandsinstitute.net/sites/dinsmore-woods.html</loc><lastmod>2026-12-10</lastmod>
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/dinsmore-woods/_DSF1233.jpg</image:loc></image:image>
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/dinsmore-woods/_DSF1235.jpg</image:loc></image:image>
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/dinsmore-woods/_DSF1236.jpg</image:loc></image:image>
