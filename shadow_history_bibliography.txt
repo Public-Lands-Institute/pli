@@ -1,4 +1,4 @@
-PUBLIC LANDS INSTITUTE — SHADOW HISTORY FIELD BIBLIOGRAPHY
+PUBLIC LANDS INSTITUTE, SHADOW HISTORY FIELD BIBLIOGRAPHY
 Sources consulted for shadow_history field values.
 Generated 2026-11-11.
 
@@ -289,510 +289,510 @@ Macrostrat and Ohio Division of Geological Survey bedrock mapping, queried direc
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 CALDWELL NATURE PRESERVE (Hamilton County, Ohio)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Cincinnati Parks — A History of Caldwell Nature Preserve (site once part of the Symmes Purchase; location of Cincinnati Parks' first nursery; home to a formerly enslaved person; park dated to 1914; no name or further account given)
+Cincinnati Parks, A History of Caldwell Nature Preserve (site once part of the Symmes Purchase; location of Cincinnati Parks' first nursery; home to a formerly enslaved person; park dated to 1914; no name or further account given)
   https://www.cincinnati-oh.gov/cincyparks/visit-a-park/parks-events-calendar/a-history-of-caldwell-nature-preserve/
 
-American Rivers — Urban River Revival: Celebrating Ohio's Mill Creek (1996 listing as the most endangered urban river in the country; three Superfund sites on the banks, 31 other hazardous waste sites, 158 combined and sanitary sewer overflow outfalls)
+American Rivers, Urban River Revival: Celebrating Ohio's Mill Creek (1996 listing as the most endangered urban river in the country; three Superfund sites on the banks, 31 other hazardous waste sites, 158 combined and sanitary sewer overflow outfalls)
   https://www.americanrivers.org/2017/09/urban-river-revival-celebrating-ohios-mill-creek/
 
-CityBeat — Cincinnati's Mill Creek Rising (1992 Ohio Department of Health finding that Mill Creek fish were unsafe to eat; Ohio EPA no body contact recommendation; industrial and packing-house discharge history)
+CityBeat, Cincinnati's Mill Creek Rising (1992 Ohio Department of Health finding that Mill Creek fish were unsafe to eat; Ohio EPA no body contact recommendation; industrial and packing-house discharge history)
   https://www.citybeat.com/news/cincinnatis-mill-creek-rising-12177363/
 
-Mill Creek Restoration Project (now Groundwork Cincinnati Mill Creek) — Caldwell Park & Greenway Trail (park naturalist Olivia Canada on combined sewer overflows near the preserve; MSD-built greenway from the Caldwell playground to West Seymour Avenue; creek bank stabilization, riffles, and J-hook rock structures; Clean Ohio Conservation Fund partnership; 123 acres, gifted by Caldwell family heirs in 1914; trees over 200 years old)
+Mill Creek Restoration Project (now Groundwork Cincinnati Mill Creek), Caldwell Park & Greenway Trail (park naturalist Olivia Canada on combined sewer overflows near the preserve; MSD-built greenway from the Caldwell playground to West Seymour Avenue; creek bank stabilization, riffles, and J-hook rock structures; Clean Ohio Conservation Fund partnership; 123 acres, gifted by Caldwell family heirs in 1914; trees over 200 years old)
   https://cleanmillcreek.wordpress.com/2013/11/25/caldwell-park-playground-greenway-trail/
 
-Metropolitan Sewer District of Greater Cincinnati — Consent Decree and Wet Weather Improvement Plan (2002 federal consent decree with U.S. EPA, Ohio EPA, and ORSANCO; requirement to capture, treat, or remove 85 percent of roughly 14 billion gallons of annual combined sewer overflow and to eliminate sanitary sewer overflows)
+Metropolitan Sewer District of Greater Cincinnati, Consent Decree and Wet Weather Improvement Plan (2002 federal consent decree with U.S. EPA, Ohio EPA, and ORSANCO; requirement to capture, treat, or remove 85 percent of roughly 14 billion gallons of annual combined sewer overflow and to eliminate sanitary sewer overflows)
   https://msdgc.org/programs/wet-weather-program-consent-decree/consent-decree-and-wet-weather-improvement-plan-wwip/
 
-University of Cincinnati Libraries Special Collections — Cincinnati (Ohio) Board of Park Commissioners Records finding aid (park board annual reports, property acquisition records, field journals; consulted for the nursery and residency claims, no individual named in accessible finding-aid material)
+University of Cincinnati Libraries Special Collections, Cincinnati (Ohio) Board of Park Commissioners Records finding aid (park board annual reports, property acquisition records, field journals; consulted for the nursery and residency claims, no individual named in accessible finding-aid material)
   https://findingaids.libraries.uc.edu/repositories/5/resources/401
 
-History of Cincinnati and Hamilton County, Ohio, Millcreek Township chapter — White's and Caldwell's blockhouses and mills at Carthage supplying the settlements within three years of the 1788 Columbia landing; the old Indigenous trail passing near Caldwell's mill westward to the Great Miami and on to North Bend; Major James Caldwell among the dozen households at Carthage in 1821
+History of Cincinnati and Hamilton County, Ohio, Millcreek Township chapter, White's and Caldwell's blockhouses and mills at Carthage supplying the settlements within three years of the 1788 Columbia landing; the old Indigenous trail passing near Caldwell's mill westward to the Great Miami and on to North Bend; Major James Caldwell among the dozen households at Carthage in 1821
   https://hamilton.ohgenweb.org/histhc/333.html
 
-Johnny Molloy, 60 Hikes Within 60 Miles: Cincinnati, chapter 22, Caldwell Park — GPS trailhead coordinates, 89.3-acre donation by J. Nelson Caldwell in 1915, National Recreation Trail designation, forest composition (American beech, red and white oak, sugar maple, shagbark hickory, black cherry, tulip poplar, pawpaw), blue clay deposits along the creek, ridge and ravine elevations
+Johnny Molloy, 60 Hikes Within 60 Miles: Cincinnati, chapter 22, Caldwell Park, GPS trailhead coordinates, 89.3-acre donation by J. Nelson Caldwell in 1915, National Recreation Trail designation, forest composition (American beech, red and white oak, sugar maple, shagbark hickory, black cherry, tulip poplar, pawpaw), blue clay deposits along the creek, ridge and ravine elevations
   https://blog.cincinnatichildrens.org/wp-content/uploads/2013/04/Caldwell-Park.pdf
 
-American Trails, National Recreation Trails database — Caldwell Park Trails, designated January 3 1980 by the U.S. Department of the Interior
+American Trails, National Recreation Trails database, Caldwell Park Trails, designated January 3 1980 by the U.S. Department of the Interior
   https://www.nrtapplication.org/trails/caldwell-park-trails
 
-Macrostrat / Ohio Division of Geological Survey bedrock mapping — queried directly for 39.2016,-84.4924 (Kope Formation, Late Ordovician 450 to 456 Ma, shale 75 percent and limestone 25 percent, gray to bluish gray, 200 to 260 feet thick)
+Macrostrat / Ohio Division of Geological Survey bedrock mapping, queried directly for 39.2016,-84.4924 (Kope Formation, Late Ordovician 450 to 456 Ma, shale 75 percent and limestone 25 percent, gray to bluish gray, 200 to 260 feet thick)
   https://macrostrat.org/api/v2/geologic_units/map?lat=39.2016&lng=-84.4924
 
-Symmes Purchase patent records — patent signed by George Washington September 13 1794 conveying 248,250 acres plus a surveying township between the Great and Little Miami Rivers, running roughly 24 miles north of the Ohio
+Symmes Purchase patent records, patent signed by George Washington September 13 1794 conveying 248,250 acres plus a surveying township between the Great and Little Miami Rivers, running roughly 24 miles north of the Ohio
   https://en.wikipedia.org/wiki/Symmes_Purchase
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 BELL SMITH SPRINGS RECREATION AREA (Pope County, Illinois)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-thesouthern.com — 7 things you may want to know about the Shawnee National Forest in its 80th (Shawnee Purchase Unit established August 1933 under the Weeks Act, covering Gallatin, Hardin, Pope, and Saline counties; farmland purchased from Depression-era families)
+thesouthern.com, 7 things you may want to know about the Shawnee National Forest in its 80th (Shawnee Purchase Unit established August 1933 under the Weeks Act, covering Gallatin, Hardin, Pope, and Saline counties; farmland purchased from Depression-era families)
   https://thesouthern.com/news/local/7-things-you-may-want-to-know-about-the-shawnee-national-forest-in-its-80th/article_32e73a76-b18e-5f53-bb46-e3ea9eee3e29.html
 
-thelandpatents.com — Pope County, Illinois federal land patent records (180 acres from Thomas Cullum et al., 1937; 207 acres via Federal Land Bank, 1939 — parcel-level Shawnee Purchase Unit buyout documentation)
+thelandpatents.com, Pope County, Illinois federal land patent records (180 acres from Thomas Cullum et al., 1937; 207 acres via Federal Land Bank, 1939, parcel-level Shawnee Purchase Unit buyout documentation)
   https://thelandpatents.com/patents/ilfsaa-000043
   https://thelandpatents.com/patents/ilfsaa-000443
 
-USDA Forest Service — Bell Smith Springs (Shawnee National Forest, Hidden Springs Ranger District; five natural community types, canyon geology, Bay Creek watershed, natural bridge)
+USDA Forest Service, Bell Smith Springs (Shawnee National Forest, Hidden Springs Ranger District; five natural community types, canyon geology, Bay Creek watershed, natural bridge)
   https://www.fs.usda.gov/wildflowers/regions/eastern/BellSmithSprings/index.shtml
 
-digitreaties.org — Cession 48 (Treaty with the Kaskaskia / Treaty of Vincennes, August 13 1803) and Cession 96a (Treaty with the confederated Peoria, Kaskaskia, Michigamea, Tamaroa, and Cahokia, September 25 1818)
+digitreaties.org, Cession 48 (Treaty with the Kaskaskia / Treaty of Vincennes, August 13 1803) and Cession 96a (Treaty with the confederated Peoria, Kaskaskia, Michigamea, Tamaroa, and Cahokia, September 25 1818)
   https://digitreaties.org/treaties/cession/48/
   https://digitreaties.org/treaties/cession/96a/
 
-Peoria Tribe of Indians of Oklahoma — History (Kaskaskia removal west of the Mississippi during the War of 1812 era; October 27 1832 union treaty with the Peoria, Osage Reserve, Miami County, Kansas; later relocation to the Quapaw Agency, Ottawa County, Oklahoma)
+Peoria Tribe of Indians of Oklahoma, History (Kaskaskia removal west of the Mississippi during the War of 1812 era; October 27 1832 union treaty with the Peoria, Osage Reserve, Miami County, Kansas; later relocation to the Quapaw Agency, Ottawa County, Oklahoma)
   https://peoriatribe.com/welcome/history/
 
-native-land.ca API — territories and treaties layers queried directly for 37.5186,-88.6561 (Kaskaskia, Myaamia, Kickapoo territory polygons; Cession 48 and Cession 96a treaty polygons)
+native-land.ca API, territories and treaties layers queried directly for 37.5186,-88.6561 (Kaskaskia, Myaamia, Kickapoo territory polygons; Cession 48 and Cession 96a treaty polygons)
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 HOVEY LAKE FISH AND WILDLIFE AREA (Posey County, Indiana)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Munson, Cheryl Ann, Jocelyn C. Turner, and Dru E. McGill — Public Education at the Hovey Lake Archaeological Site, in Indiana Archaeology 10(1) (2015), pp. 44-51, Indiana DNR Division of Historic Preservation and Archaeology (Hovey Lake site 12Po10, A.D. 1400-1650 Caborn-Welborn village; 1996-2007 public education program run explicitly against the backdrop of the Slack Farm and GE Mound looting cases; Bone Bank and Murphy sites requiring emergency/salvage archaeology)
+Munson, Cheryl Ann, Jocelyn C. Turner, and Dru E. McGill, Public Education at the Hovey Lake Archaeological Site, in Indiana Archaeology 10(1) (2015), pp. 44-51, Indiana DNR Division of Historic Preservation and Archaeology (Hovey Lake site 12Po10, A.D. 1400-1650 Caborn-Welborn village; 1996-2007 public education program run explicitly against the backdrop of the Slack Farm and GE Mound looting cases; Bone Bank and Murphy sites requiring emergency/salvage archaeology)
   https://www.in.gov/dnr/historic-preservation/files/hp-2015_ArchaeologyJournal.pdf
 
-Trafficking Culture — Slack Farm case study (1987 looting of 400+ Mississippian burials, Union County, Kentucky; ten diggers paid $10,000 for excavation rights; elevated grave desecration from misdemeanor to felony under Kentucky law)
+Trafficking Culture, Slack Farm case study (1987 looting of 400+ Mississippian burials, Union County, Kentucky; ten diggers paid $10,000 for excavation rights; elevated grave desecration from misdemeanor to felony under Kentucky law)
   https://traffickingculture.org/encyclopedia/case-studies/slack-farm/
 
-Trafficking Culture — GE Mound (Mount Vernon Site) case study (Hopewell mound, Black Township, Posey County, Indiana, discovered and leveled for road fill during General Electric plant construction 1988, looted 1988-89; precedent Archaeological Resources Protection Act prosecution; led to statewide Indiana excavation-permit requirement)
+Trafficking Culture, GE Mound (Mount Vernon Site) case study (Hopewell mound, Black Township, Posey County, Indiana, discovered and leveled for road fill during General Electric plant construction 1988, looted 1988-89; precedent Archaeological Resources Protection Act prosecution; led to statewide Indiana excavation-permit requirement)
   https://traffickingculture.org/encyclopedia/case-studies/ge-mound-mount-vernon-site/
 
-Wikipedia — Hovey Lake-Klein Archeological Site; Mount Vernon Site (GE Mound)
+Wikipedia, Hovey Lake-Klein Archeological Site; Mount Vernon Site (GE Mound)
   https://en.wikipedia.org/wiki/Hovey_Lake-Klein_Archeological_Site
   https://en.wikipedia.org/wiki/Mount_Vernon_Site
 
-Indiana DNR — Hovey Lake Fish and Wildlife Area property page (7,404 acres, 1,400-acre oxbow lake, bald cypress swamp, Division of Fish and Wildlife)
+Indiana DNR, Hovey Lake Fish and Wildlife Area property page (7,404 acres, 1,400-acre oxbow lake, bald cypress swamp, Division of Fish and Wildlife)
   https://www.in.gov/dnr/fish-and-wildlife/properties/hovey-lake-fwa
 
-digitreaties.org — Cession 49 (Treaty of Vincennes with the Piankeshaw, August 27 1804, and companion Delaware treaty of August 18 1804)
+digitreaties.org, Cession 49 (Treaty of Vincennes with the Piankeshaw, August 27 1804, and companion Delaware treaty of August 18 1804)
   https://digitreaties.org/treaties/cession/49/
 
-genealogytrails.com — Posey County, Indiana aborigines (Miami Confederacy, Piankeshaw, Shawnee village at the Wabash-Ohio junction; 2-square-mile Piankeshaw reserve ceded January 3 1818 by principal chief Chekommia)
+genealogytrails.com, Posey County, Indiana aborigines (Miami Confederacy, Piankeshaw, Shawnee village at the Wabash-Ohio junction; 2-square-mile Piankeshaw reserve ceded January 3 1818 by principal chief Chekommia)
   https://genealogytrails.com/ind/posey/aborigines.html
 
-native-land.ca API — territories and treaties layers queried directly for 37.8167,-87.9333 (Myaamia, Piankeshaw, Shawnee territory polygons; Cession 49 treaty polygon)
+native-land.ca API, territories and treaties layers queried directly for 37.8167,-87.9333 (Myaamia, Piankeshaw, Shawnee territory polygons; Cession 49 treaty polygon)
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 FALLS OF THE OHIO STATE PARK (Clark County, Indiana)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Wikipedia — Shippingport, Kentucky (incorporated 1785; peaked at ~600 residents in the 1820s; isolated into an island by the 1825 Louisville and Portland Canal; 1832 flood drove most French residents to Portland; 1937 flood forced remaining families out; 1958 federal condemnation of remaining private property to widen the canal, evicting the last residents)
+Wikipedia, Shippingport, Kentucky (incorporated 1785; peaked at ~600 residents in the 1820s; isolated into an island by the 1825 Louisville and Portland Canal; 1832 flood drove most French residents to Portland; 1937 flood forced remaining families out; 1958 federal condemnation of remaining private property to widen the canal, evicting the last residents)
   https://en.wikipedia.org/wiki/Shippingport,_Kentucky
 
-Wikipedia — Louisville and Portland Canal (chartered 1825, construction began March 1826, completed 1830, bypassing the Falls of the Ohio)
+Wikipedia, Louisville and Portland Canal (chartered 1825, construction began March 1826, completed 1830, bypassing the Falls of the Ohio)
   https://en.wikipedia.org/wiki/Louisville_and_Portland_Canal
 
-Time — "The American Way": Photos From the Great Ohio River Flood of 1937 (Margaret Bourke-White photograph; more than 175,000 mostly Black Louisville residents displaced)
+Time, "The American Way": Photos From the Great Ohio River Flood of 1937 (Margaret Bourke-White photograph; more than 175,000 mostly Black Louisville residents displaced)
   https://time.com/3879426/the-american-way-photos-from-the-great-ohio-river-flood-of-1937/
 
-NPS — Paleontology of Ohio Coral Reef (Falls of the Ohio) National Natural Landmark (~390 Mya Middle Devonian Jeffersonville Limestone fossil beds; 1966 NNL designation)
+NPS, Paleontology of Ohio Coral Reef (Falls of the Ohio) National Natural Landmark (~390 Mya Middle Devonian Jeffersonville Limestone fossil beds; 1966 NNL designation)
   https://www.nps.gov/articles/000/paleontology-of-ohio-coral-reef-nnl.htm
 
-NPS — Falls of the Ohio / Old Clarksville Site (Shawnee, Haudenosaunee, and Delaware named as river travelers who knew the rapids; George Rogers Clark's 1778 Corn Island landing and the 1783-84 platting of Clarksville)
+NPS, Falls of the Ohio / Old Clarksville Site (Shawnee, Haudenosaunee, and Delaware named as river travelers who knew the rapids; George Rogers Clark's 1778 Corn Island landing and the 1783-84 platting of Clarksville)
   https://www.nps.gov/places/falls-of-the-ohio-old-clarksville-site.htm
 
-NPS — Cessions of Land by Indigenous Peoples in the State of Indiana (Royce Cession No. 5, Clark's Grant, excepted from Indian country by the Treaty of Greene Ville, August 3 1795)
+NPS, Cessions of Land by Indigenous Peoples in the State of Indiana (Royce Cession No. 5, Clark's Grant, excepted from Indian country by the Treaty of Greene Ville, August 3 1795)
   https://www.nps.gov/articles/000/cessions-of-land-by-indigenous-peoples-in-the-state-of-indiana.htm
 
-Wikipedia — Clark's Grant; McAlpine Locks and Dam; Falls of the Ohio National Wildlife Conservation Area
+Wikipedia, Clark's Grant; McAlpine Locks and Dam; Falls of the Ohio National Wildlife Conservation Area
   https://en.wikipedia.org/wiki/Clark's_Grant
   https://en.wikipedia.org/wiki/McAlpine_Locks_and_Dam
   https://en.wikipedia.org/wiki/Falls_of_the_Ohio_National_Wildlife_Conservation_Area
 
-Indiana DNR — Falls of the Ohio State Park property page (165 acres, established 1990; 270+ bird species, 125 fish species, Audubon connection; 220-acre fossil bed exposure; low-water viewing season August-October)
+Indiana DNR, Falls of the Ohio State Park property page (165 acres, established 1990; 270+ bird species, 125 fish species, Audubon connection; 220-acre fossil bed exposure; low-water viewing season August-October)
   https://www.in.gov/dnr/state-parks/parks-lakes/falls-of-the-ohio-state-park/
 
-native-land.ca API — territories and treaties layers queried directly for 38.2756,-85.7636 (Osage, Shawnee, Kaskaskia, Myaamia territory polygons; Cession 25 / Treaty of Greenville treaty polygon)
+native-land.ca API, territories and treaties layers queried directly for 38.2756,-85.7636 (Osage, Shawnee, Kaskaskia, Myaamia territory polygons; Cession 25 / Treaty of Greenville treaty polygon)
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 CAVE-IN-ROCK STATE PARK (Hardin County, Illinois)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Wikipedia — James Ford (pirate) (Ford's Ferry Gang, operated 1823 until Ford's death in 1833; associate of John Hart Crenshaw; road from the Crenshaw House to Ford's Ferry a documented route of the Reverse Underground Railroad)
+Wikipedia, James Ford (pirate) (Ford's Ferry Gang, operated 1823 until Ford's death in 1833; associate of John Hart Crenshaw; road from the Crenshaw House to Ford's Ferry a documented route of the Reverse Underground Railroad)
   https://en.wikipedia.org/wiki/James_Ford_(pirate)
 
-Wikipedia — Crenshaw House (Gallatin County, Illinois) (John Hart Crenshaw, salt-works operator; kidnapping and sale of free Black Illinoisans into slavery; the "Old Slave House")
+Wikipedia, Crenshaw House (Gallatin County, Illinois) (John Hart Crenshaw, salt-works operator; kidnapping and sale of free Black Illinoisans into slavery; the "Old Slave House")
   https://en.wikipedia.org/wiki/Crenshaw_House_(Gallatin_County,_Illinois)
 
-Illinois DNR — About Cave-in-Rock (official brochure language: no historical evidence the cave sheltered outlaws Samuel Mason or the Harpe brothers beyond brief stopovers)
+Illinois DNR, About Cave-in-Rock (official brochure language: no historical evidence the cave sheltered outlaws Samuel Mason or the Harpe brothers beyond brief stopovers)
   https://dnr.illinois.gov/parks/about/park.caveinrock.html
   https://dnr.illinois.gov/content/dam/soi/en/web/dnr/publications/documents/00000017.pdf
 
-Illinois State Geological Survey — Guide to the Geology of Cave-In-Rock Area, Hardin County, Illinois (Field Trip Guidebook 2006B, Frankie and Jacobson) (cave developed in the Mississippian St. Louis Limestone; James Ford documented as a Cave-in-Rock-area outlaw)
+Illinois State Geological Survey, Guide to the Geology of Cave-In-Rock Area, Hardin County, Illinois (Field Trip Guidebook 2006B, Frankie and Jacobson) (cave developed in the Mississippian St. Louis Limestone; James Ford documented as a Cave-in-Rock-area outlaw)
   http://library.isgs.illinois.edu/Pubs/pdfs/ftgb/ftgb2006B-caveinrock.pdf
 
-Wikipedia — St. Louis Limestone; Cave-in-Rock State Park; List of National Natural Landmarks in Illinois (204 acres, established 1929, NRHP-listed 1998; confirmed absent from the Illinois NNL list)
+Wikipedia, St. Louis Limestone; Cave-in-Rock State Park; List of National Natural Landmarks in Illinois (204 acres, established 1929, NRHP-listed 1998; confirmed absent from the Illinois NNL list)
   https://en.wikipedia.org/wiki/St._Louis_Limestone
   https://en.wikipedia.org/wiki/Cave-in-Rock_State_Park
   https://en.wikipedia.org/wiki/List_of_National_Natural_Landmarks_in_Illinois
 
-digitreaties.org — Cession 48 and Cession 96a (see Bell Smith Springs entry above; same treaties apply to Hardin County)
+digitreaties.org, Cession 48 and Cession 96a (see Bell Smith Springs entry above; same treaties apply to Hardin County)
   https://digitreaties.org/treaties/cession/48/
   https://digitreaties.org/treaties/cession/96a/
 
-SIU Morris Library — Native American Relations in Illinois before Statehood (Kaskaskia territory to Murphysboro before 1803 removal; Shawneetown established by the French to help control Ohio River traffic; Shawnee allied with Britain, remained until removal after the War of 1812)
+SIU Morris Library, Native American Relations in Illinois before Statehood (Kaskaskia territory to Murphysboro before 1803 removal; Shawneetown established by the French to help control Ohio River traffic; Shawnee allied with Britain, remained until removal after the War of 1812)
   https://scrcexhibits.omeka.net/exhibits/show/sihistory/relations
 
-native-land.ca API — territories and treaties layers queried directly for 37.4686,-88.1558 (Osage, Quapaw, Yuchi, Shawnee, Kaskaskia, Kickapoo territory polygons; Cession 48 and Cession 96a treaty polygons)
+native-land.ca API, territories and treaties layers queried directly for 37.4686,-88.1558 (Osage, Quapaw, Yuchi, Shawnee, Kaskaskia, Kickapoo territory polygons; Cession 48 and Cession 96a treaty polygons)
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 GENERAL BUTLER STATE RESORT PARK (Carroll County, Kentucky)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Wikipedia — General Butler State Resort Park (791 acres, Carroll County, adjoining Carrollton; established August 12, 1931 as Kentucky's sixth state park on ~300 acres of the William O. Butler family farm; developed by the Civilian Conservation Corps; 705 ft elevation; 30-acre Butler Lake; Butler-Turpin State Historic House built 1859; family cemetery on the grounds; confluence of the Kentucky and Ohio rivers)
+Wikipedia, General Butler State Resort Park (791 acres, Carroll County, adjoining Carrollton; established August 12, 1931 as Kentucky's sixth state park on ~300 acres of the William O. Butler family farm; developed by the Civilian Conservation Corps; 705 ft elevation; 30-acre Butler Lake; Butler-Turpin State Historic House built 1859; family cemetery on the grounds; confluence of the Kentucky and Ohio rivers)
   https://en.wikipedia.org/wiki/General_Butler_State_Resort_Park
 
-Living New Deal — General Butler State Park (Butler Memorial Park), Carrollton KY (Civilian Conservation Corps built a camp, dam, stone overlook, and other structures beginning 1933)
+Living New Deal, General Butler State Park (Butler Memorial Park), Carrollton KY (Civilian Conservation Corps built a camp, dam, stone overlook, and other structures beginning 1933)
   https://livingnewdeal.org/sites/general-butler-state-park-butler-memorial-park-carrollton-ky/
 
-StateParks.com — Butler-Turpin State Historic House (1859 Greek Revival house of Major Thomas Langford Butler; household included enslaved people whose names are not known; described as an apparent family of three generations)
+StateParks.com, Butler-Turpin State Historic House (1859 Greek Revival house of Major Thomas Langford Butler; household included enslaved people whose names are not known; described as an apparent family of three generations)
   https://stateparks.com/butler-turpin_state_historic_house_in_kentucky.html
 
 Butler-Turpin State Historic House interpretation, via Kentucky Historic Travels and Genuine Kentucky (three generations of enslaved people lived and are buried on the property in a slave cemetery, a short walk from the Butler family cemetery; the Butler family emancipated enslaved people before the Civil War, most remaining as servants)
   https://www.genuinekentucky.com/kentucky-state-parks/general-butler-state-resort-park/
 
-Notable Kentucky African Americans Database — Carroll County (KY) Enslaved, Free Blacks, and Free Mulattoes, 1850-1870 (enslaved population of Carroll County; census context)
+Notable Kentucky African Americans Database, Carroll County (KY) Enslaved, Free Blacks, and Free Mulattoes, 1850-1870 (enslaved population of Carroll County; census context)
   https://nkaa.uky.edu/nkaa/items/show/2301
 
-Wikipedia — William O. Butler (park's namesake; U.S. Representative and War of 1812 and Mexican-American War general; a slaveholder who opposed the extension of slavery and favored gradual emancipation)
+Wikipedia, William O. Butler (park's namesake; U.S. Representative and War of 1812 and Mexican-American War general; a slaveholder who opposed the extension of slavery and favored gradual emancipation)
   https://en.wikipedia.org/wiki/William_O._Butler
 
-Wikipedia — Butler Family Cemetery (Carroll County; family burial ground on the state park grounds)
+Wikipedia, Butler Family Cemetery (Carroll County; family burial ground on the state park grounds)
   https://en.wikipedia.org/wiki/Butler_Family_Cemetery
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 BIG OAKS NATIONAL WILDLIFE REFUGE (Jefferson, Ripley, and Jennings Counties, Indiana)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-U.S. Fish and Wildlife Service — Big Oaks National Wildlife Refuge (50,000 acres across Jefferson, Ripley, and Jennings Counties; established 2000 on land leased from the U.S. Army; Globally Important Bird Area; one of the largest breeding populations of Henslow's sparrow; ~1,000-acre Indiana Air National Guard inholding; annual acknowledgement-of-danger waiver; ~4,000 acres open around Old Timbers Lake)
+U.S. Fish and Wildlife Service, Big Oaks National Wildlife Refuge (50,000 acres across Jefferson, Ripley, and Jennings Counties; established 2000 on land leased from the U.S. Army; Globally Important Bird Area; one of the largest breeding populations of Henslow's sparrow; ~1,000-acre Indiana Air National Guard inholding; annual acknowledgement-of-danger waiver; ~4,000 acres open around Old Timbers Lake)
   https://www.fws.gov/refuge/big-oaks
 
-Wikipedia — Jefferson Proving Ground (56,000-acre site selected December 1940; residents given 30 to 120 days to vacate; first round fired May 10, 1941; closed September 30, 1995 under BRAC; ~50,000 acres north of the firing line leased to USFWS in 2000; depleted uranium testing)
+Wikipedia, Jefferson Proving Ground (56,000-acre site selected December 1940; residents given 30 to 120 days to vacate; first round fired May 10, 1941; closed September 30, 1995 under BRAC; ~50,000 acres north of the firing line leased to USFWS in 2000; depleted uranium testing)
   https://en.wikipedia.org/wiki/Jefferson_Proving_Ground
 
-U.S. Nuclear Regulatory Commission — Jefferson Proving Ground decommissioning / DU blog (1984-1994 the Army test-fired ~100,000 kg of depleted-uranium tank penetrators under NRC License SUB-1435; impact area still holds ~70,000 kg of DU and ~1.5 million rounds of unexploded ordnance; 2,080-acre DU impact area; more than 24 million rounds fired overall; twice-yearly monitoring of soil, groundwater, surface water, and sediment since 1984; possession-only license with decommissioning-timeliness exemption issued September 2019)
+U.S. Nuclear Regulatory Commission, Jefferson Proving Ground decommissioning / DU blog (1984-1994 the Army test-fired ~100,000 kg of depleted-uranium tank penetrators under NRC License SUB-1435; impact area still holds ~70,000 kg of DU and ~1.5 million rounds of unexploded ordnance; 2,080-acre DU impact area; more than 24 million rounds fired overall; twice-yearly monitoring of soil, groundwater, surface water, and sediment since 1984; possession-only license with decommissioning-timeliness exemption issued September 2019)
   https://www.nrc.gov/info-finder/decommissioning/complex/jefferson-proving-ground-facility
   https://public-blog.nrc-gateway.gov/tag/jefferson-proving-ground/
 
-EcoIndiana — Muscatatuck Watershed (Muscatatuck River basin drains ~730,000 acres of southeastern Indiana including portions of Jefferson, Ripley, and Jennings Counties; Big Creek and Otter Creek drainages)
+EcoIndiana, Muscatatuck Watershed (Muscatatuck River basin drains ~730,000 acres of southeastern Indiana including portions of Jefferson, Ripley, and Jennings Counties; Big Creek and Otter Creek drainages)
   https://ecoindiana.net/watersheds/muscatatuck.html
 
-National Park Service — Cessions of Land by Indigenous Peoples in the State of Indiana (Cession No. 8, treaty of August 21, 1805, with the Miami, Eel River, and Wea, covering the southeastern part of the state)
+National Park Service, Cessions of Land by Indigenous Peoples in the State of Indiana (Cession No. 8, treaty of August 21, 1805, with the Miami, Eel River, and Wea, covering the southeastern part of the state)
   https://www.nps.gov/articles/000/cessions-of-land-by-indigenous-peoples-in-the-state-of-indiana.htm
 
-Wikipedia — Treaty of Grouseland (August 21, 1805, Vincennes; Miami, Eel River, and Wea ceded southeastern Indiana; reserved right to hunt and tap maple sugar in the ceded land; Miami retained claim to the Wabash and its waters)
+Wikipedia, Treaty of Grouseland (August 21, 1805, Vincennes; Miami, Eel River, and Wea ceded southeastern Indiana; reserved right to hunt and tap maple sugar in the ceded land; Miami retained claim to the Wabash and its waters)
   https://en.wikipedia.org/wiki/Treaty_of_Grouseland
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 VERSAILLES STATE PARK (Ripley County, Indiana)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Wikipedia — Versailles State Park (5,988 acres, Ripley County; farmland acquired by the National Park Service in the 1930s and developed by the CCC as a Recreational Demonstration Area; transferred to Indiana 1943; 230-acre Versailles Lake formed 1954 by damming Laughery Creek; 1885 Busching covered bridge; CCC monument dedicated May 21, 2010)
+Wikipedia, Versailles State Park (5,988 acres, Ripley County; farmland acquired by the National Park Service in the 1930s and developed by the CCC as a Recreational Demonstration Area; transferred to Indiana 1943; 230-acre Versailles Lake formed 1954 by damming Laughery Creek; 1885 Busching covered bridge; CCC monument dedicated May 21, 2010)
   https://en.wikipedia.org/wiki/Versailles_State_Park
 
-National Park Service — Recreational Demonstration Areas / Federal Lands to Parks (RDA program established 1934; submarginal lands purchased with Federal Emergency Relief Administration funds and developed under NPS direction; land bought from sub-optimal farmers as Depression relief; retiring submarginal land from cultivation)
+National Park Service, Recreational Demonstration Areas / Federal Lands to Parks (RDA program established 1934; submarginal lands purchased with Federal Emergency Relief Administration funds and developed under NPS direction; land bought from sub-optimal farmers as Depression relief; retiring submarginal land from cultivation)
   https://www.nps.gov/orgs/1508/rda.htm
 
-Indiana DNR — Recreation Demonstration Areas (state history of the RDA program and the Versailles Recreational Demonstration Area)
+Indiana DNR, Recreation Demonstration Areas (state history of the RDA program and the Versailles Recreational Demonstration Area)
   https://secure.in.gov/dnr/state-parks/cultural-resources-and-history/recreation-demonstration-areas/
 
-Indiana Landmarks — Versailles State Park Celebrates 100 Years of Conservation (RDA origins, CCC construction, transfer to the state)
+Indiana Landmarks, Versailles State Park Celebrates 100 Years of Conservation (RDA origins, CCC construction, transfer to the state)
   https://www.indianalandmarks.org/2016/07/100-years-conservation-versailles-state-park/
 
-Laughery Creek Currents — About Laughery Creek (~90-mile Ohio River tributary running through Versailles State Park, emptying into the Ohio between Aurora and Rising Sun)
+Laughery Creek Currents, About Laughery Creek (~90-mile Ohio River tributary running through Versailles State Park, emptying into the Ohio between Aurora and Rising Sun)
   https://laugherycreek.wordpress.com/about-laughery-creek/
 
-Indiana Geological Survey — Dillsboro Formation, Upper Ordovician (Cincinnatian) interbedded limestone and shale of southeastern Indiana; fossiliferous marine strata exposed on lower slopes near Versailles and Madison
+Indiana Geological Survey, Dillsboro Formation, Upper Ordovician (Cincinnatian) interbedded limestone and shale of southeastern Indiana; fossiliferous marine strata exposed on lower slopes near Versailles and Madison
   https://en.wikipedia.org/wiki/Versailles_State_Park
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 CAVE RUN LAKE (Rowan, Bath, Menifee, and Morgan Counties, Kentucky)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Appalachian Historian — Cave Run Lake Dam: Bath County's New Deal Promise and Appalachian Tradeoffs (Flood Control Act of 1936; Farmers valley site selected early 1960s; construction began June 1965; operational February 1974; Corps acquisition of farms, timberland, and homesteads for the permanent and flood pools; families relocated to higher ground or into town; ~3,600-square-mile Licking River basin; cites The History of Cave Run Lake, Rowan County Public Library)
+Appalachian Historian, Cave Run Lake Dam: Bath County's New Deal Promise and Appalachian Tradeoffs (Flood Control Act of 1936; Farmers valley site selected early 1960s; construction began June 1965; operational February 1974; Corps acquisition of farms, timberland, and homesteads for the permanent and flood pools; families relocated to higher ground or into town; ~3,600-square-mile Licking River basin; cites The History of Cave Run Lake, Rowan County Public Library)
   https://appalachianhistorian.org/cave-run-lake-dam-bath-countys-new-deal-promise-and-appalachian-tradeoffs/
 
-U.S. Army Corps of Engineers, Great Lakes and Ohio River Division — Cave Run Lake project page (earth-and-rockfill dam ~148 ft high, half-mile long; 8,270-acre summer pool at elevation 730; 614,100 acre-feet storage; flood control, water supply, water quality, and recreation on the Licking River; Louisville District; recreation within Daniel Boone National Forest)
+U.S. Army Corps of Engineers, Great Lakes and Ohio River Division, Cave Run Lake project page (earth-and-rockfill dam ~148 ft high, half-mile long; 8,270-acre summer pool at elevation 730; 614,100 acre-feet storage; flood control, water supply, water quality, and recreation on the Licking River; Louisville District; recreation within Daniel Boone National Forest)
   https://www.lrd.usace.army.mil/Submit-ArticleCS/Projects/Article/3641194/cave-run-lake/
 
-Wikipedia — Cave Run Lake (Rowan, Morgan, Menifee, and Bath Counties; construction 1965, completed 1973; dam 148 ft; 8,270 acres; 614,100 acre-feet; Licking River; dam coordinates 38 deg 04 min 53 sec N, 83 deg 29 min 29 sec W)
+Wikipedia, Cave Run Lake (Rowan, Morgan, Menifee, and Bath Counties; construction 1965, completed 1973; dam 148 ft; 8,270 acres; 614,100 acre-feet; Licking River; dam coordinates 38 deg 04 min 53 sec N, 83 deg 29 min 29 sec W)
   https://en.wikipedia.org/wiki/Cave_Run_Lake
 
-USGS Professional Paper 1151-H — The Geology of Kentucky: Physiography and Pennsylvanian System (Cumberland Plateau of Pennsylvanian clastic rocks; Pottsville/Cumberland Escarpment of resistant lower-Pennsylvanian sandstone and conglomerate; Lee Formation quartz sandstone; entrenched Licking River)
+USGS Professional Paper 1151-H, The Geology of Kentucky: Physiography and Pennsylvanian System (Cumberland Plateau of Pennsylvanian clastic rocks; Pottsville/Cumberland Escarpment of resistant lower-Pennsylvanian sandstone and conglomerate; Lee Formation quartz sandstone; entrenched Licking River)
   https://pubs.usgs.gov/pp/p1151h/physiography.html
   https://pubs.usgs.gov/pp/p1151h/penn.html
 
-Work, Mason, and others — Mississippian (Early Osagean) Cave Run Lake Ammonoid Fauna, Borden Formation, Northeastern Kentucky (JSTOR) (Early Osagean Borden Formation exposed at Cave Run Lake; marine ammonoid fauna)
+Work, Mason, and others, Mississippian (Early Osagean) Cave Run Lake Ammonoid Fauna, Borden Formation, Northeastern Kentucky (JSTOR) (Early Osagean Borden Formation exposed at Cave Run Lake; marine ammonoid fauna)
   https://www.jstor.org/stable/4095044
 
-NKyTribune — The Licking River: A healthy sign, mussels are thriving, including the endangered fanshell (55 native mussel species and 111 native fish species in the Licking basin; imperiled mussel fauna downstream)
+NKyTribune, The Licking River: A healthy sign, mussels are thriving, including the endangered fanshell (55 native mussel species and 111 native fish species in the Licking basin; imperiled mussel fauna downstream)
   https://nkytribune.com/2015/09/a-the-licking-river-a-healthy-sign-mussels-are-thriving-including-the-endangered-fanshell/
 
-Wikipedia — Daniel Boone National Forest (26 federally listed threatened and endangered species; Indiana bat, Virginia big-eared bat; Weeks Act acquisition from 1916; Cumberland Ranger District)
+Wikipedia, Daniel Boone National Forest (26 federally listed threatened and endangered species; Indiana bat, Virginia big-eared bat; Weeks Act acquisition from 1916; Cumberland Ranger District)
   https://en.wikipedia.org/wiki/Daniel_Boone_National_Forest
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 SILVER LAKE STATE PARK (Oceana County, Michigan)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Wikipedia — Treaty of Detroit (1855) (Treaty with the Ottawa and Chippewa, July 31, 1855; dissolution of the collective Ottawa and Chippewa relationship into individual 40- and 80-acre allotments; reservation townships set aside in Oceana County for the Grand River bands)
+Wikipedia, Treaty of Detroit (1855) (Treaty with the Ottawa and Chippewa, July 31, 1855; dissolution of the collective Ottawa and Chippewa relationship into individual 40- and 80-acre allotments; reservation townships set aside in Oceana County for the Grand River bands)
   https://en.wikipedia.org/wiki/Treaty_of_Detroit_(1855)
 
-Wikipedia — Cobmoosa (Grand River Odawa leader; roughly 1,300 Odawa and Chippewa relocated to Elbridge Township, Oceana County by 1858 under the 1855 treaty; 80-acre allotment along Cobmoosa Lake)
+Wikipedia, Cobmoosa (Grand River Odawa leader; roughly 1,300 Odawa and Chippewa relocated to Elbridge Township, Oceana County by 1858 under the 1855 treaty; 80-acre allotment along Cobmoosa Lake)
   https://en.wikipedia.org/wiki/Cobmoosa
 
-Ziibiwing Center of Anishinabe Culture and Lifeways / Turtle Talk — allotment-era land loss in the Grand River and northern Michigan Odawa communities (allotments sold to lumber interests and lost to tax forfeiture; of more than 1,500 allotments issued in the late 1800s, only a handful remained in tribal hands by 1934)
+Ziibiwing Center of Anishinabe Culture and Lifeways / Turtle Talk, allotment-era land loss in the Grand River and northern Michigan Odawa communities (allotments sold to lumber interests and lost to tax forfeiture; of more than 1,500 allotments issued in the late 1800s, only a handful remained in tribal hands by 1934)
   https://turtletalk.blog/2008/04/15/requiem-for-south-fox-island/
 
-Wikipedia — Silver Lake State Park (Michigan) (Oceana County, Golden Township; 2,936 acres; park origin in a 1920 gift of 25 acres by Carrie E. Mears, daughter of lumber baron Charles Mears; 900 federal acres transferred 1926 as Sand Dunes State Park; consolidated and dedicated 1951; 450-acre ORV area; Little Sable Point Lighthouse, 1874)
+Wikipedia, Silver Lake State Park (Michigan) (Oceana County, Golden Township; 2,936 acres; park origin in a 1920 gift of 25 acres by Carrie E. Mears, daughter of lumber baron Charles Mears; 900 federal acres transferred 1926 as Sand Dunes State Park; consolidated and dedicated 1951; 450-acre ORV area; Little Sable Point Lighthouse, 1874)
   https://en.wikipedia.org/wiki/Silver_Lake_State_Park_(Michigan)
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 SAUGATUCK DUNES STATE PARK (Allegan County, Michigan)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Wikipedia — Dorr E. Felt Mansion (St. Augustine Seminary High School, run by the Chicago Province of the Augustinian friars 1949 to 1977; the seminary plant converted into the minimum-security Saugatuck Dunes Correctional Facility 1977 to 1991; State of Michigan purchase 1977; 44 acres including the 1928 Felt mansion and the prison building sold to Laketown Township for one dollar in 1995)
+Wikipedia, Dorr E. Felt Mansion (St. Augustine Seminary High School, run by the Chicago Province of the Augustinian friars 1949 to 1977; the seminary plant converted into the minimum-security Saugatuck Dunes Correctional Facility 1977 to 1991; State of Michigan purchase 1977; 44 acres including the 1928 Felt mansion and the prison building sold to Laketown Township for one dollar in 1995)
   https://en.wikipedia.org/wiki/Dorr_E._Felt_Mansion
 
-Wikipedia — Saugatuck Dunes State Park (1,000 acres; 2.5 miles of Lake Michigan shoreline; 200-foot wooded dunes; Laketown Township, Allegan County; established 1977; Felt mansion inholding; St. Augustine Seminary land history)
+Wikipedia, Saugatuck Dunes State Park (1,000 acres; 2.5 miles of Lake Michigan shoreline; 200-foot wooded dunes; Laketown Township, Allegan County; established 1977; Felt mansion inholding; St. Augustine Seminary land history)
   https://en.wikipedia.org/wiki/Saugatuck_Dunes_State_Park
 
-Michigan DNR — Saugatuck Dunes Natural Area (300-acre Patty Birkholz Natural Area; Lake Michigan shoreline, open dunes, blowouts, interdunal wetlands, and wooded dunes; federally threatened Pitcher's thistle and other state-listed dune plants)
+Michigan DNR, Saugatuck Dunes Natural Area (300-acre Patty Birkholz Natural Area; Lake Michigan shoreline, open dunes, blowouts, interdunal wetlands, and wooded dunes; federally threatened Pitcher's thistle and other state-listed dune plants)
   https://www.michigan.gov/dnr/places/natural-areas/saugatuck-dunes-natural-area
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 P.J. HOFFMASTER STATE PARK (Muskegon and Ottawa Counties, Michigan)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Chicago State University, Calumet Environmental Resource Center — Vanishing Lake Michigan Sand Dunes: Threats from Mining (Lake Michigan dune sand as the automotive foundry molding-sand standard; strip-mining of the Muskegon and Ottawa county dune coast through the twentieth century)
+Chicago State University, Calumet Environmental Resource Center, Vanishing Lake Michigan Sand Dunes: Threats from Mining (Lake Michigan dune sand as the automotive foundry molding-sand standard; strip-mining of the Muskegon and Ottawa county dune coast through the twentieth century)
   https://www.csu.edu/cerc/documents/VanishingLakeMichiganSandDunes.pdf
 
-Michigan EGLE, Geologic Resources Management — Sand Dune Mining / Sand Dune Protection and Management Act of 1976 (roughly 95 percent of mined Michigan dune sand used as foundry sand for iron casting; regulation of shoreline dune mining)
+Michigan EGLE, Geologic Resources Management, Sand Dune Mining / Sand Dune Protection and Management Act of 1976 (roughly 95 percent of mined Michigan dune sand used as foundry sand for iron casting; regulation of shoreline dune mining)
   https://www.michigan.gov/egle/about/organization/geologic-resources-management/mining/sand-dune
 
-Land Conservancy of West Michigan — Ottawa Sands (a former Ottawa County Lake Michigan dune sand mine worked for more than seventy years; critical dune habitat, Pitcher's thistle, nesting bald eagles)
+Land Conservancy of West Michigan, Ottawa Sands (a former Ottawa County Lake Michigan dune sand mine worked for more than seventy years; critical dune habitat, Pitcher's thistle, nesting bald eagles)
   https://naturenearby.org/portfolio_page/explore/ottawa-sands/
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 WARREN DUNES STATE PARK (Berrien County, Michigan)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Chicago State University, Calumet Environmental Resource Center — Vanishing Lake Michigan Sand Dunes: Threats from Mining (Lake Michigan dune sand as the automotive foundry molding-sand standard; mining in the Warren Dunes area of Berrien County beginning 1949 and continuing under successive companies into the 1970s; Mount Edward operations)
+Chicago State University, Calumet Environmental Resource Center, Vanishing Lake Michigan Sand Dunes: Threats from Mining (Lake Michigan dune sand as the automotive foundry molding-sand standard; mining in the Warren Dunes area of Berrien County beginning 1949 and continuing under successive companies into the 1970s; Mount Edward operations)
   https://www.csu.edu/cerc/documents/VanishingLakeMichiganSandDunes.pdf
 
-Michigan EGLE, Geologic Resources Management — Sand Dune Mining / Sand Dune Protection and Management Act of 1976 (roughly 95 percent of mined Michigan dune sand used as foundry sand for iron casting; regulation of shoreline dune mining)
+Michigan EGLE, Geologic Resources Management, Sand Dune Mining / Sand Dune Protection and Management Act of 1976 (roughly 95 percent of mined Michigan dune sand used as foundry sand for iron casting; regulation of shoreline dune mining)
   https://www.michigan.gov/egle/about/organization/geologic-resources-management/mining/sand-dune
 
-Schrotenboer and Arbogast (Michigan State University) — Locating alternative sand sources for Michigan's foundry industry: A geographical approach (Lake Michigan dune sand in automotive iron casting; foundry molding-sand tonnage)
+Schrotenboer and Arbogast (Michigan State University), Locating alternative sand sources for Michigan's foundry industry: A geographical approach (Lake Michigan dune sand in automotive iron casting; foundry molding-sand tonnage)
   https://people.geo.msu.edu/arbogast/documents/SchrotenboerandArbogast.pdf
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 CHAIN O'LAKES STATE PARK (Noble County, Indiana)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Indiana DNR Division of State Parks — Chain O' Lakes State Park Interpretive Master Plan (2010) (1960 dedication; 1,200 acres raised by Allen, Whitley, and Noble county commissioners plus 300 state acres; farmland, pasture, and orchard land use; year-round homes and seasonal lake cottages torn down in 1960, some rented to visitors before demolition; 1828 Treaty of Carey Mission cession; William Bowen 1830s settlement; kettle lakes, eskers, kame, seeps; Saginaw and Erie glacial lobes; 212 surface acres of water; Northern Lakes natural region oak-hickory forest; autumn olive and multiflora rose invasion; Short's aster, perfoliate bellwort, red baneberry, yellow ladyslipper; Henslow's sparrow; Stanley Schoolhouse built 1915)
+Indiana DNR Division of State Parks, Chain O' Lakes State Park Interpretive Master Plan (2010) (1960 dedication; 1,200 acres raised by Allen, Whitley, and Noble county commissioners plus 300 state acres; farmland, pasture, and orchard land use; year-round homes and seasonal lake cottages torn down in 1960, some rented to visitors before demolition; 1828 Treaty of Carey Mission cession; William Bowen 1830s settlement; kettle lakes, eskers, kame, seeps; Saginaw and Erie glacial lobes; 212 surface acres of water; Northern Lakes natural region oak-hickory forest; autumn olive and multiflora rose invasion; Short's aster, perfoliate bellwort, red baneberry, yellow ladyslipper; Henslow's sparrow; Stanley Schoolhouse built 1915)
   https://www.in.gov/dnr/state-parks/files/sp-ChainOLakes_IMP2010.pdf
 
-Wikipedia — Chain O'Lakes State Park (Indiana) (2,718 acres; 1960 establishment; kettle lakes; Bowen Lake 65 ft deepest, Dock Lake 20 ft shallowest; Stanley School District No. 2 nature center; Chain O'Lakes Correctional Facility established 1967; coordinates 41.33306 N, 85.38056 W)
+Wikipedia, Chain O'Lakes State Park (Indiana) (2,718 acres; 1960 establishment; kettle lakes; Bowen Lake 65 ft deepest, Dock Lake 20 ft shallowest; Stanley School District No. 2 nature center; Chain O'Lakes Correctional Facility established 1967; coordinates 41.33306 N, 85.38056 W)
   https://en.wikipedia.org/wiki/Chain_O%27Lakes_State_Park_(Indiana)
 
-NPS — Cessions of Land by Indigenous Peoples in the State of Indiana (Royce Cession No. 22, second clause of the first article of the Potawatomi treaty of September 20, 1828)
+NPS, Cessions of Land by Indigenous Peoples in the State of Indiana (Royce Cession No. 22, second clause of the first article of the Potawatomi treaty of September 20, 1828)
   https://www.nps.gov/articles/000/cessions-of-land-by-indigenous-peoples-in-the-state-of-indiana.htm
 
-Wikipedia / CPN Cultural Heritage Center — Potawatomi Trail of Death (1838 forced removal of 859 Potawatomi from the Twin Lakes reserve near Plymouth to eastern Kansas, ~660 miles, more than 40 dead, most of them children; Chief Menominee and the Treaty of Tippecanoe reserve)
+Wikipedia / CPN Cultural Heritage Center, Potawatomi Trail of Death (1838 forced removal of 859 Potawatomi from the Twin Lakes reserve near Plymouth to eastern Kansas, ~660 miles, more than 40 dead, most of them children; Chief Menominee and the Treaty of Tippecanoe reserve)
   https://en.wikipedia.org/wiki/Potawatomi_Trail_of_Death
   https://www.potawatomiheritage.com/encyclopedia/trail-of-death/
 
-Indiana DNR Division of Water — Bedrock Aquifer Systems of Whitley County, Indiana (adjacent county; Devonian and Mississippian Coldwater, Ellsworth, and Antrim Shales; Antrim Shale subcrop in the northern third; depth to bedrock up to 360 feet)
+Indiana DNR Division of Water, Bedrock Aquifer Systems of Whitley County, Indiana (adjacent county; Devonian and Mississippian Coldwater, Ellsworth, and Antrim Shales; Antrim Shale subcrop in the northern third; depth to bedrock up to 360 feet)
   https://www.in.gov/dnr/water/files/whitley_bedrock_text.pdf
 
-Indiana IDEM — Upper Elkhart River Watershed Management Plan (South Branch of the Elkhart River headwaters in central Noble County; Elkhart River to the St. Joseph River at Elkhart; Lake Michigan basin)
+Indiana IDEM, Upper Elkhart River Watershed Management Plan (South Branch of the Elkhart River headwaters in central Noble County; Elkhart River to the St. Joseph River at Elkhart; Lake Michigan basin)
   https://www.in.gov/idem/nps/resources/watershed-management-plans/upper-elkhart-river-wmp-58587
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 EAGLE MARSH NATURE PRESERVE (Allen County, Indiana)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Little River Wetlands Project — The Great Marsh (25,000-acre Great Marsh; 1870s-1888 drainage; Fairfield Ditch, Junk Ditch, Graham-McCulloch Ditch; Wabash and Erie Canal along the north edge of Eagle Marsh)
+Little River Wetlands Project, The Great Marsh (25,000-acre Great Marsh; 1870s-1888 drainage; Fairfield Ditch, Junk Ditch, Graham-McCulloch Ditch; Wabash and Erie Canal along the north edge of Eagle Marsh)
   https://www.lrwp.org/thegreatmarsh
 
-Little River Wetlands Project — Eagle Marsh (676-acre 2005 acquisition, drain tile and pumps removed, 500+ acres seeded, 45,000 trees and shrubs, 250+ bird species)
+Little River Wetlands Project, Eagle Marsh (676-acre 2005 acquisition, drain tile and pumps removed, 500+ acres seeded, 45,000 trees and shrubs, 250+ bird species)
   https://www.lrwp.org/eaglemarsh
 
-Little River Wetlands Project — The Little River Valley Story (portage history, Great Marsh drainage, canal along the Little River valley)
+Little River Wetlands Project, The Little River Valley Story (portage history, Great Marsh drainage, canal along the Little River valley)
   https://www.lrwp.org/littlerivervalley
 
-Wikipedia — Eagle Marsh (831 acres, continental divide, U.S. Army Corps of Engineers berm, Asian carp)
+Wikipedia, Eagle Marsh (831 acres, continental divide, U.S. Army Corps of Engineers berm, Asian carp)
   https://en.wikipedia.org/wiki/Eagle_Marsh
 
-Invasive Carp Regional Coordinating Committee / USACE Louisville District — Completed Eagle Marsh berm blocks Asian carp pathway to Great Lakes (December 2015 completion, 1.7 miles, ~7.5 ft high, $4.4 million, mesh screen, 2010 emergency chain-link barrier)
+Invasive Carp Regional Coordinating Committee / USACE Louisville District, Completed Eagle Marsh berm blocks Asian carp pathway to Great Lakes (December 2015 completion, 1.7 miles, ~7.5 ft high, $4.4 million, mesh screen, 2010 emergency chain-link barrier)
   https://www.lrl.usace.army.mil/Media/News-Stories/Article/637195/berm-helps-prevent-asian-carp-migration-at-eagle-marsh-ind/
 
-Wikipedia — Maumee Torrent (Glacial Lake Maumee overtopping the Fort Wayne Moraine sag, scouring the Wabash-Erie Channel that is now the Little River)
+Wikipedia, Maumee Torrent (Glacial Lake Maumee overtopping the Fort Wayne Moraine sag, scouring the Wabash-Erie Channel that is now the Little River)
   https://en.wikipedia.org/wiki/Maumee_Torrent
 
-FortWayne.com — Forming Fort Wayne (Wisconsin glaciation, Fort Wayne Moraine, continental divide, portage geography)
+FortWayne.com, Forming Fort Wayne (Wisconsin glaciation, Fort Wayne Moraine, continental divide, portage geography)
   https://www.fortwayne.com/alongtheheritagetrail/forming-fort-wayne/
 
-Aacimotaatiiyankwi (Myaamia Center) — Delaying Removal 1840 to 1846 (1840 Forks of the Wabash treaty, 1846 forced removal to the Marais des Cygnes River, exempted Meshingomesia, Godfroy, Richardville, and Slocum bands)
+Aacimotaatiiyankwi (Myaamia Center), Delaying Removal 1840 to 1846 (1840 Forks of the Wabash treaty, 1846 forced removal to the Marais des Cygnes River, exempted Meshingomesia, Godfroy, Richardville, and Slocum bands)
   https://aacimotaatiiyankwi.org/2021/08/06/delaying-removal-1840-to-1846/
 
-Indiana Geological and Water Survey — Allen County Bedrock Geology (Upper Devonian Antrim Shale surface bedrock)
+Indiana Geological and Water Survey, Allen County Bedrock Geology (Upper Devonian Antrim Shale surface bedrock)
   https://igs.indiana.edu/AllenCounty/bedrockGeology
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 GREAT SMOKY MOUNTAINS NATIONAL PARK (Sevier/Blount/Cocke Counties, Tennessee; Swain/Haywood Counties, North Carolina)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-NPS — Segregation at Great Smoky Mountains National Park (Superintendent J.R. Eakin 1935 CCC exclusion quote, 1941 Cades Cove segregated-facility proposal, Newfound Gap and Forney Ridge segregated restrooms)
+NPS, Segregation at Great Smoky Mountains National Park (Superintendent J.R. Eakin 1935 CCC exclusion quote, 1941 Cades Cove segregated-facility proposal, Newfound Gap and Forney Ridge segregated restrooms)
   https://www.nps.gov/grsm/learn/historyculture/segregation-at-great-smoky-mountains-national-park.htm
 
-National Parks Conservation Association — Valley of Memories (Cataloochee Valley displacement, 1,100+ tracts condemned, lifetime leaseholder terms)
+National Parks Conservation Association, Valley of Memories (Cataloochee Valley displacement, 1,100+ tracts condemned, lifetime leaseholder terms)
   https://www.npca.org/articles/2021-valley-of-memories
 
-Little River Railroad and Lumber Company Museum — The Story Behind the Story of Great Smoky Mountains National Park (Little River Lumber Co. 1901-1939 operations, rail mileage, board feet cut)
+Little River Railroad and Lumber Company Museum, The Story Behind the Story of Great Smoky Mountains National Park (Little River Lumber Co. 1901-1939 operations, rail mileage, board feet cut)
   https://littleriverrailroad.org/the-story-behind-the-story-of-the-great-smoky-mountains-national-park/
 
-Tennessee Magazine — Before the National Park, Large Parts of the Smokies Were Clear-Cut (Champion Fibre Company, Little River Lumber Company logging history)
+Tennessee Magazine, Before the National Park, Large Parts of the Smokies Were Clear-Cut (Champion Fibre Company, Little River Lumber Company logging history)
   https://www.tnmagazine.org/before-the-national-park-large-parts-of-the-smokies-were-clear-cut/
 
-Tennessee State Museum — The Curious Case of Elkmont, Tennessee: The Ghost Town of the Smoky Mountains (Appalachian Club, condemnation and leaseback, 1992 lease non-renewal)
+Tennessee State Museum, The Curious Case of Elkmont, Tennessee: The Ghost Town of the Smoky Mountains (Appalachian Club, condemnation and leaseback, 1992 lease non-renewal)
   https://tnmuseum.org/Stories/posts/the-curious-case-of-elkmont-tennessee-the-ghost-town-of-the-smoky-mountains
 
-NPS — Cherokee (Trail of Tears context, Tsali, Oconaluftee community, William Holland Thomas)
+NPS, Cherokee (Trail of Tears context, Tsali, Oconaluftee community, William Holland Thomas)
   https://www.nps.gov/grsm/learn/historyculture/cherokee.htm
 
-NPS Geodiversity Atlas — Great Smoky Mountains National Park (Ocoee Supergroup, Neoproterozoic bedrock)
+NPS Geodiversity Atlas, Great Smoky Mountains National Park (Ocoee Supergroup, Neoproterozoic bedrock)
   https://www.nps.gov/articles/nps-geodiversity-atlas-great-smoky-mountains-national-park.htm
 
-NPS — Great Smoky Mountains National Park: World Heritage Site (1983 UNESCO inscription, 1988 Biosphere Reserve)
+NPS, Great Smoky Mountains National Park: World Heritage Site (1983 UNESCO inscription, 1988 Biosphere Reserve)
   https://www.nps.gov/articles/000/great-smoky-mountains-national-park-world-heritage-site.htm
 
-NPS — Threatened and Endangered Species, Great Smoky Mountains National Park
+NPS, Threatened and Endangered Species, Great Smoky Mountains National Park
   https://www.nps.gov/grsm/learn/nature/te-species.htm
 
-NPS — Park Statistics, Great Smoky Mountains National Park (522,427 acres)
+NPS, Park Statistics, Great Smoky Mountains National Park (522,427 acres)
   https://www.nps.gov/grsm/learn/management/statistics.htm
 
-TNGenWeb — Treaty of Washington (Calhoun Treaty), February 27, 1819
+TNGenWeb, Treaty of Washington (Calhoun Treaty), February 27, 1819
   https://www.tngenweb.org/cessions/18190227.html
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 NANTAHALA NATIONAL FOREST (Macon/Swain/Graham/Cherokee/Clay Counties, North Carolina)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Wikipedia — Fontana Dam (1,311 families displaced, 1,047 graves relocated, 60+ miles of roads flooded, 1944 TVA completion)
+Wikipedia, Fontana Dam (1,311 families displaced, 1,047 graves relocated, 60+ miles of roads flooded, 1944 TVA completion)
   https://en.wikipedia.org/wiki/Fontana_Dam
 
-Smoky Mountain Times — Under water: The stories of towns lost to Fontana Lake (Judson, Proctor, Bushnell, Forney and other flooded communities)
+Smoky Mountain Times, Under water: The stories of towns lost to Fontana Lake (Judson, Proctor, Bushnell, Forney and other flooded communities)
   https://www.thesmokymountaintimes.com/local-news/under-water-stories-towns-lost-fontana-lake
 
-ExploreBrysonCity.com — The History of the Road To Nowhere in Bryson City Swain County (6 of 42 planned miles completed, sealed tunnel, cemetery access dispute)
+ExploreBrysonCity.com, The History of the Road To Nowhere in Bryson City Swain County (6 of 42 planned miles completed, sealed tunnel, cemetery access dispute)
   https://www.explorebrysoncity.com/the-history-of-the-road-to-nowhere-in-swain-county/
 
-Wikipedia — Joyce Kilmer Memorial Forest (1924 Gennett Lumber Company purchase, 1936 USFS purchase of 13,500 acres, reservoir-flooded rail routes)
+Wikipedia, Joyce Kilmer Memorial Forest (1924 Gennett Lumber Company purchase, 1936 USFS purchase of 13,500 acres, reservoir-flooded rail routes)
   https://en.wikipedia.org/wiki/Joyce_Kilmer_Memorial_Forest
 
-theblueridgehighlander.com — Feature Story and History of Joyce Kilmer Memorial Forest (Gennett Depression-era lumber sales collapse, debt figures)
+theblueridgehighlander.com, Feature Story and History of Joyce Kilmer Memorial Forest (Gennett Depression-era lumber sales collapse, debt figures)
   https://theblueridgehighlander.com/Joyce-Kilmer-Memorial-Forest/history.php
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 BLOOD MOUNTAIN WILDERNESS (Union/Lumpkin County, Georgia)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-NPS History — Mountaineers and Rangers: A History of Federal Forest Management in the Southern Appalachians, 1900-81, Chapter 2 (primary source: April 14, 1911 Gennett Land and Lumber Co. sale of 31,000 acres in Fannin, Union, Lumpkin, and Gilmer Counties at $7/acre; government survey language "thickly settled" but "almost abandoned"; Pfister & Vogel timber lands survey, Union-Fannin counties, December 1911)
+NPS History, Mountaineers and Rangers: A History of Federal Forest Management in the Southern Appalachians, 1900-81, Chapter 2 (primary source: April 14, 1911 Gennett Land and Lumber Co. sale of 31,000 acres in Fannin, Union, Lumpkin, and Gilmer Counties at $7/acre; government survey language "thickly settled" but "almost abandoned"; Pfister & Vogel timber lands survey, Union-Fannin counties, December 1911)
   https://npshistory.com/publications/usfs/region/8/history/chap2.htm
 
-Vogel State Park History (Georgia DNR State Parks) — Vogel family land donation 1927, Pfister & Vogel Leather Company tannery operations
+Vogel State Park History (Georgia DNR State Parks), Vogel family land donation 1927, Pfister & Vogel Leather Company tannery operations
   https://gastateparks.org/sites/default/files/parks/pdf/vogel/Vogel-State-Park-history.pdf
 
-Wikipedia — Vogel State Park (August H. Vogel and Fred Vogel Jr. donation, 65,000-acre regional holdings, bark harvested for Wisconsin tannery, synthetic tanning obsolescence)
+Wikipedia, Vogel State Park (August H. Vogel and Fred Vogel Jr. donation, 65,000-acre regional holdings, bark harvested for Wisconsin tannery, synthetic tanning obsolescence)
   https://en.wikipedia.org/wiki/Vogel_State_Park
 
-Rabun County Historical Society — The Chattahoochee National Forest: An Irony of History (Weeks Act 1911 context, clear-cut logging preceding federal purchase)
+Rabun County Historical Society, The Chattahoochee National Forest: An Irony of History (Weeks Act 1911 context, clear-cut logging preceding federal purchase)
   https://rabunhistory.org/articles/the-chattahoochee-national-forest-an-irony-of-history-the-unintended-consequence-of-clear-cut-logging/
 
-Northern Woodlands — Hemlock and Hide: The Tanbark Industry (bark-peeling practice, "slash-cutting," destructive to trees)
+Northern Woodlands, Hemlock and Hide: The Tanbark Industry (bark-peeling practice, "slash-cutting," destructive to trees)
   https://northernwoodlands.org/articles/article/hemlock-and-hide-the-tanbark-industry-in-old-new-york
 
-Wikipedia — Blood Mountain Wilderness (1991 designation, 7,800 acres, Union/Lumpkin Counties)
+Wikipedia, Blood Mountain Wilderness (1991 designation, 7,800 acres, Union/Lumpkin Counties)
   https://en.wikipedia.org/wiki/Blood_Mountain_Wilderness
 
-Georgia Historical Society — Blood Mountain historical marker (Slaughter Gap battle, Nunnehi tradition)
+Georgia Historical Society, Blood Mountain historical marker (Slaughter Gap battle, Nunnehi tradition)
   https://www.georgiahistory.com/ghmi_marker_updated/blood-mountain/
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 CHATTAHOOCHEE NATIONAL FOREST (north Georgia, multi-county)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Wikipedia — Chattahoochee-Oconee National Forest (acreage, 1936 proclamation, Wilderness Areas, Chattooga Wild and Scenic River)
+Wikipedia, Chattahoochee-Oconee National Forest (acreage, 1936 proclamation, Wilderness Areas, Chattooga Wild and Scenic River)
   https://en.wikipedia.org/wiki/Chattahoochee%E2%80%93Oconee_National_Forest
 
-USGS / academic — Mercury Contamination of Stream Sediment in North Georgia from Former Gold Mines in the Dahlonega Gold Belt
+USGS / academic, Mercury Contamination of Stream Sediment in North Georgia from Former Gold Mines in the Dahlonega Gold Belt
   (legacy mercury contamination from historic hydraulic and stamp-mill gold mining)
 
-wheninyourstate.com — Dahlonega's "Great Intrusion" (1828 gold discovery, ~15,000 miners onto Cherokee land)
+wheninyourstate.com, Dahlonega's "Great Intrusion" (1828 gold discovery, ~15,000 miners onto Cherokee land)
   https://wheninyourstate.com/georgia/dahlonegas-great-intrusion-when-gold-fever-trumped-cherokee-rights/
 
-NPS — Preludes to the Trail of Tears (Georgia gold rush context, Cherokee removal pressure)
+NPS, Preludes to the Trail of Tears (Georgia gold rush context, Cherokee removal pressure)
   https://www.nps.gov/articles/000/preludes-trail-of-tears.htm
 
-Wikipedia — Treaty of New Echota (1835 unauthorized Treaty Party cession, Senate ratification by one vote)
+Wikipedia, Treaty of New Echota (1835 unauthorized Treaty Party cession, Senate ratification by one vote)
   https://en.wikipedia.org/wiki/Treaty_of_New_Echota
 
-Today in Georgia History — Treaty of New Echota
+Today in Georgia History, Treaty of New Echota
   https://www.todayingeorgiahistory.org/tih-georgia-day/treaty-of-new-echota/
 
-aboutnorthgeorgia.com — Civilian Conservation Corps Camps in North Georgia (Camp Enotah, Company 431 SP-2, Vogel State Park)
+aboutnorthgeorgia.com, Civilian Conservation Corps Camps in North Georgia (Camp Enotah, Company 431 SP-2, Vogel State Park)
   https://aboutnorthgeorgia.com
 
-Living New Deal — Vogel State Park (CCC-built recreation infrastructure)
+Living New Deal, Vogel State Park (CCC-built recreation infrastructure)
   https://livingnewdeal.org
 
-Rabun County Historical Society — The Unicoi Turnpike (Cherokee foot trail predecessor, Unicoi Gap, Trail of Tears route)
+Rabun County Historical Society, The Unicoi Turnpike (Cherokee foot trail predecessor, Unicoi Gap, Trail of Tears route)
   https://rabunhistory.org/articles/the-unicoi-turnpike-cherokees-interstate-highway-tolls-and-turkeys/
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 OCMULGEE MOUNDS NATIONAL HISTORICAL PARK (Bibb County, Georgia)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-NPS Geodiversity Atlas — Ocmulgee (bedrock, Ripley Formation, Fall Line geology)
+NPS Geodiversity Atlas, Ocmulgee (bedrock, Ripley Formation, Fall Line geology)
   https://www.nps.gov/articles/nps-geodiversity-atlas-ocmulgee-national-monument-south-carolina.htm
 
-NPS — Acquisition More than Doubles the Size of Ocmulgee Mounds NHP (2019 boundary expansion, current acreage)
+NPS, Acquisition More than Doubles the Size of Ocmulgee Mounds NHP (2019 boundary expansion, current acreage)
   https://www.nps.gov/ocmu/learn/news/acquisition-more-than-doubles-the-size-of-ocmulgee-mounds-national-historical-park.htm
 
-NPS — The Muscogee Nation (Ocmulgee as Muscogee origin site, Bartram 1775, Hitchiti town history)
+NPS, The Muscogee Nation (Ocmulgee as Muscogee origin site, Bartram 1775, Hitchiti town history)
   https://www.nps.gov/ocmu/learn/historyculture/the-muscogee-nation.htm
 
-NPS — Creek Land Cessions (Treaty of Washington 1805, Ocmulgee Old Fields Reserve)
+NPS, Creek Land Cessions (Treaty of Washington 1805, Ocmulgee Old Fields Reserve)
   https://www.nps.gov/ocmu/learn/historyculture/upload/Accessible-Creek-Land-Cessions.pdf
 
-Wikipedia — Treaty of Indian Springs (1821)
+Wikipedia, Treaty of Indian Springs (1821)
   https://en.wikipedia.org/wiki/Treaty_of_Indian_Springs_(1821)
 
-Wikipedia — Treaty of Indian Springs (1825) (William McIntosh cession and execution)
+Wikipedia, Treaty of Indian Springs (1825) (William McIntosh cession and execution)
   https://en.wikipedia.org/wiki/Treaty_of_Indian_Springs_(1825)
 
-New Georgia Encyclopedia — Ocmulgee Mounds
+New Georgia Encyclopedia, Ocmulgee Mounds
   https://www.georgiaencyclopedia.org/articles/history-archaeology/ocmulgee-mounds/
 
-Wikipedia — Ocmulgee Mounds National Historical Park (2019 redesignation, National Historic Landmark status)
+Wikipedia, Ocmulgee Mounds National Historical Park (2019 redesignation, National Historic Landmark status)
   https://en.wikipedia.org/wiki/Ocmulgee_Mounds_National_Historical_Park
 
-Living New Deal — Ocmulgee National Monument (1933-1941 WPA/CWA/FERA/CCC excavation, Arthur Kelly, CCC Camp NM-4 Company 1426)
+Living New Deal, Ocmulgee National Monument (1933-1941 WPA/CWA/FERA/CCC excavation, Arthur Kelly, CCC Camp NM-4 Company 1426)
   https://livingnewdeal.org/sites/ocmulgee-national-monument-macon-ga/
 
-GPB News — Muscogee Nation and Georgia officials cooperate on restoring the sacred (NAGPRA repatriation status, 9 individuals, 37 funerary objects)
+GPB News, Muscogee Nation and Georgia officials cooperate on restoring the sacred (NAGPRA repatriation status, 9 individuals, 37 funerary objects)
   https://www.gpb.org/news/2023/01/06/muscogee-nation-and-georgia-officials-will-cooperate-on-restoring-the-sacred-the
 
-Congress.gov — S.88, 116th Congress (2019 redesignation act)
+Congress.gov, S.88, 116th Congress (2019 redesignation act)
   https://www.congress.gov/bill/116th-congress/senate-bill/88/all-info
 
-DOI — H.R. 8182 (redesignation legislative history)
+DOI, H.R. 8182 (redesignation legislative history)
   https://www.doi.gov/ocl/hr-8182
 
-NPS — Natural Features and Ecosystems (bottomland hardwood forest, canebrakes, wildlife)
+NPS, Natural Features and Ecosystems (bottomland hardwood forest, canebrakes, wildlife)
   https://www.nps.gov/ocmu/learn/nature/naturalfeaturesandecosystems.htm
 
-Wikipedia — Hitchiti (Ochese Creek towns, Hitchiti-English naming of "Creek Indians")
+Wikipedia, Hitchiti (Ochese Creek towns, Hitchiti-English naming of "Creek Indians")
   https://en.wikipedia.org/wiki/Hitchiti
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 HIGH FALLS STATE PARK (Monroe County, Georgia)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-New Georgia Encyclopedia — Monroe County (more than 10,000 enslaved laborers in the county in 1860, nearly two-thirds of the total population; cotton-based agricultural economy)
+New Georgia Encyclopedia, Monroe County (more than 10,000 enslaved laborers in the county in 1860, nearly two-thirds of the total population; cotton-based agricultural economy)
   https://www.georgiaencyclopedia.org/articles/counties-cities-neighborhoods/monroe-county/
 
-Visit Forsyth GA — High Falls and the Weight of Time (1827 gristmill; T.S.M. Bloodworth's mill village of stores, gin, blacksmith shop, and shoe factory; Confederate cavalry under Wheeler burned the mill in November 1864 as Kilpatrick's Union column advanced on Sherman's March to the Sea; Sunny South, December 1893, on roughly $2,000 of stored corn, wheat, meal, and flour destroyed and seventy hogs killed on the spot)
+Visit Forsyth GA, High Falls and the Weight of Time (1827 gristmill; T.S.M. Bloodworth's mill village of stores, gin, blacksmith shop, and shoe factory; Confederate cavalry under Wheeler burned the mill in November 1864 as Kilpatrick's Union column advanced on Sherman's March to the Sea; Sunny South, December 1893, on roughly $2,000 of stored corn, wheat, meal, and flour destroyed and seventy hogs killed on the spot)
   https://visitforsythga.com/high-falls-the-weight-of-time/
 
-New Georgia Encyclopedia — Georgia State Parks (segregated state park system; separate Black-only parks including Yam Grande near Swainsboro, George Washington Carver on Lake Allatoona, Lincoln near Millen, and a section of Georgia Veterans near Cordele; integration pressure in the 1960s)
+New Georgia Encyclopedia, Georgia State Parks (segregated state park system; separate Black-only parks including Yam Grande near Swainsboro, George Washington Carver on Lake Allatoona, Lincoln near Millen, and a section of Georgia Veterans near Cordele; integration pressure in the 1960s)
   https://www.georgiaencyclopedia.org/articles/geography-environment/georgia-state-parks/
 
-High Falls State Park — Wikipedia (Towaliga Falls Power Company dam completed 1904; Georgia Power operation to 1958; Hiwassee Land Company donation to the Georgia Game and Fish Commission July 19, 1961; state park formally established 1966)
+High Falls State Park, Wikipedia (Towaliga Falls Power Company dam completed 1904; Georgia Power operation to 1958; Hiwassee Land Company donation to the Georgia Game and Fish Commission July 19, 1961; state park formally established 1966)
   https://en.wikipedia.org/wiki/High_Falls_State_Park
 
 Note: no roster, payroll, or bill of sale naming enslaved people who worked the High Falls mills has been located in accessible public records. The field states the county-level slave economy the mill village sat inside rather than asserting site-specific labor.
@@ -800,22 +800,22 @@ Note: no roster, payroll, or bill of sale naming enslaved people who worked the 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 OHOOPEE DUNES WILDLIFE MANAGEMENT AREA (Emanuel County, Georgia)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-New Georgia Encyclopedia — Emanuel County (first railroads in the 1870s opening large-scale lumbering; forest-related industry an economic mainstay from the 1870s through the 1960s; longleaf pine supplying sawmills, turpentine stills, and cabinetmakers)
+New Georgia Encyclopedia, Emanuel County (first railroads in the 1870s opening large-scale lumbering; forest-related industry an economic mainstay from the 1870s through the 1960s; longleaf pine supplying sawmills, turpentine stills, and cabinetmakers)
   https://www.georgiaencyclopedia.org/articles/counties-cities-neighborhoods/emanuel-county/
 
-New Georgia Encyclopedia — Naval Stores Industry (North Carolina producers migrating to southeast Georgia's sandy coastal plain in the early 1870s with their equipment and Black laborers, establishing residential villages on large turpentine farms; Georgia the national leader in naval stores 1890 to 1905 and again from the 1920s until the 1960s)
+New Georgia Encyclopedia, Naval Stores Industry (North Carolina producers migrating to southeast Georgia's sandy coastal plain in the early 1870s with their equipment and Black laborers, establishing residential villages on large turpentine farms; Georgia the national leader in naval stores 1890 to 1905 and again from the 1920s until the 1960s)
   https://www.georgiaencyclopedia.org/articles/business-economy/naval-stores-industry/
 
-New Georgia Encyclopedia — Georgia State Parks (Yam Grande near Swainsboro among the Black-only parks Georgia operated under segregation)
+New Georgia Encyclopedia, Georgia State Parks (Yam Grande near Swainsboro among the Black-only parks Georgia operated under segregation)
   https://www.georgiaencyclopedia.org/articles/geography-environment/georgia-state-parks/
 
-Georgia DNR Wildlife Resources Division — Ohoopee Dunes WMA (9,271 acres in Emanuel County; nine legally protected species and more than ten additional species of conservation concern; prescribed fire management)
+Georgia DNR Wildlife Resources Division, Ohoopee Dunes WMA (9,271 acres in Emanuel County; nine legally protected species and more than ten additional species of conservation concern; prescribed fire management)
   https://georgiawildlife.com/ohoopee-dunes-wma
 
-National Park Service — National Natural Landmarks site designations (Camp E. F. Boyd Natural Area, Emanuel County, designated 1974 as a representative upland sand ridge ecosystem of the Coastal Plain; privately owned)
+National Park Service, National Natural Landmarks site designations (Camp E. F. Boyd Natural Area, Emanuel County, designated 1974 as a representative upland sand ridge ecosystem of the Coastal Plain; privately owned)
   https://www.nps.gov/subjects/nnlandmarks/nnl-site-designations.htm
 
-The Nature Conservancy — Ohoopee Dunes Preserve (adjoining Conservancy tract)
+The Nature Conservancy, Ohoopee Dunes Preserve (adjoining Conservancy tract)
   https://www.nature.org/en-us/get-involved/how-to-help/places-we-protect/ohoopee-dunes/
 
 Note: no prosecution for artifact looting in the Ohoopee dune fields appears in accessible public records, and no site-specific record tying Georgia's convict lease system to Emanuel County turpentine operations was located. The field states continuing disturbance and the county's forest economy without asserting either case.
@@ -823,176 +823,176 @@ Note: no prosecution for artifact looting in the Ohoopee dune fields appears in 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 PINCKNEY ISLAND NATIONAL WILDLIFE REFUGE (Beaufort County, South Carolina)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Pinckney Island National Wildlife Refuge — Wikipedia (plantation history, enslaved population figures, 1862 skirmish, USCT cemetery, Bruce/Starr/Barker ownership, 1975 donation)
+Pinckney Island National Wildlife Refuge, Wikipedia (plantation history, enslaved population figures, 1862 skirmish, USCT cemetery, Bruce/Starr/Barker ownership, 1975 donation)
   https://en.wikipedia.org/wiki/Pinckney_Island_National_Wildlife_Refuge
 
-Pinckney Island National Wildlife Refuge — South Carolina Encyclopedia (ownership chain 1736-1985, hydrology, habitat composition)
+Pinckney Island National Wildlife Refuge, South Carolina Encyclopedia (ownership chain 1736-1985, hydrology, habitat composition)
   https://www.scencyclopedia.org/sce/entries/pinckney-island-national-wildlife-refuge/
 
-Pinckney Island National Wildlife Refuge — About Us, U.S. Fish & Wildlife Service (Pinckney family history, Bruce/Starr/Barker ownership, 1975/1985 dates)
+Pinckney Island National Wildlife Refuge, About Us, U.S. Fish & Wildlife Service (Pinckney family history, Bruce/Starr/Barker ownership, 1975/1985 dates)
   https://www.fws.gov/refuge/pinckney-island/about-us
 
-Pinckney Island National Wildlife Refuge — Species, U.S. Fish & Wildlife Service (wildlife list, no current federally listed T&E species documented)
+Pinckney Island National Wildlife Refuge, Species, U.S. Fish & Wildlife Service (wildlife list, no current federally listed T&E species documented)
   https://www.fws.gov/refuge/pinckney-island/species
 
-Pinckney Island, SC — Aug. 1862 — 22nd Massachusetts Volunteer Infantry research site (August 21, 1862 skirmish, Company H Third New Hampshire Volunteers, USCT cemetery detail)
+Pinckney Island, SC, Aug. 1862, 22nd Massachusetts Volunteer Infantry research site (August 21, 1862 skirmish, Company H Third New Hampshire Volunteers, USCT cemetery detail)
   http://twenty-secondscvi.tripod.com/id102.html
 
-People Enslaved by the Pinckneys — The Pinckney Papers Projects, University of South Carolina (enslaved population figures, Crescent/Old Place/Point plantations, 1826 inventory)
+People Enslaved by the Pinckneys, The Pinckney Papers Projects, University of South Carolina (enslaved population figures, Crescent/Old Place/Point plantations, 1826 inventory)
   https://exhibits.library.sc.edu/peopleenslavedbythepinckneys/people-enslaved-by-the-pinckneys/
 
-Mitchelville — Wikipedia (founding 1862, first self-governed freedmen's town, contrast case for Pinckney Island's postwar tenure)
+Mitchelville, Wikipedia (founding 1862, first self-governed freedmen's town, contrast case for Pinckney Island's postwar tenure)
   https://en.wikipedia.org/wiki/Mitchelville
 
-Cusabo — Wikipedia; South Carolina — Indians, Native Americans: Cusabo / Yemassee — sciway.net (Escamacu on Hilton Head, Cusabo confederation towns, Yamasee resettlement and 1715-1717 war)
+Cusabo, Wikipedia; South Carolina, Indians, Native Americans: Cusabo / Yemassee, sciway.net (Escamacu on Hilton Head, Cusabo confederation towns, Yamasee resettlement and 1715-1717 war)
   https://en.wikipedia.org/wiki/Cusabo
   https://www.sciway.net/hist/indians/cusabo.html
   https://www.sciway.net/hist/indians/yemassee.html
 
-Yamasee War — Wikipedia (1715-1717 conflict, Lords Proprietors' response, transition to crown colony)
+Yamasee War, Wikipedia (1715-1717 conflict, Lords Proprietors' response, transition to crown colony)
   https://en.wikipedia.org/wiki/Yamasee_War
 
-Wando Formation (SCQw;1) — USGS Geolex / South Carolina Geological Survey (Late Pleistocene barrier and back-barrier facies, Princess Anne/Pamlico terrace equivalence, isotopic ages ~100 ka)
+Wando Formation (SCQw;1), USGS Geolex / South Carolina Geological Survey (Late Pleistocene barrier and back-barrier facies, Princess Anne/Pamlico terrace equivalence, isotopic ages ~100 ka)
   https://ngmdb.usgs.gov/Geolex/UnitRefs/WandoRefs_4285.html
   https://mrdata.usgs.gov/geology/state/sgmc-unit.php?unit=SCQw%3B1
 
-Secretary Jewell Announces Conservation Success Story in Down-listing of Wood Stork — U.S. Fish & Wildlife Service, 2014 (endangered to threatened reclassification)
+Secretary Jewell Announces Conservation Success Story in Down-listing of Wood Stork, U.S. Fish & Wildlife Service, 2014 (endangered to threatened reclassification)
   https://www.fws.gov/press-release/2014-06/secretary-jewell-announces-conservation-success-story-down-listing-wood-stork
 
-Endangered and Threatened Wildlife and Plants; Removal of the Southeast U.S. Distinct Population Segment of the Wood Stork — Federal Register, 2026-02588 (2026 delisting)
+Endangered and Threatened Wildlife and Plants; Removal of the Southeast U.S. Distinct Population Segment of the Wood Stork, Federal Register, 2026-02588 (2026 delisting)
   https://www.federalregister.gov/documents/2026/02/10/2026-02588/endangered-and-threatened-wildlife-and-plants-removal-of-the-southeast-us-distinct-population
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 CHISHOLM CREEK PARK / GREAT PLAINS NATURE CENTER (Sedgwick County, Kansas)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-57th & North Broadway Superfund Site, Wichita, Kansas — Fact Sheet, June 2018, US EPA (eastern boundary follows Chisholm Creek between 47th and 61st Streets; VOC and 1,4-dioxane groundwater contamination; downgradient public supply well monitoring)
+57th & North Broadway Superfund Site, Wichita, Kansas, Fact Sheet, June 2018, US EPA (eastern boundary follows Chisholm Creek between 47th and 61st Streets; VOC and 1,4-dioxane groundwater contamination; downgradient public supply well monitoring)
   https://www.epa.gov/ks/57th-north-broadway-superfund-site-wichita-kansas-fact-sheet-june-2018
 
-57th and North Broadway Streets Site — Superfund Site Profile, US EPA (32-acre groundwater contamination, VOCs and 1,4-dioxane)
+57th and North Broadway Streets Site, Superfund Site Profile, US EPA (32-acre groundwater contamination, VOCs and 1,4-dioxane)
   https://cumulis.epa.gov/supercpad/SiteProfiles/index.cfm?fuseaction=second.cleanup&id=0700694
 
-North Industrial Corridor (NIC) Site — KDHE (1,440-acre 29th & Mead groundwater contamination, chlorinated solvents, pump-and-treat remediation)
+North Industrial Corridor (NIC) Site, KDHE (1,440-acre 29th & Mead groundwater contamination, chlorinated solvents, pump-and-treat remediation)
   https://www.kdhe.ks.gov/858/North-Industrial-Corridor-NIC-Site
 
-History of Wichita, Kansas — Wikipedia (Wichita refugee return 1863-1864, ~1,800 people, grass-lodge village near mouth of the Little Arkansas, removal to Indian Territory 1867, Mead and Chisholm trading post 1864, town platted 1870)
+History of Wichita, Kansas, Wikipedia (Wichita refugee return 1863-1864, ~1,800 people, grass-lodge village near mouth of the Little Arkansas, removal to Indian Territory 1867, Mead and Chisholm trading post 1864, town platted 1870)
   https://en.wikipedia.org/wiki/History_of_Wichita,_Kansas
 
-Chisholm Creek (Kansas) — Wikipedia (named for Jesse Chisholm; West, Middle, and East forks; joins the Arkansas River in south Wichita)
+Chisholm Creek (Kansas), Wikipedia (named for Jesse Chisholm; West, Middle, and East forks; joins the Arkansas River in south Wichita)
   https://en.wikipedia.org/wiki/Chisholm_Creek_(Kansas)
 
-Treaty with the Osage, 1825 / 1865 — Oklahoma State University treaties archive (cession of Osage claims across Kansas and Oklahoma; 1865 sale of the Kansas Diminished Reserve)
+Treaty with the Osage, 1825 / 1865, Oklahoma State University treaties archive (cession of Osage claims across Kansas and Oklahoma; 1865 sale of the Kansas Diminished Reserve)
   https://treaties.okstate.edu/treaties/treaty-with-the-osage-1825-0217
   https://treaties.okstate.edu/treaties/treaty-with-the-osage-1865-0878
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 LATHROP STATE PARK (Huerfano County, Colorado)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Walsen Coal Mine — Mines of the Colorado Fuel and Iron Company, USC Scalar (Fred Walsen 1876 first mine, largest in Huerfano County)
+Walsen Coal Mine, Mines of the Colorado Fuel and Iron Company, USC Scalar (Fred Walsen 1876 first mine, largest in Huerfano County)
   https://scalar.usc.edu/works/mines-of-the-colorado-fuel-and-iron-company/walsen-coal-mine
 
-Steeped in History — City of Walsenburg (Fred Walsen, 1876 first coal mine, town named for Walsen, "City Built on Coal")
+Steeped in History, City of Walsenburg (Fred Walsen, 1876 first coal mine, town named for Walsen, "City Built on Coal")
   https://www.walsenburg.org/our-history/page/steeped-history
 
-Colorado Coalfield War — Wikipedia (UMWA strike September 1913, Rockefeller-owned CF&I, Walsen/Robinson/Pictou/Cameron mines, Huerfano County company towns)
+Colorado Coalfield War, Wikipedia (UMWA strike September 1913, Rockefeller-owned CF&I, Walsen/Robinson/Pictou/Cameron mines, Huerfano County company towns)
   https://en.wikipedia.org/wiki/Colorado_Coalfield_War
 
-Ludlow Massacre — Wikipedia (Colorado National Guard attack on Ludlow tent colony, 21 killed, April 20, 1914)
+Ludlow Massacre, Wikipedia (Colorado National Guard attack on Ludlow tent colony, 21 killed, April 20, 1914)
   https://en.wikipedia.org/wiki/Ludlow_Massacre
 
-Ludlow; the Battle of Walsenburg — The World Journal (street fighting at Walsenburg, April 28-29, 1914)
+Ludlow; the Battle of Walsenburg, The World Journal (street fighting at Walsenburg, April 28-29, 1914)
   https://worldjournalnewspaper.com/ludlow-the-battle-of-walsenburg/
 
-Walsenburg, Colorado — Wikipedia (Lathrop State Park 2 miles west of city, Walsen Ridge dike on northern boundary, ~500 million tons mined)
+Walsenburg, Colorado, Wikipedia (Lathrop State Park 2 miles west of city, Walsen Ridge dike on northern boundary, ~500 million tons mined)
   https://en.wikipedia.org/wiki/Walsenburg,_Colorado
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 MESA VERDE NATIONAL PARK (Montezuma County, Colorado)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Gustaf Nordenskiöld and the Mesa Verde Region — Colorado Encyclopedia (1891 expedition, Wetherill family, ~600 objects and human remains to the National Museum of Finland, Durango arrest and release)
+Gustaf Nordenskiöld and the Mesa Verde Region, Colorado Encyclopedia (1891 expedition, Wetherill family, ~600 objects and human remains to the National Museum of Finland, Durango arrest and release)
   https://coloradoencyclopedia.org/article/gustaf-nordenskiold-and-mesa-verde-region
 
-Finland Agrees To Return Remains, Some Items Taken From Mesa Verde In 19th Century — National Parks Traveler (2019 repatriation agreement, human remains and funerary objects)
+Finland Agrees To Return Remains, Some Items Taken From Mesa Verde In 19th Century, National Parks Traveler (2019 repatriation agreement, human remains and funerary objects)
   https://www.nationalparkstraveler.org/2019/10/finland-agrees-return-remains-some-items-taken-mesa-verde-19th-century
 
-More than a century ago, a European visitor took more than 600 Native American remains and artifacts from Colorado's Mesa Verde — The Colorado Sun (2019)
+More than a century ago, a European visitor took more than 600 Native American remains and artifacts from Colorado's Mesa Verde, The Colorado Sun (2019)
   https://coloradosun.com/2019/10/10/mesa-verde-remains-nordenskiold/
 
-National Museum of Finland Repatriates Some Mesa Verde Items — Archaeology Magazine (2019)
+National Museum of Finland Repatriates Some Mesa Verde Items, Archaeology Magazine (2019)
   https://www.archaeology.org/news/8101-191011-repatriation-mesa-verde
 
-Gustaf Nordenskiöld — Wikipedia (excavation of 20 graves, artifact rush, role in 1906 Antiquities Act)
+Gustaf Nordenskiöld, Wikipedia (excavation of 20 graves, artifact rush, role in 1906 Antiquities Act)
   https://en.wikipedia.org/wiki/Gustaf_Nordenski%C3%B6ld
 
-Origins of Mesa Verde National Park — Colorado Encyclopedia (1906 establishment, Antiquities Act, 1911 boundary exchange with Ute Mountain Ute land)
+Origins of Mesa Verde National Park, Colorado Encyclopedia (1906 establishment, Antiquities Act, 1911 boundary exchange with Ute Mountain Ute land)
   https://coloradoencyclopedia.org/article/origins-mesa-verde-national-park
 
-Brunot Agreement — Colorado Encyclopedia (1873 cession of ~3.7 million acres of the San Juans)
+Brunot Agreement, Colorado Encyclopedia (1873 cession of ~3.7 million acres of the San Juans)
   https://coloradoencyclopedia.org/article/brunot-agreement
 
-Ute Mountain Ute Tribe — Wikipedia (Weeminuche band, Hunter Act 1895, Ignacio's refusal of allotment, Ute Mountain Tribal Park, McElmo Creek boundary)
+Ute Mountain Ute Tribe, Wikipedia (Weeminuche band, Hunter Act 1895, Ignacio's refusal of allotment, Ute Mountain Tribal Park, McElmo Creek boundary)
   https://en.wikipedia.org/wiki/Ute_Mountain_Ute_Tribe
 
-The Geology of Mesa Verde — National Park Service (Cliff House Sandstone, alcove formation, Mancos Shale / Point Lookout / Menefee / Cliff House sequence)
+The Geology of Mesa Verde, National Park Service (Cliff House Sandstone, alcove formation, Mancos Shale / Point Lookout / Menefee / Cliff House sequence)
   https://www.nps.gov/meve/learn/nature/geology.htm
 
-People — Mesa Verde National Park, National Park Service (26 affiliated tribes; Ancestral Pueblo occupation ca. AD 550-1300)
+People, Mesa Verde National Park, National Park Service (26 affiliated tribes; Ancestral Pueblo occupation ca. AD 550-1300)
   https://www.nps.gov/meve/learn/historyculture/people.htm
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 BEARS EARS NATIONAL MONUMENT (San Juan County, Utah)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Federal Agents Bust Ring of Antiquity Thieves Looting American Indian Sites — U.S. Department of the Interior (June 10, 2009; Operation Cerberus Action, BLM/FBI two-year undercover investigation, two dozen indicted)
+Federal Agents Bust Ring of Antiquity Thieves Looting American Indian Sites, U.S. Department of the Interior (June 10, 2009; Operation Cerberus Action, BLM/FBI two-year undercover investigation, two dozen indicted)
   https://www.doi.gov/news/pressreleases/2009_06_10_releaseA
 
-Blanding artifacts raid raises questions, criticism years later — KSL / Deseret News (James Redd suicide, three deaths, San Juan County looting)
+Blanding artifacts raid raises questions, criticism years later, KSL / Deseret News (James Redd suicide, three deaths, San Juan County looting)
   https://www.ksl.com/article/news/utah/blanding-artifacts-raid-raises-questions-criticism-years-later/46317366
 
-Bears Ears Cultural Area: The Most Vulnerable U.S. Site for Looting, Vandalism, and Grave Robbing — Center for American Progress
+Bears Ears Cultural Area: The Most Vulnerable U.S. Site for Looting, Vandalism, and Grave Robbing, Center for American Progress
   https://www.americanprogress.org/article/bears-ears-cultural-area-the-most-vulnerable-u-s-site-for-looting-vandalism-and-grave-robbing/
 
-Daneros Uranium Mine: A Call for Caution — Grand Canyon Trust (White Canyon, 3 miles from monument, expansion 4.5 to 46 acres, haul to White Mesa Mill)
+Daneros Uranium Mine: A Call for Caution, Grand Canyon Trust (White Canyon, 3 miles from monument, expansion 4.5 to 46 acres, haul to White Mesa Mill)
   https://www.grandcanyontrust.org/blog/daneros-uranium-mine-call-caution/
 
-White Mesa Uranium Mill Update — Grand Canyon Trust (last operating conventional uranium mill, Ute Mountain Ute White Mesa community)
+White Mesa Uranium Mill Update, Grand Canyon Trust (last operating conventional uranium mill, Ute Mountain Ute White Mesa community)
   https://www.grandcanyontrust.org/blog/update-white-mesa-uranium-mill/
 
-Trump's message for tribes: Let them eat yellowcake — High Country News (Four Corners uranium boom, Navajo Nation contamination legacy)
+Trump's message for tribes: Let them eat yellowcake, High Country News (Four Corners uranium boom, Navajo Nation contamination legacy)
   https://www.hcn.org/articles/tribal-affairs-trumps-message-for-tribes-let-them-eat-yellowcake/
 
-Proclamation: Establishment of the Bears Ears National Monument — Obama White House (December 28, 2016)
+Proclamation: Establishment of the Bears Ears National Monument, Obama White House (December 28, 2016)
   https://obamawhitehouse.archives.gov/the-press-office/2016/12/28/proclamation-establishment-bears-ears-national-monument/
 
-Biden expands Bears Ears, reversing Trump cuts (October 8, 2021; 1.36 million acres) — Bears Ears Inter-Tribal Coalition
+Biden expands Bears Ears, reversing Trump cuts (October 8, 2021; 1.36 million acres), Bears Ears Inter-Tribal Coalition
   https://www.bearsearscoalition.org/biden-restores-bears-ears-national-monuments/
 
-Utah tribes secure co-management role for Bears Ears National Monument (2022 cooperative agreement) — Salt Lake Tribune
+Utah tribes secure co-management role for Bears Ears National Monument (2022 cooperative agreement), Salt Lake Tribune
   https://www.sltrib.com/news/environment/2022/06/22/utah-tribes-secure-co/
 
-Navajo Treaty of 1868 and the Long Walk; Manuelito; reservation south of the San Juan River — Utah History to Go / Utah History Encyclopedia
+Navajo Treaty of 1868 and the Long Walk; Manuelito; reservation south of the San Juan River, Utah History to Go / Utah History Encyclopedia
   https://historytogo.utah.gov/uhg-first-peoples-navajo-indians/
 
-Geology of the Pennsylvanian and Permian Cutler Group (Cedar Mesa Sandstone) in the Paradox Basin — U.S. Geological Survey Bulletin 2000-P
+Geology of the Pennsylvanian and Permian Cutler Group (Cedar Mesa Sandstone) in the Paradox Basin, U.S. Geological Survey Bulletin 2000-P
   https://pubs.usgs.gov/bul/b2000p/b2000p.pdf
 
-Butler Wash Ruins — Bureau of Land Management (interpretive trail, Ancestral Puebloan cliff dwelling, four kivas, ca. AD 1200)
+Butler Wash Ruins, Bureau of Land Management (interpretive trail, Ancestral Puebloan cliff dwelling, four kivas, ca. AD 1200)
   https://www.blm.gov/visit/butler-wash-ruins
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ARCHES NATIONAL PARK (Grand County, Utah)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Moab Uranium Mill Tailings Remedial Action (UMTRA) Project — U.S. Department of Energy, Office of Environmental Management (Atlas mill 1956-1984, ~16 million tons tailings, shipping to Crescent Junction from 2009, ~$1B lifecycle cost)
+Moab Uranium Mill Tailings Remedial Action (UMTRA) Project, U.S. Department of Energy, Office of Environmental Management (Atlas mill 1956-1984, ~16 million tons tailings, shipping to Crescent Junction from 2009, ~$1B lifecycle cost)
   https://www.energy.gov/em/moab-uranium-mill-tailings-remedial-action-umtra-project
 
-Overview of the Moab UMTRA Project — U.S. Department of Energy (98%+ of tailings moved as of 2025, completion projected ~2034)
+Overview of the Moab UMTRA Project, U.S. Department of Energy (98%+ of tailings moved as of 2025, completion projected ~2034)
   https://www.energy.gov/em/moab/overview-moab-umtra-project
 
-Moab UMTRA Project — Grand County, Utah Official Website (site one mile from Arches entrance, ~480 acres, ~130-acre tailings pile, Colorado River leaching)
+Moab UMTRA Project, Grand County, Utah Official Website (site one mile from Arches entrance, ~480 acres, ~130-acre tailings pile, Colorado River leaching)
   https://www.grandcountyutah.net/257/Moab-UMTRA-Project
 
-Moab's Uranium Mill Tailings Pile — Intermountain Histories (Atlas Minerals, yellowcake for AEC, Charlie Steen 1952 Mi Vida strike, uranium boom)
+Moab's Uranium Mill Tailings Pile, Intermountain Histories (Atlas Minerals, yellowcake for AEC, Charlie Steen 1952 Mi Vida strike, uranium boom)
   https://www.intermountainhistories.org/items/show/216
 
-Decommissioning of Moab, Utah, Uranium Mill Tailings — WISE Uranium Project
+Decommissioning of Moab, Utah, Uranium Mill Tailings, WISE Uranium Project
   https://www.wise-uranium.org/udmoa.html
 
 Abbey, Edward. Desert Solitaire: A Season in the Wilderness. New York: McGraw-Hill, 1968. (Abbey as Arches ranger 1956-1957; critique of road paving and "industrial tourism")
@@ -1000,28 +1000,28 @@ Abbey, Edward. Desert Solitaire: A Season in the Wilderness. New York: McGraw-Hi
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 BRYCE CANYON NATIONAL PARK (Garfield / Kane Counties, Utah)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Survival of the Southern Paiute — National Park Service
+Survival of the Southern Paiute, National Park Service
   https://www.nps.gov/articles/survival-of-the-southern-paiute.htm
 
-The Termination and Restoration of Utah's Paiute Indian Tribe — Utah Humanities, Beehive Archive
+The Termination and Restoration of Utah's Paiute Indian Tribe, Utah Humanities, Beehive Archive
   https://www.utahhumanities.org/stories/items/show/177
 
-Paiute Indian Tribe of Utah — History (termination, Sen. Watkins, 1980 restoration)
+Paiute Indian Tribe of Utah, History (termination, Sen. Watkins, 1980 restoration)
   https://pitu.gov/
 
-The Paiutes: We Shall Remain — Utah Indian Curriculum Guide (termination Public Law 762, land and population loss)
+The Paiutes: We Shall Remain, Utah Indian Curriculum Guide (termination Public Law 762, land and population loss)
   https://utahindians.org/Curriculum/pdf/HSpaiute.pdf
 
-Indigenous People of Bryce Canyon — Intermountain Histories
+Indigenous People of Bryce Canyon, Intermountain Histories
   https://www.intermountainhistories.org/items/show/787
 
-The Legend People Wayside (Anka-ku-was-a-wits; To-when-an-ung-wa; Indian Dick, 1936) — National Park Service
+The Legend People Wayside (Anka-ku-was-a-wits; To-when-an-ung-wa; Indian Dick, 1936), National Park Service
   https://www.nps.gov/places/000/the-legend-people-wayside.htm
 
-Nature & Nation: The Civilian Conservation Corps in Zion and Bryce Canyon National Parks — Utah State University (Rim Road 1934, campground construction)
+Nature & Nation: The Civilian Conservation Corps in Zion and Bryce Canyon National Parks, Utah State University (Rim Road 1934, campground construction)
   https://digitalcommons.usu.edu/gradreports/1038/
 
-Bryce Canyon National Park — Wikipedia (national monument 1923, national park 1928, Ebenezer Bryce, Union Pacific tourism)
+Bryce Canyon National Park, Wikipedia (national monument 1923, national park 1928, Ebenezer Bryce, Union Pacific tourism)
   https://en.wikipedia.org/wiki/Bryce_Canyon_National_Park
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -1030,61 +1030,61 @@ YELLOWSTONE NATIONAL PARK (Park / Teton Counties, Wyoming; Gallatin / Park Count
 Spence, Mark David. Dispossessing the Wilderness: Indian Removal and the Making of the National Parks.
   New York: Oxford University Press, 1999.
 
-The Tukudika Indians — Yellowstone National Park, National Park Service
+The Tukudika Indians, Yellowstone National Park, National Park Service
   https://www.nps.gov/yell/learn/historyculture/the-tukudika-indians.htm
 
-The Lost History of Yellowstone — Smithsonian Magazine
+The Lost History of Yellowstone, Smithsonian Magazine
   https://www.smithsonianmag.com/history/lost-history-yellowstone-180976518/
 
-Norris and Banishing the Tukudika Shoshone from Yellowstone — Mountain Journal
+Norris and Banishing the Tukudika Shoshone from Yellowstone, Mountain Journal
   https://mountainjournal.org/norris-and-banishing-the-tukudika-shoshone-from-yellowstone/
 
-Indian Removal from Yellowstone National Park — Intermountain Histories
+Indian Removal from Yellowstone National Park, Intermountain Histories
   https://www.intermountainhistories.org/items/show/344
 
-Ward v. Race Horse, 163 U.S. 504 (1896) — Justia
+Ward v. Race Horse, 163 U.S. 504 (1896), Justia
   https://supreme.justia.com/cases/federal/us/163/504/
 
-Ward v. Race Horse — Wikipedia (1895 Jackson Hole incident; overturned by Herrera v. Wyoming, 2019)
+Ward v. Race Horse, Wikipedia (1895 Jackson Hole incident; overturned by Herrera v. Wyoming, 2019)
   https://en.wikipedia.org/wiki/Ward_v._Race_Horse
 
-Treaty of Fort Bridger (1868) — Shoshone-Bannock Tribes
+Treaty of Fort Bridger (1868), Shoshone-Bannock Tribes
   https://www.sbtribes.com/fort-bridger-treaty/
 
-History of Bison Management in Yellowstone — National Park Service
+History of Bison Management in Yellowstone, National Park Service
   https://www.nps.gov/articles/bison-history-yellowstone.htm
 
-What is the Interagency Bison Management Plan (IBMP)? — Buffalo Field Campaign
+What is the Interagency Bison Management Plan (IBMP)?, Buffalo Field Campaign
   https://www.buffalofieldcampaign.org/what-is-the-interagency-bison-management-plan-ibmp
 
-Yellowstone Bison: Interagency Plan and Agencies' Management Need Improvement — U.S. GAO, GAO-08-291
+Yellowstone Bison: Interagency Plan and Agencies' Management Need Improvement, U.S. GAO, GAO-08-291
   https://www.govinfo.gov/content/pkg/GAOREPORTS-GAO-08-291/html/GAOREPORTS-GAO-08-291.htm
 
-Revisiting Brucellosis in the Greater Yellowstone Area (2020) — National Academies of Sciences, Engineering, and Medicine
+Revisiting Brucellosis in the Greater Yellowstone Area (2020), National Academies of Sciences, Engineering, and Medicine
   https://nap.nationalacademies.org/catalog/24750/revisiting-brucellosis-in-the-greater-yellowstone-area
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 BIGHORN NATIONAL FOREST (Sheridan / Johnson / Big Horn / Washakie Counties, Wyoming)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Medicine Wheel/Medicine Mountain: Celebrated and Controversial Landmark — WyoHistory.org
+Medicine Wheel/Medicine Mountain: Celebrated and Controversial Landmark, WyoHistory.org
   https://www.wyohistory.org/encyclopedia/medicine-wheel
 
-Medicine Wheel/Medicine Mountain National Historic Landmark — USDA Forest Service
+Medicine Wheel/Medicine Mountain National Historic Landmark, USDA Forest Service
   https://www.fs.usda.gov/r02/bighorn/natural-resources/arch-cultural/medicine-wheel-medicine-mountain-national-historic
 
-Big Horn, Sheridan counties oppose changes to Medicine Wheel Historic Preservation Plan — Basin Republican Rustler
+Big Horn, Sheridan counties oppose changes to Medicine Wheel Historic Preservation Plan, Basin Republican Rustler
   https://www.basinrepublican-rustler.com/content/big-horn-sheridan-counties-oppose-changes-medicine-wheel-historic-preservation-plan
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 MOUNT RUSHMORE NATIONAL MEMORIAL (Pennington County, South Dakota)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Mount Rushmore sculptor Gutzon Borglum's Ku Klux Klan ties at Stone Mountain — Washington Post (2020)
+Mount Rushmore sculptor Gutzon Borglum's Ku Klux Klan ties at Stone Mountain, Washington Post (2020)
   https://www.washingtonpost.com/history/2020/07/03/mount-rushmore-gutzon-borglum-klan-stone-mountain/
 
-The Sordid History of Mount Rushmore — Smithsonian Magazine
+The Sordid History of Mount Rushmore, Smithsonian Magazine
   https://www.smithsonianmag.com/history/sordid-history-mount-rushmore-180960446/
 
-Civilian Conservation Corps Men Worked at Mount Rushmore — South Dakota CCC Project
+Civilian Conservation Corps Men Worked at Mount Rushmore, South Dakota CCC Project
   https://southdakotaccc.org/mount-rushmore.php
 
 Shaff, Howard, and Audrey Karl Shaff. Six Wars at a Time: The Life and Times of Gutzon Borglum.
@@ -1093,181 +1093,181 @@ Shaff, Howard, and Audrey Karl Shaff. Six Wars at a Time: The Life and Times of 
 Taliaferro, John. Great White Fathers: The Story of the Obsessive Quest to Create Mount Rushmore.
   New York: PublicAffairs, 2002.
 
-United States v. Sioux Nation of Indians, 448 U.S. 371 (1980) — Justia
+United States v. Sioux Nation of Indians, 448 U.S. 371 (1980), Justia
   https://supreme.justia.com/cases/federal/us/448/371/
 
-Treaty of Fort Laramie (1868) — National Archives
+Treaty of Fort Laramie (1868), National Archives
   https://www.archives.gov/milestone-documents/fort-laramie-treaty
 
-Royce Cession 597 — DigiTreaties
+Royce Cession 597, DigiTreaties
   https://digitreaties.org/treaties/cession/597/
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 BLACK HILLS NATIONAL FOREST (Custer / Lawrence / Pennington Counties, South Dakota; Crook / Weston Counties, Wyoming)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Whitewood Creek Superfund Site — EPA
+Whitewood Creek Superfund Site, EPA
   https://cumulis.epa.gov/supercpad/SiteProfiles/index.cfm?fuseaction=second.cleanup&id=0600816
 
-Gilt Edge Mine Superfund Site — EPA
+Gilt Edge Mine Superfund Site, EPA
   https://cumulis.epa.gov/supercpad/cursites/csitinfo.cfm?id=0801668
 
-Case Summary: EPA Recovers Over $30 Million in Past Costs at Gilt Edge Superfund Site — EPA
+Case Summary: EPA Recovers Over $30 Million in Past Costs at Gilt Edge Superfund Site, EPA
   https://www.epa.gov/enforcement/case-summary-epa-recovers-over-30-million-past-costs-gilt-edge-superfund-site
 
-A look inside efforts to clean up mining industry's black eye — South Dakota Public Broadcasting
+A look inside efforts to clean up mining industry's black eye, South Dakota Public Broadcasting
   https://www.sdpb.org/environment/2023-09-20/a-look-inside-efforts-to-clean-up-mining-industry-black-eye
 
-Cleanup of abandoned Black Hills mine on hold for potential re-mining — South Dakota Searchlight
+Cleanup of abandoned Black Hills mine on hold for potential re-mining, South Dakota Searchlight
   https://southdakotasearchlight.com/2023/07/17/cleanup-of-abandoned-black-hills-mine-on-hold-for-potential-re-mining/
 
-Abandoned Uranium Mines in the Black Hills — Black Hills Clean Water Alliance
+Abandoned Uranium Mines in the Black Hills, Black Hills Clean Water Alliance
   https://bhcleanwateralliance.org/abandon-uranium-mines-in-the-black-hills/
 
-Seizure of the Black Hills — Wikipedia
+Seizure of the Black Hills, Wikipedia
   https://en.wikipedia.org/wiki/Seizure_of_the_Black_Hills
 
-United States v. Sioux Nation of Indians, 448 U.S. 371 (1980) — Cornell Legal Information Institute
+United States v. Sioux Nation of Indians, 448 U.S. 371 (1980), Cornell Legal Information Institute
   https://www.law.cornell.edu/supremecourt/text/448/371
 
-Treaty of Fort Laramie (1868) — National Archives
+Treaty of Fort Laramie (1868), National Archives
   https://www.archives.gov/milestone-documents/fort-laramie-treaty
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 BADLANDS NATIONAL PARK (Pennington / Jackson / Oglala Lakota Counties, South Dakota)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Badlands Bombing Range — Wikipedia
+Badlands Bombing Range, Wikipedia
   https://en.wikipedia.org/wiki/Badlands_Bombing_Range
 
-Badlands Aerial Gunnery Range — National Park Service
+Badlands Aerial Gunnery Range, National Park Service
   https://www.nps.gov/articles/000/aerial-gunnery-range.htm
 
-Badlands Gunnery Range — National Park Service
+Badlands Gunnery Range, National Park Service
   https://www.nps.gov/places/badlands-gunnery-range.htm
 
-On Dangerous Ground: Oglala Lakota Land Used as a Bombing Range in World War II is Still Perilous — NMAI Magazine
+On Dangerous Ground: Oglala Lakota Land Used as a Bombing Range in World War II is Still Perilous, NMAI Magazine
   https://www.americanindianmagazine.org/story/Badlands-bombing-range
 
-Three national parks with an explosive past — National Park Explorer
+Three national parks with an explosive past, National Park Explorer
   https://natlpark.com/2025/08/bombing-badlands-nuclear-white-sands/
 
-United States v. Sioux Nation of Indians, 448 U.S. 371 (1980) — Justia / Cornell Legal Information Institute
+United States v. Sioux Nation of Indians, 448 U.S. 371 (1980), Justia / Cornell Legal Information Institute
   https://supreme.justia.com/cases/federal/us/448/371/
 
-Treaty of Fort Laramie (1868) — National Archives
+Treaty of Fort Laramie (1868), National Archives
   https://www.archives.gov/milestone-documents/fort-laramie-treaty
 
-Badlands National Park — Wikipedia
+Badlands National Park, Wikipedia
   https://en.wikipedia.org/wiki/Badlands_National_Park
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 PIPESTONE NATIONAL MONUMENT (Pipestone County, Minnesota)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Pipestone Indian Training School — Wikipedia
+Pipestone Indian Training School, Wikipedia
   https://en.wikipedia.org/wiki/Pipestone_Indian_Training_School
 
-Surveying the Records of Pipestone Indian School — National Native American Boarding School Healing Coalition
+Surveying the Records of Pipestone Indian School, National Native American Boarding School Healing Coalition
   https://boardingschoolhealing.org/surveying-the-records-of-pipestone-indian-school/
 
-Researching the Pipestone Indian School cemetery — Pipestone County Star
+Researching the Pipestone Indian School cemetery, Pipestone County Star
   https://www.pipestonestar.com/articles/researching-the-pipestone-indian-school-cemetary/
 
-Records shed light on Pipestone's Indian boarding school (2024) — MinnPost
+Records shed light on Pipestone's Indian boarding school (2024), MinnPost
   https://www.minnpost.com/greater-minnesota/2024/07/records-shed-light-on-pipestone-indian-boarding-school/
 
-Pipestone Indian Training School — Pipestone County Museum
+Pipestone Indian Training School, Pipestone County Museum
   https://pipestonecountymuseum.com/pipestone-indian-training-school/
 
-Pipestone Indian Reservation — National Park Service
+Pipestone Indian Reservation, National Park Service
   https://home.nps.gov/articles/pipestone-indian-reservation.htm
 
-Yankton Treaty (1858), Article 8 quarry reservation and 1926 Supreme Court ruling — Wikipedia
+Yankton Treaty (1858), Article 8 quarry reservation and 1926 Supreme Court ruling, Wikipedia
   https://en.wikipedia.org/wiki/Yankton_Treaty
 
-Treaty of Traverse des Sioux (1851), Cession 289 — Wikipedia / digitreaties.org
+Treaty of Traverse des Sioux (1851), Cession 289, Wikipedia / digitreaties.org
   https://en.wikipedia.org/wiki/Treaty_of_Traverse_des_Sioux
   https://digitreaties.org/treaties/cession/289/
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 PALISADES STATE PARK (Minnehaha County, South Dakota)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Palisades State Park — South Dakota Game, Fish and Parks
+Palisades State Park, South Dakota Game, Fish and Parks
   https://gfp.sd.gov/parks/detail/palisades-state-park/
 
-Palisades State Park — Atlas Obscura (quarry, WPA construction, 1886 silver rush)
+Palisades State Park, Atlas Obscura (quarry, WPA construction, 1886 silver rush)
   https://www.atlasobscura.com/places/palisades-state-park
 
-Garretson historical marker (quarry and town history) — Historical Marker Database
+Garretson historical marker (quarry and town history), Historical Marker Database
   https://www.hmdb.org/m.asp?m=69089
 
-Palisades State Park land expansion project — South Dakota Parks and Wildlife Foundation
+Palisades State Park land expansion project, South Dakota Parks and Wildlife Foundation
   https://www.parkswildlifefoundation.org/projects/palisades-state-park
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 MISSISSIPPI PALISADES STATE PARK (Carroll County, Illinois)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-EPA Superfund Site Profile — Savanna Army Depot Activity (ID 0501174) (NPL listing 1989, Apple River landfill contamination documentation)
+EPA Superfund Site Profile, Savanna Army Depot Activity (ID 0501174) (NPL listing 1989, Apple River landfill contamination documentation)
   https://cumulis.epa.gov/supercpad/cursites/csitinfo.cfm?id=0501174
 
-ProPublica Bombs in Your Backyard — Savanna Depot Activity (TNT, PCBs, lead, mustard agent, DDT, TCE; Apple River landfill leaching to river; monitoring through 2066)
+ProPublica Bombs in Your Backyard, Savanna Depot Activity (TNT, PCBs, lead, mustard agent, DDT, TCE; Apple River landfill leaching to river; monitoring through 2066)
   https://projects.propublica.org/bombs/installation/IL5213820803002100
 
-Wikipedia — Savanna Army Depot (1917-1995 operational history, BRAC closure 2000, Lost Mound Unit transfer)
+Wikipedia, Savanna Army Depot (1917-1995 operational history, BRAC closure 2000, Lost Mound Unit transfer)
   https://en.wikipedia.org/wiki/Savanna_Army_Depot
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 MAQUOKETA CAVES STATE PARK (Jackson County, Iowa)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Iowa Natives — Maquoketa Caves State Park (Woodland-period occupation; pottery, stone tools, and projectile points documented in caves)
+Iowa Natives, Maquoketa Caves State Park (Woodland-period occupation; pottery, stone tools, and projectile points documented in caves)
   https://iowa-natives.org/maquoketa-caves-state-park/
 
-NAGPRA Federal Register search — no notices citing Maquoketa Caves State Park or Jackson County, Iowa found in available records (searched June 2026)
+NAGPRA Federal Register search, no notices citing Maquoketa Caves State Park or Jackson County, Iowa found in available records (searched June 2026)
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 MYRE-BIG ISLAND STATE PARK (Freeborn County, Minnesota)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Minnesota Legislative Reference Library — Helmer Myre State Park Development Reconnaissance Survey (document 811650; 13 excavation test units documented during park development)
+Minnesota Legislative Reference Library, Helmer Myre State Park Development Reconnaissance Survey (document 811650; 13 excavation test units documented during park development)
   https://www.lrl.mn.gov/docs/pre2003/other/811650.pdf
 
-Wikipedia — Myre-Big Island State Park (Owen Johnson collection, 1972 donation to park; interpretive center)
+Wikipedia, Myre-Big Island State Park (Owen Johnson collection, 1972 donation to park; interpretive center)
   https://en.wikipedia.org/wiki/Myre-Big_Island_State_Park
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 MOUNDS STATE PARK (Madison County, Indiana)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Visit Indiana — 2,000 Years of History & Nature at Mounds State Park (amusement park, Interurban, Leap the Dips roller coaster)
+Visit Indiana, 2,000 Years of History & Nature at Mounds State Park (amusement park, Interurban, Leap the Dips roller coaster)
   https://visitindiana.in.gov/blog/post/mounds-state-park/
 
-Friends of Mounds State Park — About the Park (Bronnenberg family, amusement park history, Madison County Historical Society)
+Friends of Mounds State Park, About the Park (Bronnenberg family, amusement park history, Madison County Historical Society)
   https://friendsofmounds.org/about-the-park
 
-Ball State University Applied Anthropology Laboratories — The Archaeology of Anderson Mounds, Mounds State Park (1968-69 excavation, burials, artifacts)
+Ball State University Applied Anthropology Laboratories, The Archaeology of Anderson Mounds, Mounds State Park (1968-69 excavation, burials, artifacts)
   https://www.bsu.edu/-/media/www/departmentalcontent/aal/aalpdfs/roi-51-75/roi-61.pdf
 
-Mounds State Park — Wikipedia (overview, amusement park, BSU excavations, looting)
+Mounds State Park, Wikipedia (overview, amusement park, BSU excavations, looting)
   https://en.wikipedia.org/wiki/Mounds_State_Park
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 PROPHETSTOWN STATE PARK (Tippecanoe County, Indiana)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-EBSCO Research Starters — Founding of Prophetstown (Tenskwatawa agrees in January 1808 to establish the town and moves west in the first week of April; Miami chief Little Turtle attempts to prevent the settlement on ground he claimed; nations represented include Potawatomi, Shawnee, Kickapoo, Delaware, Winnebago, Wea, Wyandotte, Ottawa, Chippewa, Menominee, Fox, Sauk, and Creek)
+EBSCO Research Starters, Founding of Prophetstown (Tenskwatawa agrees in January 1808 to establish the town and moves west in the first week of April; Miami chief Little Turtle attempts to prevent the settlement on ground he claimed; nations represented include Potawatomi, Shawnee, Kickapoo, Delaware, Winnebago, Wea, Wyandotte, Ottawa, Chippewa, Menominee, Fox, Sauk, and Creek)
   https://www.ebsco.com/research-starters/history/founding-prophetstown
 
-Archaeology Magazine, January/February 2026 — Off the Grid: Prophetstown, Indiana (Christopher Moore, University of Indianapolis, on multiple dispersed occupation zones separated by cornfields rather than a single centralized village)
+Archaeology Magazine, January/February 2026, Off the Grid: Prophetstown, Indiana (Christopher Moore, University of Indianapolis, on multiple dispersed occupation zones separated by cornfields rather than a single centralized village)
   https://archaeology.org/issues/january-february-2026/off-the-grid/prophetstown-indiana/
 
-University of Indianapolis — Christopher Moore receives $50,000 DNR grant for Prophetstown State Park archaeological survey (2020)
+University of Indianapolis, Christopher Moore receives $50,000 DNR grant for Prophetstown State Park archaeological survey (2020)
   https://news.uindy.edu/2020/08/26/christopher-moore-receives-50000-dnr-grant-for-prophetstown-state-park-archaeological-survey/
 
-Moore, Christopher R. — Archaeological Investigations at Site 12-T-59 and Two Other Locations in Prophetstown State Park, Tippecanoe County, Indiana
+Moore, Christopher R., Archaeological Investigations at Site 12-T-59 and Two Other Locations in Prophetstown State Park, Tippecanoe County, Indiana
   https://www.academia.edu/524020/Archaeological_Investigations_at_Site_12_T_59_and_Two_Other_Locations_in_Prophetstown_State_Park_Tippecanoe_County_Indiana
 
-Moore, Christopher R. — Report of the 2006 Archaeological Investigations at Kethtippecanunk (12-T-59), Tippecanoe County, Indiana
+Moore, Christopher R., Report of the 2006 Archaeological Investigations at Kethtippecanunk (12-T-59), Tippecanoe County, Indiana
   https://www.academia.edu/524026/Report_of_the_2006_Archaeological_Investigations_at_Kethtippecanunk_12_T_59_Tippecanoe_County_Indiana
 
-Indiana DNR Division of Historic Preservation and Archaeology — Indiana Archaeology, Vol. 17 No. 1 (2024)
+Indiana DNR Division of Historic Preservation and Archaeology, Indiana Archaeology, Vol. 17 No. 1 (2024)
   https://www.in.gov/dnr/historic-preservation/files/hp-2024-Archaeology-Journal-Vol-17-No-1.pdf
 
-Indiana DNR State Parks — Indigenous Peoples in Indiana
+Indiana DNR State Parks, Indigenous Peoples in Indiana
   https://www.in.gov/dnr/state-parks/cultural-resources-and-history/native-americans/
 
 Note: documentation of tribal consultation in the early excavations is absent from the public record, as the field states.
@@ -1275,28 +1275,28 @@ Note: documentation of tribal consultation in the early excavations is absent fr
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 SHADES STATE PARK (Montgomery County, Indiana)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Discover Indiana History — Shades State Park (Garland Dells Mineral Springs Association, 40-room inn 1887, Dells Resort, Frisz acquisition)
+Discover Indiana History, Shades State Park (Garland Dells Mineral Springs Association, 40-room inn 1887, Dells Resort, Frisz acquisition)
   https://discoverindianahistory.org/items/show/181
 
-Wikivoyage — Shades State Park (1887 inn, Save the Shades campaign, CCC)
+Wikivoyage, Shades State Park (1887 inn, Save the Shades campaign, CCC)
   https://en.wikivoyage.org/wiki/Shades_State_Park
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 PINE HILLS NATURE PRESERVE (Montgomery County, Indiana)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Visit Indiana — Pine Hills Nature Preserve (Mill Cut Backbone / woolen mill history)
+Visit Indiana, Pine Hills Nature Preserve (Mill Cut Backbone / woolen mill history)
   https://visitindiana.in.gov/blog/post/pine-hills-nature-preserve/
 
-Indiana DNR Nature Preserves — Pine Hills Nature Preserve fact sheet (480 acres, 1969 designation)
+Indiana DNR Nature Preserves, Pine Hills Nature Preserve fact sheet (480 acres, 1969 designation)
   https://www.in.gov/dnr/nature-preserves/files/Pine_Hills-color.pdf
 
-EcoIndiana — Pine Hills Nature Preserve (Mill Cut Backbone, historic carvings, battle legend)
+EcoIndiana, Pine Hills Nature Preserve (Mill Cut Backbone, historic carvings, battle legend)
   https://ecoindiana.net/naturalareas/pine_hills_nature_preserve.html
 
-The Nature Conservancy — Pine Hills (acquisition history, Hasselman family, 1960 purchase)
+The Nature Conservancy, Pine Hills (acquisition history, Hasselman family, 1960 purchase)
   https://www.nature.org/en-us/get-involved/how-to-help/places-we-protect/pine-hills/
 
-Hoosier State Chronicles — Shades State Park: What's in a Name? (Potawatomi-Miami battle legend, "Shades of Death" name origin)
+Hoosier State Chronicles, Shades State Park: What's in a Name? (Potawatomi-Miami battle legend, "Shades of Death" name origin)
   https://blog.newspapers.library.in.gov/shades-state-park-whats-in-a-name/
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -1305,130 +1305,130 @@ FORT HILL STATE MEMORIAL (Highland County, Ohio)
 Squier, E.G. and Davis, E.H. Ancient Monuments of the Mississippi Valley. Smithsonian Contributions to Knowledge, Vol. 1. Washington: Smithsonian Institution, 1848. Fort Hill survey pp. 70-71.
   https://www.gutenberg.org/ebooks/49668
 
-Wikipedia — Fort Hill State Memorial (Squier and Davis excavation 1846; Baby re-excavation 1952)
+Wikipedia, Fort Hill State Memorial (Squier and Davis excavation 1846; Baby re-excavation 1952)
   https://en.wikipedia.org/wiki/Fort_Hill_State_Memorial
 
-Scienceviews.com — Fort Hill (Raymond Baby 1952 re-excavation, 174-ft post ring)
+Scienceviews.com, Fort Hill (Raymond Baby 1952 re-excavation, 174-ft post ring)
   https://scienceviews.com/indian/forthill.html
 
-Ohio History Connection — Fort Hill Earthworks and Nature Preserve
+Ohio History Connection, Fort Hill Earthworks and Nature Preserve
   https://www.ohiohistory.org/visit/browse-historical-sites/fort-hill-earthworks-nature-preserve/
 
-Arc of Appalachia — Fort Hill
+Arc of Appalachia, Fort Hill
   https://www.arcofappalachia.org/fort-hill
 
-CCC Company 1505, Sinking Spring OH (1934) — construction of site infrastructure
+CCC Company 1505, Sinking Spring OH (1934), construction of site infrastructure
   Verify via NARA RG 35 (CCC records) or Ohio DNAP CCC chapter
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 NEWARK EARTHWORKS (Licking County, Ohio)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Ancient Monuments of the Mississippi Valley (1848) — E.G. Squier and Edwin Davis, Smithsonian Institution
+Ancient Monuments of the Mississippi Valley (1848), E.G. Squier and Edwin Davis, Smithsonian Institution
   https://www.smithsonianbooks.com/store/natural-sciences-exploration/ancient-monuments-mississippi-valley/
 
-Newark Earthworks — Ohio History Connection
+Newark Earthworks, Ohio History Connection
   https://www.ohiohistory.org/visit/browse-historical-sites/newark-earthworks/
 
-A View Within the Circle — Ohio History Connection
+A View Within the Circle, Ohio History Connection
   https://www.ohiohistory.org/a-view-within-the-circle/
 
-Newark's Great Circle Becomes Idlewilde Park — Ohio History Connection
+Newark's Great Circle Becomes Idlewilde Park, Ohio History Connection
   https://www.ohiohistory.org/newarks-great-circle-becomes-idlewilde-park/
 
-A Thematic History of the Newark Earthworks — Archaeology Magazine
+A Thematic History of the Newark Earthworks, Archaeology Magazine
   https://archive.archaeology.org/online/features/hopewell/history.html
 
-Newark Earthworks — Wikipedia
+Newark Earthworks, Wikipedia
   https://en.wikipedia.org/wiki/Newark_Earthworks
 
-Hopewell Ceremonial Earthworks — UNESCO World Heritage Centre
+Hopewell Ceremonial Earthworks, UNESCO World Heritage Centre
   https://whc.unesco.org/en/list/1689/
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 OCTAGON EARTHWORKS (Licking County, Ohio)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Octagon Settlement — Ohio History Connection
+Octagon Settlement, Ohio History Connection
   https://www.ohiohistory.org/octagonsettlement/
 
-Octagon Earthworks Alignment with Moon — Ohio History Connection
+Octagon Earthworks Alignment with Moon, Ohio History Connection
   https://www.ohiohistory.org/octagon-earthworks-alignment-with-moon-likely-is-no-accident/
 
-Ohio History Connection and Moundbuilders Country Club Reach Settlement — Hopewell Ceremonial Earthworks
+Ohio History Connection and Moundbuilders Country Club Reach Settlement, Hopewell Ceremonial Earthworks
   https://hopewellearthworks.org/ohio-history-connection-moundbuilders-country-club-reach-settlement-to-buy-out-lease/
 
-What's Going On with the Grass at the Octagon Earthworks — The Reporting Project
+What's Going On with the Grass at the Octagon Earthworks, The Reporting Project
   https://www.thereportingproject.org/whats-going-on-with-the-grass-at-the-octagon-earthworks/
 
-Country Club Earthwork Site Settlement Deal — WVXU
+Country Club Earthwork Site Settlement Deal, WVXU
   https://www.wvxu.org/local-news/2024-08-01/country-club-earthwork-site-settlement-deal
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 CUYAHOGA VALLEY NATIONAL PARK (Summit/Cuyahoga Counties, Ohio)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-The 1969 Cuyahoga River Fire — National Park Service
+The 1969 Cuyahoga River Fire, National Park Service
   https://www.nps.gov/articles/story-of-the-fire.htm
 
-Cuyahoga River Caught Fire at Least a Dozen Times — Smithsonian Magazine
+Cuyahoga River Caught Fire at Least a Dozen Times, Smithsonian Magazine
   https://www.smithsonianmag.com/history/cuyahoga-river-caught-fire-least-dozen-times-no-one-cared-until-1969-180972444/
 
-Black History Connections — NPS Cuyahoga Valley
+Black History Connections, NPS Cuyahoga Valley
   https://www.nps.gov/cuva/learn/black-history-connections.htm
 
-Removing Toxins at Krejci Dump — National Park Service
+Removing Toxins at Krejci Dump, National Park Service
   https://www.nps.gov/articles/000/removing-toxins-at-krejci-dump.htm
 
-Cuyahoga Valley National Park Key Dates — National Park Service
+Cuyahoga Valley National Park Key Dates, National Park Service
   https://www.nps.gov/articles/000/cuyahoga-valley-key-dates.htm
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 KREJCI DUMP, CUYAHOGA VALLEY NATIONAL PARK (Summit County, Ohio)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Removing Toxins at Krejci Dump — National Park Service
+Removing Toxins at Krejci Dump, National Park Service
   https://home.nps.gov/articles/000/removing-toxins-at-krejci-dump.htm
 
-It was a toxic wasteland. Now it's a national park. — National Geographic
+It was a toxic wasteland. Now it's a national park., National Geographic
   https://www.nationalgeographic.com/travel/article/it-was-a-toxic-wasteland-now-its-a-national-park
 
-Krejci Dump Superfund Site — USGS CERC / U.S. Department of the Interior
+Krejci Dump Superfund Site, USGS CERC / U.S. Department of the Interior
   https://www.cerc.usgs.gov/orda_docs/CaseDetails?ID=146
 
-3M Settlement — U.S. Department of Justice
+3M Settlement, U.S. Department of Justice
   https://www.justice.gov/archive/opa/pr/2002/February/02_enrd_064.htm
 
-Ford Motor Settlement — U.S. Department of Justice
+Ford Motor Settlement, U.S. Department of Justice
   https://www.justice.gov/archive/opa/pr/2002/April/02_enrd_244.htm
 
-Krejci Wetland: From Superfund Site to Success Story — National Parks Traveler
+Krejci Wetland: From Superfund Site to Success Story, National Parks Traveler
   https://www.nationalparkstraveler.org/park/subpage/krejci-wetland-superfund-site-success-story
 
-Krejci Dump — Wikipedia
+Krejci Dump, Wikipedia
   https://en.wikipedia.org/wiki/Krejci_Dump
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 FLINT RIDGE STATE MEMORIAL (Licking/Muskingum Counties, Ohio)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Flint Ridge Ancient Quarries and Nature Preserve — Ohio History Connection
+Flint Ridge Ancient Quarries and Nature Preserve, Ohio History Connection
   https://www.ohiohistory.org/visit/browse-historical-sites/flint-ridge-ancient-quarries-nature-preserve/
 
-Ohio's First Industry: The Archaeology of Flint Ridge — Ohio History Connection
+Ohio's First Industry: The Archaeology of Flint Ridge, Ohio History Connection
   https://www.ohiohistory.org/ohios-first-industry-the-archaeology-of-flint-ridge/
 
-Flint Ridge — Ohio History Central
+Flint Ridge, Ohio History Central
   https://ohiohistorycentral.org/w/Flint_Ridge
 
-Flint: Ohio's Official Gemstone — Ohio DNR
+Flint: Ohio's Official Gemstone, Ohio DNR
   https://dam.assets.ohio.gov/image/upload/ohiodnr.gov/documents/geology/EL6_Getz_2016.pdf
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 MAGEE MARSH WILDLIFE AREA (Ottawa County, Ohio)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Great Black Swamp — Wikipedia
+Great Black Swamp, Wikipedia
   https://en.wikipedia.org/wiki/Great_Black_Swamp
 
-A Brief History of Magee Marsh — Black Swamp Bird Observatory
+A Brief History of Magee Marsh, Black Swamp Bird Observatory
   https://www.bsbo.org/a-brief-history-of-magee-marsh.html
 
-Davis-Besse Nuclear Power Station — Wikipedia
+Davis-Besse Nuclear Power Station, Wikipedia
   https://en.wikipedia.org/wiki/Davis-Besse_Nuclear_Power_Station
 
 Davis-Besse Reactor Vessel Head Degradation Lessons-Learned Task Force Report (September 2002), NRC
@@ -1455,131 +1455,131 @@ Bedrock Geology 24K, Oak Harbor quadrangle, ODNR Division of Geological Survey
 Lake Erie Marsh Region, Western Hemisphere Shorebird Reserve Network
   https://whsrn.org/?p=6559
 
-Lake Erie Western Basin Important Bird Area — Birding Hotspots
+Lake Erie Western Basin Important Bird Area, Birding Hotspots
   https://birdinghotspots.org/iba/lake-erie-western-basin
 
-Piping Plover first Ohio nest in 83 years (2021) — Audubon Society
+Piping Plover first Ohio nest in 83 years (2021), Audubon Society
   https://www.audubon.org/news/meet-nish-and-nellie-ohios-first-nesting-piping-plovers-83-years
 
-Lake Sturgeon reintroduction, Maumee River — USFWS
+Lake Sturgeon reintroduction, Maumee River, USFWS
   https://www.fws.gov/story/2024-02/tails-deep
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 OAK OPENINGS METROPARK (Lucas County, Ohio)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Toledo Stone and Glass Sand Quarry — MinDat
+Toledo Stone and Glass Sand Quarry, MinDat
   https://www.mindat.org/loc-54683.html
 
-Maumee Area of Concern — U.S. EPA Great Lakes
+Maumee Area of Concern, U.S. EPA Great Lakes
   https://www.epa.gov/great-lakes-aocs/maumee-aoc
 
-Remediation and Restoration Projects, Maumee AOC — U.S. EPA
+Remediation and Restoration Projects, Maumee AOC, U.S. EPA
   https://www.epa.gov/great-lakes-aocs/remediation-and-restoration-projects-maumee-aoc
 
-The Civilian Conservation Corps in Ohio — Ohio History Connection
+The Civilian Conservation Corps in Ohio, Ohio History Connection
   https://www.ohiohistory.org/the-civilian-conservation-corps/
 
-Oak Savanna Habitat Management — Metroparks Toledo
+Oak Savanna Habitat Management, Metroparks Toledo
   https://metroparkstoledo.com/discover/blog/posts/oak-savanna-habitat-management/
 
-Prescribed Fire at Oak Openings — Metroparks Toledo
+Prescribed Fire at Oak Openings, Metroparks Toledo
   https://metroparkstoledo.com/preservation/highlights/prescribed-fire/
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 FORD MARSH UNIT, DETROIT RIVER INTERNATIONAL WILDLIFE REFUGE
 (Frenchtown Charter Township, Monroe County, Michigan)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-River Raisin National Battlefield Park — National Park Service
+River Raisin National Battlefield Park, National Park Service
   https://www.nps.gov/rira/index.htm
 
-Battle of Frenchtown history and casualties — NPS History/Culture
+Battle of Frenchtown history and casualties, NPS History/Culture
   https://www.nps.gov/rira/learn/historyculture/index.htm
 
-River Raisin Area of Concern — U.S. EPA Great Lakes
+River Raisin Area of Concern, U.S. EPA Great Lakes
   https://www.epa.gov/great-lakes-aocs/river-raisin-aoc
 
-River Raisin AOC — Michigan EGLE
+River Raisin AOC, Michigan EGLE
   https://www.michigan.gov/egle/about/organization/water-resources/aoc/river-raisin-aoc
 
-Contaminated Sediment Remediation, River Raisin AOC — University of Windsor GLIER
+Contaminated Sediment Remediation, River Raisin AOC, University of Windsor GLIER
   https://www.uwindsor.ca/glier/441/contaminated-sediment-remediation-river-raisin-area-concern
 
-Ford River Raisin Warehouse PFAS Contamination — Michigan PFAS Action Response Team
+Ford River Raisin Warehouse PFAS Contamination, Michigan PFAS Action Response Team
   https://www.michigan.gov/pfasresponse/investigations/sites-aoi/monroe-county/ford-river-raisin-warehouse
 
-Ford, ACH Donation Adds 240 Acres of Wetlands to DRIWR — PR Newswire
+Ford, ACH Donation Adds 240 Acres of Wetlands to DRIWR, PR Newswire
   https://www.prnewswire.com/news-releases/ford-ach-donation-adds-240-acres-of-wetlands-to-detroit-river-international-wildlife-refuge-84476552.html
 
-Monroe Power Plant — Global Energy Monitor
+Monroe Power Plant, Global Energy Monitor
   https://www.gem.wiki/Monroe_Power_Plant
 
-Monroe Power Plant — Wikipedia
+Monroe Power Plant, Wikipedia
   https://en.wikipedia.org/wiki/Monroe_Power_Plant
 
-River Raisin Watershed Assessment — Michigan DNR
+River Raisin Watershed Assessment, Michigan DNR
   https://www.michigandnr.com/publications/pdfs/ifr/ifrlibra/special/reports/sr23.pdf
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 FORD MARSH UNIT, DETROIT RIVER INTERNATIONAL WILDLIFE REFUGE (Monroe County, Michigan)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-U.S. EPA — River Raisin Area of Concern (PCB contamination from a century of paper mill, foundry, and automotive discharges; Great Lakes Legacy Act remediation)
+U.S. EPA, River Raisin Area of Concern (PCB contamination from a century of paper mill, foundry, and automotive discharges; Great Lakes Legacy Act remediation)
   https://www.epa.gov/great-lakes-aocs/river-raisin-aoc
 
-U.S. EPA — River Raisin Great Lakes Legacy Act Project fact sheet, June 2012 (106,000 cubic yards of sediment removed in the 2012-2013 project; $44.2 million cost shared among EPA, Michigan EGLE, and Ford Motor Company; dredging in front of the Ford Motor Company property near the Port of Monroe turning basin)
+U.S. EPA, River Raisin Great Lakes Legacy Act Project fact sheet, June 2012 (106,000 cubic yards of sediment removed in the 2012-2013 project; $44.2 million cost shared among EPA, Michigan EGLE, and Ford Motor Company; dredging in front of the Ford Motor Company property near the Port of Monroe turning basin)
   https://www.epa.gov/sites/default/files/2015-09/documents/raisin_fs_201206.pdf
 
-Michigan PFAS Action Response Team — Ford River Raisin Warehouse, Monroe (3200 East Elm Avenue; the site began as the Newton Steel plant in the 1920s; on-site chrome plating waste disposal; February 2019 monitoring well sampling by the Mannik Smith Group)
+Michigan PFAS Action Response Team, Ford River Raisin Warehouse, Monroe (3200 East Elm Avenue; the site began as the Newton Steel plant in the 1920s; on-site chrome plating waste disposal; February 2019 monitoring well sampling by the Mannik Smith Group)
   https://www.michigan.gov/pfasresponse/investigations/sites-aoi/monroe-county/ford-river-raisin-warehouse
 
-Michigan EGLE — Ford River Raisin Warehouse, liquid industrial byproducts file
+Michigan EGLE, Ford River Raisin Warehouse, liquid industrial byproducts file
   https://www.michigan.gov/egle/about/organization/materials-management/hazardous-waste/liquid-industrial-byproducts/ford-river-raisin-warehouse
 
-Michigan EGLE — River Raisin Remedial Action Plan, biennial report
+Michigan EGLE, River Raisin Remedial Action Plan, biennial report
   https://www.michigan.gov/-/media/Project/Websites/egle/Documents/Programs/WRD/AOC/raisin-rap.pdf
 
-Wikipedia — Monroe Power Plant (41.8892 N, 83.3456 W, on the Lake Erie shore south of the River Raisin mouth, correcting the previous "five miles north")
+Wikipedia, Monroe Power Plant (41.8892 N, 83.3456 W, on the Lake Erie shore south of the River Raisin mouth, correcting the previous "five miles north")
   https://en.wikipedia.org/wiki/Monroe_Power_Plant
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 WILLIAM C. STERLING STATE PARK (Monroe County, Michigan)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Monroe Power Plant — Global Energy Monitor
+Monroe Power Plant, Global Energy Monitor
   https://www.gem.wiki/Monroe_Power_Plant
 
-Monroe Power Plant coal combustion residuals — DTE Energy
+Monroe Power Plant coal combustion residuals, DTE Energy
   https://www.dteenergy.com/content/dam/dteenergy/deg/website/common/dte-impact-and-news/environment/coal-combustion-residual/2024/MPPBottomAshImpoundmentHC.pdf
 
-Monroe Power Plant arsenic discharges — Ash Tracker
+Monroe Power Plant arsenic discharges, Ash Tracker
   https://ashtracker.org/site/141
 
-EPA Notice of Violation and DOJ enforcement, Monroe Power Plant — EPA/DOJ records
+EPA Notice of Violation and DOJ enforcement, Monroe Power Plant, EPA/DOJ records
   https://www.epa.gov/great-lakes-aocs/maumee-aoc
 
-Sterling State Park Confined Disposal Facility — City of Monroe River Raisin Legacy Project
+Sterling State Park Confined Disposal Facility, City of Monroe River Raisin Legacy Project
   https://www.monroemi.gov/c_i_t_y_h_a_l_l/departments/water__wastewater/river_raisin_legacy_project/projects/sterling_state_park_projects
 
-Piping Plover Great Lakes recovery — U.S. Fish and Wildlife Service
+Piping Plover Great Lakes recovery, U.S. Fish and Wildlife Service
   https://www.fws.gov/story/how-great-lakes-communities-are-helping-endangered-piping-plover-recover
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 KILLDEER PLAINS WILDLIFE AREA (Wyandot and Marion counties, Ohio)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Ohio DNR — Killdeer Plains Wildlife Area (9,054 acres; acquisition begun in 1952 and continued through 2007; wet prairie remnant of the prairie peninsula)
+Ohio DNR, Killdeer Plains Wildlife Area (9,054 acres; acquisition begun in 1952 and continued through 2007; wet prairie remnant of the prairie peninsula)
   https://ohiodnr.gov/go-and-do/plan-a-visit/find-a-property/killdeer-plains-wildlife-area
 
-Killdeer Plains Wildlife Area historical marker — Historical Marker Database
+Killdeer Plains Wildlife Area historical marker, Historical Marker Database
   https://www.hmdb.org/m.asp?m=94525
 
-The Sandusky Plains historical marker — Historical Marker Database
+The Sandusky Plains historical marker, Historical Marker Database
   https://www.hmdb.org/m.asp?m=94535
 
-Ohio State University Marion, Larry R. Yoder Prairie Learning Lab — Mapping the Sandusky Plains (extent of the Sandusky Plains wet prairie and its drainage for row-crop agriculture)
+Ohio State University Marion, Larry R. Yoder Prairie Learning Lab, Mapping the Sandusky Plains (extent of the Sandusky Plains wet prairie and its drainage for row-crop agriculture)
   https://u.osu.edu/marionprairie/mapping-the-sandusky-plains/
 
-The Wyandot Removal Trail, University of Cincinnati History Lab — Upper Sandusky (departure from Upper Sandusky July 11, 1843; more than 650 Wyandot walking roughly 150 miles to Cincinnati and then west by steamboat; the last nation removed from Ohio)
+The Wyandot Removal Trail, University of Cincinnati History Lab, Upper Sandusky (departure from Upper Sandusky July 11, 1843; more than 650 Wyandot walking roughly 150 miles to Cincinnati and then west by steamboat; the last nation removed from Ohio)
   https://uchistorylab.com/wyandot-trail/explore/upper-sandusky/
 
-The Wyandot Removal Trail — Indian Removal and Our Dispersal
+The Wyandot Removal Trail, Indian Removal and Our Dispersal
   https://uchistorylab.com/wyandot-trail/history/removal/
 
 Treaty with the Wyandot, Seneca, Delaware, Shawanoese, Potawatomees, Ottawas, and Chippewas, September 29, 1817, at the foot of the Rapids of the Miami of Lake Erie: Article 4 reserves one square mile at the Cranberry Swamp on Broken Sword Creek. (Kappler, Indian Affairs: Laws and Treaties, Vol. 2.)
@@ -1589,226 +1589,226 @@ Note: sites.json gives the drained wet prairie associated with Killdeer Plains a
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 POINTE MOUILLEE STATE GAME AREA (Monroe/Wayne counties, Michigan)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Confined Disposal Facility at Pointe Mouillee — DTIC/U.S. Army Corps of Engineers
+Confined Disposal Facility at Pointe Mouillee, DTIC/U.S. Army Corps of Engineers
   https://apps.dtic.mil/sti/tr/pdf/ADA107369.pdf
 
-Lack of disposal space hampers dredging — Detroit News
+Lack of disposal space hampers dredging, Detroit News
   https://www.detroitnews.com/story/news/local/wayne-county/2025/09/29/army-corps-engineers-epa-pointe-mouillee-great-lakes-disposal-facilities-dredging-roug/
 
-Invasive cattail reduces fish diversity — ScienceDirect
+Invasive cattail reduces fish diversity, ScienceDirect
   https://www.sciencedirect.com/science/article/abs/pii/S0380133019301741
 
-Pointe Mouillee Marsh Restoration — Environmental Law Institute
+Pointe Mouillee Marsh Restoration, Environmental Law Institute
   https://www.eli.org/national-wetlands-newsletter/pointe-mouillee-marsh-restoration
 
-Managing Aquatic Invasive Vegetation to Restore Lake Erie Wetlands — USFWS
+Managing Aquatic Invasive Vegetation to Restore Lake Erie Wetlands, USFWS
   https://www.fws.gov/story/2025-07/managing-aquatic-invasive-vegetation-restore-lake-erie-wetlands
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 EDGE OF APPALACHIA PRESERVE (Adams County, Ohio)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Why did Adams County cleanup crew pump coal ash into Ohio River? — WCPO I-Team
+Why did Adams County cleanup crew pump coal ash into Ohio River?, WCPO I-Team
   https://www.wcpo.com/news/local-news/i-team/why-did-adams-county-cleanup-crew-pump-coal-ash-into-ohio-river
 
-Adams County lawmaker wants 'all questions answered' on coal plant cleanup — WCPO I-Team
+Adams County lawmaker wants 'all questions answered' on coal plant cleanup, WCPO I-Team
   https://www.wcpo.com/news/local-news/i-team/adams-county-lawmaker-wants-all-questions-answered-on-coal-plant-cleanup
 
-From Ash Ponds to the Ohio River: Gemini Engineering and Kingfisher Development's Toxic Legacy at Killen — Clutch Justice
+From Ash Ponds to the Ohio River: Gemini Engineering and Kingfisher Development's Toxic Legacy at Killen, Clutch Justice
   https://clutchjustice.com/2025/08/23/from-ash-ponds-to-the-ohio-river-gemini-engineering-and-kingfisher-developments-toxic-legacy-at-killen/
 
-Poison in the Ground: Adams County Ohio's Coal Ash Crisis at Killen Station — Clutch Justice
+Poison in the Ground: Adams County Ohio's Coal Ash Crisis at Killen Station, Clutch Justice
   https://clutchjustice.com/2025/08/30/poison-in-the-ground-adams-county-ohios-coal-ash-crisis-at-killen-station/
 
-Killen Station — Global Energy Monitor
+Killen Station, Global Energy Monitor
   https://www.gem.wiki/Killen_Generating_Station
 
-Killen Station — EIP Ashtracker
+Killen Station, EIP Ashtracker
   https://ashtracker.org/facility/456/killen-station
 
-Prehistoric Occupation of the Killen Electric Generating Station near Wrightsville, Adams County, Ohio, 1977-79 — OSTI
+Prehistoric Occupation of the Killen Electric Generating Station near Wrightsville, Adams County, Ohio, 1977-79, OSTI
   https://www.osti.gov/biblio/6426104
 
-Archaeological Survey of the Killen Electric Generating Station, Adams County, Ohio — Martha Potter Otto, TDAR
+Archaeological Survey of the Killen Electric Generating Station, Adams County, Ohio, Martha Potter Otto, TDAR
   https://core.tdar.org/document/14955/archaeological-survey-of-the-killen-electric-generating-station-adams-county-ohio
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ST. ANNE'S WOODS AND WETLANDS (Campbell County, Kentucky)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-St. Anne Woods and Wetlands -- Kentucky Energy and Environment Cabinet
+St. Anne Woods and Wetlands, Kentucky Energy and Environment Cabinet
   https://eec.ky.gov/Nature-Preserves/Locations/Pages/St.-Anne.aspx
 
-St. Anne Convent -- Wikipedia
+St. Anne Convent, Wikipedia
   https://en.wikipedia.org/wiki/St._Anne_Convent
 
-Sisters of Divine Providence history -- NKY Views
+Sisters of Divine Providence history, NKY Views
   https://www.nkyviews.com/campbell/text/ryan_melb_sisters_of_dp.html
 
-Sisters of Divine Providence -- Catholic Encyclopedia (1913), via Encyclopedia.com
+Sisters of Divine Providence, Catholic Encyclopedia (1913), via Encyclopedia.com
   https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/sisters-divine-providence-kentucky
 
-St. Anne Woods & Wetlands -- Footpaths Blog (2022)
+St. Anne Woods & Wetlands, Footpaths Blog (2022)
   https://footpathsblog.com/2022/03/27/st-anne-woods-and-wetlands-melbourne-ky/
 
-St. Anne Convent history -- usgenwebsites.org, Campbell County KY
+St. Anne Convent history, usgenwebsites.org, Campbell County KY
   https://www.usgenwebsites.org/KYCampbell/annehistory.htm
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 RED RIVER GORGE GEOLOGICAL AREA (Powell, Wolfe, Menifee Counties, Kentucky)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Red River Gorge Dam History — Red River Gorge United
+Red River Gorge Dam History, Red River Gorge United
   https://www.rrgunited.org/the-story
 
-A Brief History On Red River Gorge, Kentucky — redrivergorge.com
+A Brief History On Red River Gorge, Kentucky, redrivergorge.com
   https://redrivergorge.com/history-education/history/
 
-Save Our Red River: a Historical Analysis of the Methods Used by Environmentalists to Preserve the Red River Gorge — UK Special Collections
+Save Our Red River: a Historical Analysis of the Methods Used by Environmentalists to Preserve the Red River Gorge, UK Special Collections
   https://ukyscrcexhibits.omeka.net/exhibits/show/learning-lab-2019-2020/hilbrecht
 
-Red River Gorge — Exploring Primary Sources: Environmental Activism in Appalachia — University of Kentucky Libraries
+Red River Gorge, Exploring Primary Sources: Environmental Activism in Appalachia, University of Kentucky Libraries
   https://libguides.uky.edu/environmental_activism/gorge
 
-Endangered and Threatened Wildlife and Plants; Removal of Solidago albopilosa (White-haired Goldenrod) From the Federal List — Federal Register, October 11, 2016
+Endangered and Threatened Wildlife and Plants; Removal of Solidago albopilosa (White-haired Goldenrod) From the Federal List, Federal Register, October 11, 2016
   https://www.federalregister.gov/documents/2016/10/11/2016-24249/endangered-and-threatened-wildlife-and-plants-removal-of-solidago-albopilosa-white-haired-goldenrod
 
-Status of Solidago albopilosa Braun (White-haired Goldenrod) [Asteraceae], a Kentucky Endemic — Castanea, BioOne
+Status of Solidago albopilosa Braun (White-haired Goldenrod) [Asteraceae], a Kentucky Endemic, Castanea, BioOne
   https://bioone.org/journals/castanea/volume-71/issue-2/05-10.1/Status-of-Solidago-albopilosa-Braun-White-haired-Goldenrod-Asteraceae-a/10.2179/05-10.1.short
 
-Red River Gorge — Wikipedia
+Red River Gorge, Wikipedia
   https://en.wikipedia.org/wiki/Red_River_Gorge
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 BIG BONE LICK STATE HISTORIC SITE (Boone County, Kentucky)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Lost Fossils of Big Bone Lick — National Park Service
+Lost Fossils of Big Bone Lick, National Park Service
   https://www.nps.gov/articles/000/lost-fossils-of-big-bone-lick.htm
 
-Big Bone Lick — Monticello Encyclopedia (Thomas Jefferson Foundation)
+Big Bone Lick, Monticello Encyclopedia (Thomas Jefferson Foundation)
   https://www.monticello.org/research-education/thomas-jefferson-encyclopedia/big-bone-lick-kentucky/
 
-Baron Longueuil and the Mastodon of 1739 — Mammoth Tales
+Baron Longueuil and the Mastodon of 1739, Mammoth Tales
   http://mammothtales.blogspot.com/2014/01/baron-longueuil-and-mastodon-of-1739.html
 
-George Croghan to Benjamin Franklin (fossils, 1767) — Founders Archives
+George Croghan to Benjamin Franklin (fossils, 1767), Founders Archives
   https://founders.archives.gov/documents/Franklin/01-14-02-0019
 
-American Paleontology Began at Big Bone — NKY Tribune
+American Paleontology Began at Big Bone, NKY Tribune
   https://nkytribune.com/2016/01/our-rich-history-american-palenontology-began-at-big-bone-with-discovery-of-prehistoric-bones/
 
-Paleontology and Geology of Big Bone Lick National Natural Landmark — NPS
+Paleontology and Geology of Big Bone Lick National Natural Landmark, NPS
   https://www.nps.gov/articles/paleontology-and-geology-of-big-bone-lick-national-natural-landmark.htm
 
-Big Bone Lick State Park — Wikipedia
+Big Bone Lick State Park, Wikipedia
   https://en.wikipedia.org/wiki/Big_Bone_Lick_State_Park
 
-Kentucky EEC — Big Bone Lick KHLCF Parcel
+Kentucky EEC, Big Bone Lick KHLCF Parcel
   https://eec.ky.gov/Nature-Preserves/Locations/Pages/Big-Bone-Lick.aspx
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 DINSMORE WOODS STATE NATURE PRESERVE (Boone County, Kentucky)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Enslaved People at Dinsmore Homestead — Dinsmore Farm Museum
+Enslaved People at Dinsmore Homestead, Dinsmore Farm Museum
   http://www.dinsmorefarm.org/library/enslaved-people/
 
-Enslaved People at Dinsmore Homestead — Cincinnati Preservation
+Enslaved People at Dinsmore Homestead, Cincinnati Preservation
   https://stories.cincinnatipreservation.org/items/show/164
 
-Workers on the Farm — Boone County Museum / NKY History Hour
+Workers on the Farm, Boone County Museum / NKY History Hour
   https://www.bcmuseum.org/2-uncategorised/385-nky-history-hour-workers-on-the-farm
 
-Dinsmore Homestead — Wikipedia
+Dinsmore Homestead, Wikipedia
   https://en.wikipedia.org/wiki/Dinsmore_Homestead
 
-Dinsmore Farm National Register of Historic Places Registration Form — Kentucky Heritage Council
+Dinsmore Farm National Register of Historic Places Registration Form, Kentucky Heritage Council
   https://heritage.ky.gov/historic-places/national-register/Documents/Dinsmore%20Farm.pdf
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 CAESAR CREEK STATE PARK (Warren County, Ohio)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-New Burlington: The Life and Death of an American Village — John Baskin (1976)
+New Burlington: The Life and Death of an American Village, John Baskin (1976)
   (Book documenting the displacement of New Burlington for the Caesar Creek reservoir)
 
-Remembering a Village That Is No More — Warren County Post
+Remembering a Village That Is No More, Warren County Post
   https://warrencountypost.com/g/waynesville-oh/n/138247/remembering-village-no-more
 
-Caesar Creek Lake — U.S. Army Corps of Engineers, Louisville District
+Caesar Creek Lake, U.S. Army Corps of Engineers, Louisville District
   https://www.lrd.usace.army.mil/Missions/Projects/Article/3641187/caesar-creek-lake/
 
-Caesar Creek State Park — Wikipedia
+Caesar Creek State Park, Wikipedia
   https://en.wikipedia.org/wiki/Caesar_Creek_State_Park
 
-Naming of Caesar's Creek — Warren County OHGenWeb
+Naming of Caesar's Creek, Warren County OHGenWeb
   https://warren.ohgenweb.org/Bogan/bogan330.html
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 SHAWNEE LOOKOUT (Hamilton County, Ohio)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Shawnee Lookout Archeological District -- Wikipedia
+Shawnee Lookout Archeological District, Wikipedia
   https://en.wikipedia.org/wiki/Shawnee_Lookout_Archeological_District
 
-Shawnee Lookout May Be Largest Continuously Occupied Hilltop Native American Site -- ScienceDaily
+Shawnee Lookout May Be Largest Continuously Occupied Hilltop Native American Site, ScienceDaily
   https://www.sciencedaily.com/releases/2009/09/090903110816.htm
 
-Revising and Re-sizing History: New Work Shows Ohio Site to Be Ancient Water Works -- University of Cincinnati
+Revising and Re-sizing History: New Work Shows Ohio Site to Be Ancient Water Works, University of Cincinnati
   https://www.uc.edu/news/articles/legacy/enews/2008/09/revising-and-re-sizing-history--new-work-showsohio-site-to-beancient-water-works-not-a-fort.html
 
-Great Parks and Nature Conservancy to Daylight Stream at Shawnee Lookout -- WVXU
+Great Parks and Nature Conservancy to Daylight Stream at Shawnee Lookout, WVXU
   https://www.wvxu.org/environment/2025-04-16/great-parks-nature-conservancy-daylight-stream-shawnee-lookout
 
-More than Pipes: Squier and Davis Collection at the British Museum -- Ohio History Connection
+More than Pipes: Squier and Davis Collection at the British Museum, Ohio History Connection
   https://www.ohiohistory.org/events/more-than-pipes-reflections-from-the-squier-davis-collection-at-the-british-museum/
 
-Ancient Monuments of the Mississippi Valley (1848) -- E.G. Squier and Edwin Davis, Smithsonian Institution
+Ancient Monuments of the Mississippi Valley (1848), E.G. Squier and Edwin Davis, Smithsonian Institution
   https://www.smithsonianbooks.com/store/natural-sciences-exploration/ancient-monuments-mississippi-valley/
 
-Treaty of Fort Finney (1786) -- NKy Tribune
+Treaty of Fort Finney (1786), NKy Tribune
   https://nkytribune.com/2018/11/our-rich-history-treaty-of-fort-finney-ohio-1786-though-ohio-valley-sees-all-out-war-until-1794/
 
-Celebrating Final Season of Golf at Shawnee Lookout -- Eagle Country Online
+Celebrating Final Season of Golf at Shawnee Lookout, Eagle Country Online
   https://www.eaglecountryonline.com/news/local-news/celebrating-the-final-season-of-golf-at-shawnee-lookout/
 
-Shawnee Lookout Stream Restoration -- Great Parks of Hamilton County
+Shawnee Lookout Stream Restoration, Great Parks of Hamilton County
   https://www.greatparks.org/about/projects/shawnee-lookout-stream-restoration
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 FERNALD PRESERVE (Hamilton County, Ohio)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Fernald Preserve, Ohio, Site -- Department of Energy, Office of Legacy Management
+Fernald Preserve, Ohio, Site, Department of Energy, Office of Legacy Management
   https://www.energy.gov/lm/fernald-preserve-ohio-site
 
-Fernald Feed Materials Production Center -- Wikipedia
+Fernald Feed Materials Production Center, Wikipedia
   https://en.wikipedia.org/wiki/Fernald_Feed_Materials_Production_Center
 
-Background, Fernald Community Cohort Study -- UC College of Medicine, Dept. of Environmental Health
+Background, Fernald Community Cohort Study, UC College of Medicine, Dept. of Environmental Health
   https://med.uc.edu/depart/eh/research/projects/fcc/background
 
-Watershed Protection at the Fernald Preserve -- DOE Office of Legacy Management
+Watershed Protection at the Fernald Preserve, DOE Office of Legacy Management
   https://www.energy.gov/lm/articles/watershed-protection-fernald-preserve-ohio
 
-Fernald Radon Exposures -- NIOSH/CDC Office of Energy Employees Occupational Illness Compensation
+Fernald Radon Exposures, NIOSH/CDC Office of Energy Employees Occupational Illness Compensation
   https://www.cdc.gov/niosh/oerp/fernald/
 
-Fernald Preserve Superfund Site Profile -- EPA
+Fernald Preserve Superfund Site Profile, EPA
   https://cumulis.epa.gov/supercpad/cursites/csitinfo.cfm?id=0504934
 
-How Fernald Went from Contaminated to Clean -- WVXU Cincinnati Public Radio
+How Fernald Went from Contaminated to Clean, WVXU Cincinnati Public Radio
   https://www.wvxu.org/post/how-fernald-went-contaminated-clean
 
-What Lies Beneath the Fernald Preserve -- Cincinnati Magazine
+What Lies Beneath the Fernald Preserve, Cincinnati Magazine
   https://www.cincinnatimagazine.com/citywiseblog/what-lies-beneath-the-fernald-preserve/
 
-David Bocks (1984) -- Unsolved Mysteries / DOE contractor fatality congressional record
+David Bocks (1984), Unsolved Mysteries / DOE contractor fatality congressional record
   https://unsolved.com/gallery/dave-bocks/
 
-Fernald Nature Preserve -- Cincinnati Audubon Society
+Fernald Nature Preserve, Cincinnati Audubon Society
   https://cincinnatiaudubon.org/siteguide/fernald-nature-preserve/
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 CLIFTY FALLS STATE PARK (Jefferson County, Indiana)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Madison State Hospital — Asylum Projects
+Madison State Hospital, Asylum Projects
   https://asylumprojects.org/index.php/Madison_State_Hospital
 
-Madison State Hospital Cemetery — Find A Grave
+Madison State Hospital Cemetery, Find A Grave
   https://www.findagrave.com/cemetery/1989387/madison-state-hospital-cemetery
 
 History and Geology of Madison, Indiana, and Clifty Falls State Park
@@ -1818,97 +1818,97 @@ History and Geology of Madison, Indiana, and Clifty Falls State Park
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 FRENCH PARK (Hamilton County, Ohio)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Benham Mound — Wikipedia
+Benham Mound, Wikipedia
   https://en.wikipedia.org/wiki/Benham_Mound
 
-French Park (Amberley, Ohio) — Wikipedia
+French Park (Amberley, Ohio), Wikipedia
   https://en.wikipedia.org/wiki/French_Park_(Amberley,_Ohio)
 
-Herbert Greer French — Find A Grave
+Herbert Greer French, Find A Grave
   https://www.findagrave.com/memorial/42121288/herbert-greer-french
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 BIG SOUTH FORK NATIONAL RIVER AND RECREATION AREA (TN/KY)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Blue Heron Mining Community — NPS
+Blue Heron Mining Community, NPS
   https://www.nps.gov/biso/learn/historyculture/blueheron.htm
 
-Big South Fork National River and Recreation Area — Wikipedia
+Big South Fork National River and Recreation Area, Wikipedia
   https://en.wikipedia.org/wiki/Big_South_Fork_National_River_and_Recreation_Area
 
-Big South Fork — Tennessee Encyclopedia
+Big South Fork, Tennessee Encyclopedia
   https://tennesseeencyclopedia.net/entries/big-south-fork-national-river-and-recreation-are/
 
-Abandoned Mine Drainage Remediation — NPS (IRA Project Profile)
+Abandoned Mine Drainage Remediation, NPS (IRA Project Profile)
   https://www.nps.gov/articles/ira-projectprofile-biso-mines.htm
 
-Environmental Assessment, Mine Drainage Remediation — NPS
+Environmental Assessment, Mine Drainage Remediation, NPS
   https://home.nps.gov/biso/learn/news/big-south-fork-environmental-assessment-completed-for-remediation-of-selected-contaminated-mine-drainage-sites.htm
 
-Abandoned Mine Lands Projects, Big South Fork — Kentucky Energy and Environment Cabinet
+Abandoned Mine Lands Projects, Big South Fork, Kentucky Energy and Environment Cabinet
   https://eec.ky.gov/Natural-Resources/Mining/Abandoned-Mine-Lands/projects/Pages/Big_South_Fork.aspx
 
-History of the Big South Fork: How It All Started — Laurel Fork
+History of the Big South Fork: How It All Started, Laurel Fork
   https://www.laurelfork.com/blog/history-of-the-big-south-fork-how-it-all-started
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 MAMMOTH CAVE NATIONAL PARK (Edmonson County, Kentucky)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Civilian Conservation Corps at Mammoth Cave — NPS
+Civilian Conservation Corps at Mammoth Cave, NPS
   https://www.nps.gov/maca/learn/historyculture/civilian-conservation-corps.htm
 
-CCC Camp 510 — Notable Kentucky African Americans Database, University of Kentucky
+CCC Camp 510, Notable Kentucky African Americans Database, University of Kentucky
   https://nkaa.uky.edu/nkaa/items/show/993
 
-African Americans at Mammoth Cave — University of Kentucky CESU Special History Study
+African Americans at Mammoth Cave, University of Kentucky CESU Special History Study
   https://cibs.as.uky.edu/african-americans-mammoth-cave
 
-Tuberculosis Experiment at Mammoth Cave — NPS
+Tuberculosis Experiment at Mammoth Cave, NPS
   https://www.nps.gov/articles/tuberculosis-mammoth-cave.htm
 
-When Tuberculosis Patients Were Quarantined Inside Mammoth Cave — Smithsonian Magazine
+When Tuberculosis Patients Were Quarantined Inside Mammoth Cave, Smithsonian Magazine
   https://www.smithsonianmag.com/travel/when-tuberculosis-patients-quarantined-inside-kentuckys-mammoth-cave-180978144/
 
-The Nation's First Tuberculosis Hospital Was Built Inside a Cave — Atlas Obscura
+The Nation's First Tuberculosis Hospital Was Built Inside a Cave, Atlas Obscura
   https://www.atlasobscura.com/articles/the-nations-first-tuberculosis-hospital-was-built-inside-a-cave
 
-Prehistoric Cave Discoveries (Lost John, Fawn Hoof) — NPS
+Prehistoric Cave Discoveries (Lost John, Fawn Hoof), NPS
   https://www.nps.gov/articles/000/prehistoric-cave-discoveries.htm
 
-Lost John — Mummipedia
+Lost John, Mummipedia
   https://mummipedia.fandom.com/wiki/Lost_John
 
-Mammoth Cave National Park — Wikipedia
+Mammoth Cave National Park, Wikipedia
   https://en.wikipedia.org/wiki/Mammoth_Cave_National_Park
 
-Park History: Mammoth Cave — National Parks Traveler
+Park History: Mammoth Cave, National Parks Traveler
   https://www.nationalparkstraveler.org/2008/06/park-history-mammoth-cave-national-park
 
-Saltpetre, Tuberculosis, Eminent Domain, Cave Wars, And The CCC — National Parks Traveler
+Saltpetre, Tuberculosis, Eminent Domain, Cave Wars, And The CCC, National Parks Traveler
   https://www.nationalparkstraveler.org/2025/04/saltpetre-tuberculosis-eminent-domain-cave-wars-and-ccc
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 SEA RIM STATE PARK (Jefferson County, Texas)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Sea Rim State Park — Wikipedia
+Sea Rim State Park, Wikipedia
   https://en.wikipedia.org/wiki/Sea_Rim_State_Park
 
-Chevron Refinery Port Arthur — NOAA Damage Assessment, Remediation and Restoration Program
+Chevron Refinery Port Arthur, NOAA Damage Assessment, Remediation and Restoration Program
   https://darrp.noaa.gov/hazardous-waste/chevron-refinery-port-arthur
 
-State Marine of Port Arthur Superfund Site — EPA
+State Marine of Port Arthur Superfund Site, EPA
   https://cumulis.epa.gov/supercpad/SiteProfiles/index.cfm?fuseaction=second.cleanup&id=0602444
 
-Sea Rim State Park Restoration — NOAA Gulf Spill Restoration
+Sea Rim State Park Restoration, NOAA Gulf Spill Restoration
   https://www.gulfspillrestoration.noaa.gov/media/document/txsearimfinal10214pdf
 
-Hurricanes Katrina and Rita Oil Spill Response — NOAA
+Hurricanes Katrina and Rita Oil Spill Response, NOAA
   https://response.restoration.noaa.gov/oil-and-chemical-spills/significant-incidents/hurricanes-katrina-and-rita
 
-Hurricane Rita closure / reopening — TPWD News Release, September 27, 2005
+Hurricane Rita closure / reopening, TPWD News Release, September 27, 2005
   https://tpwd.texas.gov/newsmedia/releases/?req=20050927a
 
-Sea Rim reopening and restoration — Texas Parks and Wildlife Magazine, July 2014
+Sea Rim reopening and restoration, Texas Parks and Wildlife Magazine, July 2014
   https://tpwmagazine.com/archive/2014/jul/scout1_searim/
 
 TPWD Deepwater Horizon natural resource damage assessment
@@ -1918,75 +1918,75 @@ TPWD Deepwater Horizon natural resource damage assessment
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 CAPROCK CANYONS STATE PARK (Briscoe County, Texas)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Caprock Canyons State Park History — Texas Parks and Wildlife Department
+Caprock Canyons State Park History, Texas Parks and Wildlife Department
   https://tpwd.texas.gov/state-parks/caprock-canyons/history
 
-The Story of the Texas State Bison Herd — Texas Parks and Wildlife Department
+The Story of the Texas State Bison Herd, Texas Parks and Wildlife Department
   https://tpwd.texas.gov/state-parks/caprock-canyons/bison/story
 
-Caprock Canyons State Park and Trailway — Wikipedia
+Caprock Canyons State Park and Trailway, Wikipedia
   https://en.wikipedia.org/wiki/Caprock_Canyons_State_Park_and_Trailway
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 PALO DURO CANYON STATE PARK (Randall/Armstrong Counties, Texas)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Constructing a Canyon: Black CCC Workers and the Making of Palo Duro — Not Even Past
+Constructing a Canyon: Black CCC Workers and the Making of Palo Duro, Not Even Past
   https://notevenpast.org/constructing-a-canyon-black-ccc-workers-and-the-making-of-palo-duro/
 
-CCC Segregation in Texas State Parks — Texas State Library and Archives Commission
+CCC Segregation in Texas State Parks, Texas State Library and Archives Commission
   https://www.tsl.texas.gov/exhibits/parks/ccc/page5.html
 
-Palo Duro Canyon State Park Archaeological Artifacts — Texas Parks and Wildlife Department
+Palo Duro Canyon State Park Archaeological Artifacts, Texas Parks and Wildlife Department
   https://tpwd.texas.gov/state-parks/palo-duro-canyon/artifacts
 
-How the New Deal Helped Establish Palo Duro Canyon State Park — MyHighPlains
+How the New Deal Helped Establish Palo Duro Canyon State Park, MyHighPlains
   https://www.myhighplains.com/news/local-news/how-the-new-deal-helped-establish-palo-duro-canyon-state-park/
 
-Red River War Travel Guide — Texas Historical Commission
+Red River War Travel Guide, Texas Historical Commission
   https://www.thc.texas.gov/public/upload/publications/red-river-war.pdf
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 JOHNSON'S SHUT-INS STATE PARK (Reynolds County, Missouri)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Johnson's Shut-Ins State Park History — Missouri State Parks
+Johnson's Shut-Ins State Park History, Missouri State Parks
   https://mostateparks.com/basic-page/park-history-johnsons-shut-ins
 
 Water Quality of the East Fork Black River After the Taum Sauk Reservoir Failure
   USGS Scientific Investigations Report 2009-5111
   https://pubs.usgs.gov/publication/sir20095111
 
-Ten-Year Anniversary of Reservoir Breach — St. Louis Public Radio
+Ten-Year Anniversary of Reservoir Breach, St. Louis Public Radio
   https://www.stlpr.org/politics-issues/2015-12-13/ten-year-anniversary-of-reservoir-breach-that-flooded-johnsons-shut-ins-state-park
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ELEPHANT ROCKS STATE PARK (Iron County, Missouri)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Cultural History of Elephant Rocks — Missouri State Parks
+Cultural History of Elephant Rocks, Missouri State Parks
   https://mostateparks.com/basic-page/cultural-history-elephant-rock
 
-Iron Mountain, Missouri — Wikipedia
+Iron Mountain, Missouri, Wikipedia
   https://en.wikipedia.org/wiki/Iron_Mountain,_Missouri
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 CHARON'S GARDEN WILDERNESS AREA (Comanche County, Oklahoma)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Wichita Mountains — Encyclopedia of Oklahoma History and Culture
+Wichita Mountains, Encyclopedia of Oklahoma History and Culture
   https://www.okhistory.org/publications/enc/entry.php?entry=WI002
 
-Wichita Mountains Wildlife Refuge — Wikipedia
+Wichita Mountains Wildlife Refuge, Wikipedia
   https://en.wikipedia.org/wiki/Wichita_Mountains_Wildlife_Refuge
 
-F-105 Overflight Noise Survey, Wichita Mountains — Defense Technical Information Center
+F-105 Overflight Noise Survey, Wichita Mountains, Defense Technical Information Center
   https://apps.dtic.mil/sti/tr/pdf/AD0753113.pdf
 
 Records of the U.S. Fish and Wildlife Service, Wichita Mountain Wildlife Refuge
   National Archives, Fort Worth
   https://www.archives.gov/fort-worth/finding-aids/rg022-fish-and-wildlife-wichita.html
 
-Red River War — Oklahoma Historical Society Encyclopedia of Oklahoma History and Culture
+Red River War, Oklahoma Historical Society Encyclopedia of Oklahoma History and Culture
   https://www.okhistory.org/publications/enc/entry.php?entry=RE010
 
-Kiowa-Comanche-Apache Opening — Oklahoma Historical Society Encyclopedia
+Kiowa-Comanche-Apache Opening, Oklahoma Historical Society Encyclopedia
   https://www.okhistory.org/publications/enc/entry.php?entry=KI020
 
 Jerome Agreement (1892/1900): KCA surplus lands ceded; McKinley Proclamation 459 (July 4, 1901) establishing Wichita Forest Reserve on those ceded lands
@@ -1996,58 +1996,58 @@ Jerome Agreement (1892/1900): KCA surplus lands ceded; McKinley Proclamation 459
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 WICHITA MOUNTAINS NATIONAL WILDLIFE REFUGE (Comanche County, Oklahoma)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Wichita Mountains National Wildlife Refuge — Wikipedia
+Wichita Mountains National Wildlife Refuge, Wikipedia
   https://en.wikipedia.org/wiki/Wichita_Mountains_Wildlife_Refuge
 
-Quanah Parker and Teddy Roosevelt — Eastern Illinois University Scholars
+Quanah Parker and Teddy Roosevelt, Eastern Illinois University Scholars
   https://scholars.eiu.edu/en/publications/quanah-parker-and-teddy-roosevelt
 
-Wichita Mountains Wildlife Refuge — Oklahoma Historical Society
+Wichita Mountains Wildlife Refuge, Oklahoma Historical Society
   https://www.okhistory.org/publications/enc/entry?entry=WI003
 
-Wichita Mountains National Wildlife Refuge — Living New Deal
+Wichita Mountains National Wildlife Refuge, Living New Deal
   https://livingnewdeal.org/sites/wichita-mountains-national-wildlife-refuge-ok/
 
-WPA at Wichita Mountains National Wildlife Refuge — Oklahoma's New Deal
+WPA at Wichita Mountains National Wildlife Refuge, Oklahoma's New Deal
   http://thehistoryexchange.com/index.php/wpa-in-oklahoma/comanche-county-wpa/wichita-mountains-national-wildlife-refuge-medicine-park/
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 JOHN BRYAN STATE PARK (Greene County, Ohio)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-John Bryan State Park — Wikipedia
+John Bryan State Park, Wikipedia
   https://en.wikipedia.org/wiki/John_Bryan_State_Park
 
 Historic Clifton Mill
   https://cliftonmill.com/about-us/
 
-Clifton, Greene County — Touring Ohio
+Clifton, Greene County, Touring Ohio
   http://touringohio.com/southwest/greene/clifton.html
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 HOCKING HILLS STATE PARK (Hocking County, Ohio)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Picturing the Black CCC Experience with Company 526 — Picturing Black History
+Picturing the Black CCC Experience with Company 526, Picturing Black History
   https://picturingblackhistory.org/ccc-company-526/
 
-Acid Mine Drainage Kills Biodiversity in the Hocking River — The Post (Ohio University)
+Acid Mine Drainage Kills Biodiversity in the Hocking River, The Post (Ohio University)
   http://projects.thepostathens.com/SpecialProjects/acid-mining-hocking-river-ohio-athens-appalachia/
 
-Old Mines Leave Legacy of Acid — Logan Daily News
+Old Mines Leave Legacy of Acid, Logan Daily News
   https://www.logandaily.com/news/old-mines-leave-legacy-of-acid/article_1c648956-6579-55de-b559-d1b3f5910c15.html
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ARC OF APPALACHIA (Adams/Highland Counties, Ohio)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Serpent Mound — Wikipedia
+Serpent Mound, Wikipedia
   https://en.wikipedia.org/wiki/Serpent_Mound
 
-Frederic Ward Putnam — Wikipedia
+Frederic Ward Putnam, Wikipedia
   https://en.wikipedia.org/wiki/Frederic_Ward_Putnam
 
 NAGPRA at the Peabody Museum, Harvard University
   https://peabody.harvard.edu/nagpra-peabody
 
-Arc of Appalachia — Appalachian Voices
+Arc of Appalachia, Appalachian Voices
   https://appvoices.org/2015/02/18/walking-the-walk-of-preservation/
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -2057,16 +2057,16 @@ Mt. Airy Forest and the History of the African American Civilian Conservation Co
   City of Cincinnati Parks
   https://www.cincinnati-oh.gov/cincyparks/news/mt-airy-forest-history-african-american-civilian-conservation-corps/
 
-The Civilian Conservation Corps and Cincinnati's Mt. Airy Forest — Cincinnati Museum Center
+The Civilian Conservation Corps and Cincinnati's Mt. Airy Forest, Cincinnati Museum Center
   https://www.cincymuseum.org/2026/02/24/the-civilian-conservation-corps-and-cincinnatis-mt-airy-forrest/
 
-Marian Spencer Calls Out Coney Island — Cincinnati Magazine
+Marian Spencer Calls Out Coney Island, Cincinnati Magazine
   https://www.cincinnatimagazine.com/citywiseblog/10-events-that-shaped-cincinnati-marian-spencer-calls-coney-island/
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 CLIFTON GORGE STATE NATURE PRESERVE (Greene County, Ohio)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Clifton Gorge State Nature Preserve — Wikipedia
+Clifton Gorge State Nature Preserve, Wikipedia
   https://en.wikipedia.org/wiki/Clifton_Gorge_State_Nature_Preserve
 
 Historic Clifton Mill
@@ -2075,72 +2075,72 @@ Historic Clifton Mill
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 PARKER WOODS (Hamilton County, Ohio)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Parkers Woods and Buttercup Valley Nature Preserve — Wikipedia
+Parkers Woods and Buttercup Valley Nature Preserve, Wikipedia
   https://en.wikipedia.org/wiki/Parkers_Woods_and_Buttercup_Valley_Nature_Preserve
 
-Mill Creek History — Mill Creek Alliance
+Mill Creek History, Mill Creek Alliance
   https://www.themillcreekalliance.org/history
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 GLEN HELEN NATURE PRESERVE (Greene County, Ohio)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Orators Mound — Wikipedia
+Orators Mound, Wikipedia
   https://en.wikipedia.org/wiki/Orators_Mound
 
-Native Artifacts Illustrate Glen Helen's Historic Richness — Yellow Springs News
+Native Artifacts Illustrate Glen Helen's Historic Richness, Yellow Springs News
   https://ysnews.com/news/2008/03/native-artifacts-illustrate-glen-helen%E2%80%99s-historic-richness
 
-Changing the Course of Civil Rights in Yellow Springs — WYSO Public Radio
+Changing the Course of Civil Rights in Yellow Springs, WYSO Public Radio
   https://www.wyso.org/news/2014-03-14/changing-the-course-of-civil-rights-in-yellow-springs-50-years-ago-this-week
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 OTTO ARMLEDER MEMORIAL PARK (Hamilton County, Ohio)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 Trace Elements and Synthetic Organic Compounds in Streambed Sediment
-  and Fish Tissue, Little Miami River Basin — USGS
+  and Fish Tissue, Little Miami River Basin, USGS
   https://www.usgs.gov/publications/trace-elements-and-synthetic-organic-compounds-streambed-sediment-and-fish-tissue
 
-Otto Armleder Memorial Park — Wikipedia
+Otto Armleder Memorial Park, Wikipedia
   https://en.wikipedia.org/wiki/Otto_Armleder_Memorial_Park
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 BENDER MOUNTAIN NATURE PRESERVE (Hamilton County, Ohio)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Bender Mountain — Western Wildlife Corridor
+Bender Mountain, Western Wildlife Corridor
   https://www.westernwildlifecorridor.org/index.php/bender-mountain/
 
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 SEIP EARTHWORKS (Ross County, Ohio)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Shetrone, Henry C. and Greenman, Emerson F. — Exploration of the Seip Group of Prehistoric Earthworks
+Shetrone, Henry C. and Greenman, Emerson F., Exploration of the Seip Group of Prehistoric Earthworks
   Ohio Archaeological and Historical Quarterly, Vol. 40 (1931), pp. 349-509
 
-Focus on Research: The Seip Mound Houses — Ohio History Connection
+Focus on Research: The Seip Mound Houses, Ohio History Connection
   https://www.ohiohistory.org/focus-on-research-the-seip-mound-houses/
 
-Seip Earthworks — National Park Service, Hopewell Culture NHP
+Seip Earthworks, National Park Service, Hopewell Culture NHP
   https://www.nps.gov/places/seip.htm
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ROCKY FORK STATE PARK (Highland County, Ohio)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Rocky Fork State Park — Ohio DNR
+Rocky Fork State Park, Ohio DNR
   https://ohiodnr.gov/go-and-do/plan-a-visit/find-a-property/rocky-fork-state-park
 
-Ohio Historic Inventory — Rocky Fork Park Group and Rocky Fork Park Site
+Ohio Historic Inventory, Rocky Fork Park Group and Rocky Fork Park Site
   (Ross/Highland County archaeological site records, Ohio History Connection)
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 HOPEWELL CULTURE NATIONAL HISTORICAL PARK (Ross County, Ohio)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-National Park Service — The Birth of Camp Sherman (1917 War Department acquisition; construction of more than 2,000 buildings in three months over and around the Mound City earthworks)
+National Park Service, The Birth of Camp Sherman (1917 War Department acquisition; construction of more than 2,000 buildings in three months over and around the Mound City earthworks)
   https://www.nps.gov/articles/the-birth-of-camp-sherman.htm
 
-National Park Service — Influenza at Camp Sherman (roughly 5,686 documented cases; NPS states 1,777 deaths)
+National Park Service, Influenza at Camp Sherman (roughly 5,686 documented cases; NPS states 1,777 deaths)
   https://www.nps.gov/articles/influenza-at-camp-sherman.htm
 
-RESOLVED 2026-09-07 — Camp Sherman influenza death toll. The field gives 1,177 dead by the end of October 1918, out of 5,686 cases reported at the camp that month, with 131 deaths on October 8, the worst single day.
+RESOLVED 2026-09-07, Camp Sherman influenza death toll. The field gives 1,177 dead by the end of October 1918, out of 5,686 cases reported at the camp that month, with 131 deaths on October 8, the worst single day.
 
 That figure is the one with both a stated scope and a traceable source. The Ross County History Depot mortality schedule states: "In the month of October, 1918, 5,686 cases of the flu were reported there. By month's end, 1,177 had died," and credits "The Historical Report of Camp Sherman" and G. Richard Peck, The Rise and Fall of Camp Sherman. The same sheet prints the daily death count for October 1 to 13: 16, 22, 47, 52, 104, 119, 104, 131, 97, 86, 53, 49, 83, totalling 963 deaths in the first thirteen days.
 
@@ -2153,44 +2153,44 @@ The contemporary primary source (JAMA / War Medicine, "The Epidemic of Influenza
   https://jamanetwork.com/journals/jama/fullarticle/219569
   https://pmc.ncbi.nlm.nih.gov/articles/PMC10211124/
 
-CORRECTED — the deadliest single day was 131 deaths on October 8, 1918 per the mortality schedule, not the 125 the field previously carried, which appears only in uncited secondary accounts.
+CORRECTED, the deadliest single day was 131 deaths on October 8, 1918 per the mortality schedule, not the 125 the field previously carried, which appears only in uncited secondary accounts.
 
-REMOVED AS UNSOURCED — the field previously stated that approximately 60 percent of Chillicothe's civilian population was infected. No source for that figure was located, and the Ross County account says the opposite of the implication: "The city itself had suffered an epidemic, but only a small number of deaths occurred." It has been dropped. Restore it if a citation turns up.
+REMOVED AS UNSOURCED, the field previously stated that approximately 60 percent of Chillicothe's civilian population was infected. No source for that figure was located, and the Ross County account says the opposite of the implication: "The city itself had suffered an epidemic, but only a small number of deaths occurred." It has been dropped. Restore it if a citation turns up.
 
-Squier, E.G. and Davis, E.H. — Ancient Monuments of the Mississippi Valley (Smithsonian Contributions to Knowledge, 1848); Mound 8 at Mound City, the Mound of Pipes, described as yielding "not far from two hundred pipes, carved in stone"
+Squier, E.G. and Davis, E.H., Ancient Monuments of the Mississippi Valley (Smithsonian Contributions to Knowledge, 1848); Mound 8 at Mound City, the Mound of Pipes, described as yielding "not far from two hundred pipes, carved in stone"
   https://www.gutenberg.org/files/49668/49668-h/49668-h.htm
 
 Squier and Davis collection provenance: purchased by William Blackmore in 1864 for $10,000, displayed at Salisbury until 1931, then sold to the British Museum, where it remains
   https://arrowheads.com/squier-davis-reconsidered/
 
-World's Columbian Exposition Expedition to Southern Ohio, 1891-1892 — finding aid (Frederic Ward Putnam hires Warren K. Moorehead to excavate the Hopewell Mound Group for the 1893 Chicago exposition)
+World's Columbian Exposition Expedition to Southern Ohio, 1891-1892, finding aid (Frederic Ward Putnam hires Warren K. Moorehead to excavate the Hopewell Mound Group for the 1893 Chicago exposition)
   https://hopewell.unl.edu/finding_aids/Exp_to_Southern_Ohio_Finding_Aid.pdf
 
-The Hopewell Site Collection at the Field Museum — finding aid
+The Hopewell Site Collection at the Field Museum, finding aid
   https://hopewell.unl.edu/finding_aids/12-28_Hopewell_Collection_FA.pdf
 
-United States World War One Centennial Commission — Camp Sherman versus the Mound City Earthworks
+United States World War One Centennial Commission, Camp Sherman versus the Mound City Earthworks
   https://www.worldwar1centennial.org/index.php/communicate/press-media/wwi-centennial-news/6394-camp-sherman-versus-the-mound-city-earthworks.html
 
-National Park Service — Hopewell Culture NHP administrative history
+National Park Service, Hopewell Culture NHP administrative history
   https://www.nps.gov/parkhistory/online_books/hocu/adhi/adhi2.htm
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 NEW RIVER GORGE NATIONAL PARK AND PRESERVE (Fayette, Raleigh, and Summers counties, West Virginia)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-National Park Service — Nuttallburg (segregation by status, race, and ethnicity in the coal camp; Short Creek as the informal color line, with separate school, church, and social hall on each side; African Americans working the mine and camp for some eighty-five years)
+National Park Service, Nuttallburg (segregation by status, race, and ethnicity in the coal camp; Short Creek as the informal color line, with separate school, church, and social hall on each side; African Americans working the mine and camp for some eighty-five years)
   https://www.nps.gov/places/nuttallburg.htm
 
-Historical Marker Database — Helen, WV (East Gulf Coal Company town opened in the 1910s with boarding house, company store, clubhouse, movie theater, and telephone exchange; segregated residential areas and businesses, with equal wages for equal work underground)
+Historical Marker Database, Helen, WV (East Gulf Coal Company town opened in the 1910s with boarding house, company store, clubhouse, movie theater, and telephone exchange; segregated residential areas and businesses, with equal wages for equal work underground)
   https://www.hmdb.org/m.asp?m=186950
 
-e-WV, The West Virginia Encyclopedia — Scrip (company scrip redeemable only at the company store; traders buying scrip at discounts of 25 percent and upward, independent stores discounting 10 to 30 percent)
+e-WV, The West Virginia Encyclopedia, Scrip (company scrip redeemable only at the company store; traders buying scrip at discounts of 25 percent and upward, independent stores discounting 10 to 30 percent)
   https://www.wvencyclopedia.org/entries/190
 
-West Virginia Mine Wars Museum — 16 Tons: Company Scrip and Tokens
+West Virginia Mine Wars Museum, 16 Tons: Company Scrip and Tokens
   https://wvminewars.org/16tons
 
-e-WV / West Virginia Division of Culture and History — West Virginia's Mine Wars
+e-WV / West Virginia Division of Culture and History, West Virginia's Mine Wars
   https://archive.wvculture.org/history/archives/minewars.html
 
 Note: CCC segregation in the region follows Director Robert Fechner's July 1935 order requiring complete separation of Black and white enrollees, the same order cited in the Hocking Hills and Great Smoky Mountains entries.
@@ -2348,7 +2348,7 @@ Edge of Appalachia National Natural Landmark, RESOLVED 2026-09-07. The entry pre
   https://en.wikipedia.org/wiki/Edge_of_Appalachia_Preserve
 
 Royce cession numbering. The file mixes Charles C. Royce's national cession numbers with state-sequence numbers. The Treaty of Grouseland (1805) is now given consistently as Royce Cession 56 with the Indiana sequence number 8 in parentheses, following the convention already used in the Hovey Lake entry. The Jerome Agreement is now given consistently as Cession 511, the only reading consistent with the Medicine Lodge Treaty of 1867 being numbered 510 in the same entries. Neither number has been confirmed directly against Royce's schedule, and both should be checked against the source before they are relied on.
-  Royce, Charles C. — Indian Land Cessions in the United States, Eighteenth Annual Report of the Bureau of American Ethnology, Part 2 (1899)
+  Royce, Charles C., Indian Land Cessions in the United States, Eighteenth Annual Report of the Bureau of American Ethnology, Part 2 (1899)
   https://home.nps.gov/articles/000/cessions-of-land-by-indigenous-peoples-in-the-state-of-indiana.htm
   https://digitreaties.org/treaties/cession/49/
 

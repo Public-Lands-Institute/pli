@@ -1,4 +1,4 @@
-PUBLIC LANDS INSTITUTE — SHADOW HISTORY FIELD METHODOLOGY
+PUBLIC LANDS INSTITUTE, SHADOW HISTORY FIELD METHODOLOGY
 Research protocol and writing guide for the shadow_history field.
 Last updated 2026-04-02.
 
@@ -15,8 +15,8 @@ archival sources.
 
 The field is distinct from displacement_tenure, which focuses on the
 legal and treaty history of how land passed from indigenous peoples to
-the United States. Shadow history addresses what happened after — and
-sometimes well before — the land entered public ownership, including
+the United States. Shadow history addresses what happened after, and
+sometimes well before, the land entered public ownership, including
 events that occurred under public management.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -68,11 +68,11 @@ omitted.
      mining, quarrying) between authorization and actual condemnation,
      extracting maximum value before government acquisition?
 
-   EMINENT DOMAIN RECORDS — WHERE TO LOOK:
+   EMINENT DOMAIN RECORDS, WHERE TO LOOK:
    Eminent domain/condemnation records are NOT in EPA or environmental
    databases. They live in entirely separate repositories:
 
-   Federal district court records (PACER — pacer.gov):
+   Federal district court records (PACER, pacer.gov):
      Federal condemnation suits (NPS, Army Corps, USFWS acquisitions)
      are filed as civil cases in the U.S. district court for the
      district where the land is located. Search by park name or
@@ -143,8 +143,8 @@ omitted.
 
 4. INSTITUTIONAL LABOR AND CONFINEMENT
    Some public lands incorporate or abut property formerly used by
-   state institutions — psychiatric hospitals, reformatories, poor
-   farms, or tuberculosis sanatoria — that operated self-sufficiency
+   state institutions (psychiatric hospitals, reformatories, poor
+   farms, or tuberculosis sanatoria) that operated self-sufficiency
    agricultural programs using unpaid institutional labor.
 
    Questions to answer:
@@ -333,7 +333,7 @@ it in shadow_history unless there is a distinct additional fact
 
 If genuine research effort yields nothing significant, leave the field
 empty. Do not invent findings or speculate. Do not write "No
-significant shadow history documented" as a field value — simply
+significant shadow history documented" as a field value, simply
 omit the field or write an empty string.
 
 Model entries:
@@ -369,7 +369,7 @@ must be added to shadow_history_bibliography.txt before deploying.
 
 Format:
   Site name (as a section header using the ━━━ rule convention)
-  Source title — Publisher/Database
+  Source title, Publisher/Database
     Full URL
 
 shadow_history_bibliography.txt is archived with each deploy in
@@ -394,7 +394,7 @@ to physical archives (county recorders, state archives, NPS FOIA
 requests), document what was searched and what remains open with a
 TODO prefix:
 
-  "TODO: RESEARCH SHADOW HISTORY -- [what was searched, what
+  "TODO: RESEARCH SHADOW HISTORY, [what was searched, what
   repositories to check]"
 
 TODO entries are visible in the generated HTML and flag the site for
