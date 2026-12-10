@@ -1,0 +1,57 @@
+{
+  "reviewed": false,
+  "contact_name": "Jordan Tate",
+  "contact_email": "contact@publiclandsinstitute.net",
+  "images": [
+    {
+      "slug": "fernald-preserve",
+      "file": "_DSF1138.jpg"
+    },
+    {
+      "slug": "big-oaks-national-wildlife-refuge",
+      "file": "_DSF4262.jpg"
+    },
+    {
+      "slug": "charlestown-state-park",
+      "file": "_DSF4775.jpg"
+    },
+    {
+      "slug": "yellowstone-national-park",
+      "file": "_DSF2943.jpg"
+    },
+    {
+      "slug": "bears-ears-national-monument",
+      "file": "_DSF3451.jpg"
+    },
+    {
+      "slug": "nantahala-national-forest",
+      "file": "_DSF3899.jpg"
+    },
+    {
+      "slug": "cave-run-lake",
+      "file": "_DSF4211.jpg"
+    },
+    {
+      "slug": "palo-duro-canyon",
+      "file": "_DSF0674.jpg"
+    },
+    {
+      "slug": "newark-earthworks",
+      "file": "_DSF2000.jpg"
+    },
+    {
+      "slug": "silver-lake-state-park",
+      "file": "_DSF4146.jpg"
+    },
+    {
+      "slug": "lathrop-state-park",
+      "file": "_DSF3624.jpg"
+    },
+    {
+      "slug": "ohoopee-dunes-wildlife-management-area",
+      "file": "_DSF3760.jpg"
+    }
+  ],
+  "coverage": [],
+  "in_use": []
+}

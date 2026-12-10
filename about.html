@@ -130,7 +130,13 @@
   }
   .about-body a { border-bottom: 1px solid var(--border); }
   .about-body a:hover { text-decoration: none; border-bottom-color: var(--fg); }
+  .index-updated { font-size: 12px; color: var(--muted); margin-top: -6px; }
 </style>
+<!--pli:dataset-->
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"Dataset","name":"Public Lands Institute site index","description":"Open index of the 97 public land sites in the Public Lands Institute photographic index, across 20 US states: one record per site with its name, state, managing agency, agency type, acreage, coordinates, number of photographs, site page, and links to the public domain image files on Wikimedia Commons and the Internet Archive.","url":"https://publiclandsinstitute.net/use.html","license":"https://creativecommons.org/publicdomain/zero/1.0/","isAccessibleForFree":true,"creator":[{"@type":"Person","name":"Jordan Tate"},{"@type":"Organization","name":"Public Lands Institute","url":"https://publiclandsinstitute.net/"}],"keywords":["public lands","protected areas","national parks","state parks","nature preserves","wildlife refuges","land management agencies","photography","United States"],"spatialCoverage":{"@type":"Place","name":"United States"},"distribution":[{"@type":"DataDownload","encodingFormat":"application/geo+json","contentUrl":"https://publiclandsinstitute.net/data/pli-sites.geojson"},{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://publiclandsinstitute.net/data/pli-sites.csv"}],"dateModified":"2026-12-09"}]}
+</script>
+<!--/pli:dataset-->
 </head>
 <body>
 <div class="page">
@@ -150,6 +156,7 @@
 <div class="about-body">
   <h2>The project</h2>
   <p>The Public Lands Institute is an ongoing photographic index and open-access archive of American public lands. The project pairs field photography with structured documentation, treating each site as a subject with multiple layers of recorded history rather than as scenic landscape. The index currently holds 97 sites across 20 states, documented in 781 photographs, all dedicated to the public domain.</p>
+  <p class="index-updated"><!--pli:updated-->Index updated <time datetime="2026-12-09">December 9, 2026</time>.<!--/pli:updated--></p>
 
   <h2>Sources</h2>
   <p>Site records draw on primary repositories: EPA Superfund and cleanup databases; National Park Service administrative histories; National Archives Civilian Conservation Corps records; Library of Congress Chronicling America; federal and state court records; Royce cession maps and treaty texts; <a href="https://native-land.ca" target="_blank" rel="noopener">native-land.ca</a> territory data; and <a href="https://www.inaturalist.org" target="_blank" rel="noopener">iNaturalist</a> research grade observations. These are used wherever they exist. Where no primary record was found, a record may rely on secondary sources, including a small number of state and local tourism histories. Every source consulted is listed in the <a href="shadow_history_bibliography.txt">bibliography</a>.</p>
@@ -161,7 +168,7 @@
   <p>A <a href="glossary.html">reference glossary</a> defines the geologic time terms, managing agency types, archaeological culture designations, and Indigenous nations named throughout the site records.</p>
 
   <h2 id="contact">Contact and corrections</h2>
-  <p>Write to <a href="mailto:contact@publiclandsinstitute.net">contact@publiclandsinstitute.net</a>. Corrections to any site record are welcome from anyone, and every site page links to this address. Tribal nations, descendant communities, and managing agencies are especially invited to correct or add to the records that concern them.</p>
+  <p>Write to <a href="mailto:contact@publiclandsinstitute.net">contact@publiclandsinstitute.net</a>. Corrections to any site record are welcome from anyone, and every site page links to this address. Tribal nations, descendant communities, and managing agencies are especially invited to correct or add to the records that concern them. Press materials, a fact sheet, and selected images are on the <a href="press.html">press page</a>.</p>
 
   <h2 id="sensitive-sites">Sensitive sites</h2>
   <p>The index documents public and protected lands that are open to visitors. The coordinates given for each site mark a park center, entrance, or trailhead, not an individual feature. The project does not seek out or publish the locations of unprotected archaeological sites or burial places, and site suggestions that include them are not published. Records describe excavations and the removal of ancestors and their belongings because that history is part of how these places became public land. Requests to change or remove a passage or a photograph can be sent to the address above.</p>
@@ -178,7 +185,7 @@
 <footer>
   <span>Public Lands Institute · ongoing project</span>
   <span>CC0 Public Domain</span>
-  <span><a href="prospective.html">Prospective sites</a> · <a href="contribute.html">Contribute</a> · <a href="use.html">Use</a></span>
+  <span><a href="prospective.html">Prospective sites</a> · <a href="contribute.html">Contribute</a> · <a href="use.html">Use</a> · <a href="press.html">Press</a></span>
 </footer>
 </div>
 </body>

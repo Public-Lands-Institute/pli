@@ -48,3 +48,7 @@ submissions/inbox.jsonl
 submissions/suggestions.json
 submissions/suggestions.backup-*.json
 submissions/suggestions.csv
+
+# Press kit zip: rebuilt by build.py from img/press/*.jpg; its README carries the
+# index date, so tracking it would add a copy to history on every data update
+img/press/*.zip

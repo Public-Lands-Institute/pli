@@ -155,6 +155,8 @@
     letter-spacing: 0.2em;
     color: var(--muted);
   }
+  .site-header .agency { font-size: 12px; font-weight: 300; color: var(--fg); margin-top: 6px; }
+  .site-header .rec-updated { font-size: 11px; font-weight: 300; color: var(--muted); margin-top: 4px; }
   .sources summary { cursor: pointer; list-style: none; }
   .sources summary::-webkit-details-marker { display: none; }
   .sources summary::after { content: ' +'; }
@@ -297,6 +299,8 @@
 <div class="site-header">
   <h1>Bighorn National Forest</h1>
   <div class="state">WY</div>
+  <div class="agency">Agency: USDA Forest Service</div>
+  <div class="rec-updated">Record updated <time datetime="2026-11-16">November 16, 2026</time></div>
 </div>
 <div class="site-layout">
   <aside class="site-record">
@@ -388,14 +392,14 @@
   <p>To tell PLI where an image was used, write to <a href="mailto:contact@publiclandsinstitute.net">contact@publiclandsinstitute.net</a>.</p>
   <p>Full-resolution and raw files, credit, and reuse: <a href="../use.html">Using these images</a>.</p>
   <ul class="use-list">
-      <li><span class="use-n">1</span><span class="use-file">_DSF2909.jpg</span><a href="https://upload.wikimedia.org/wikipedia/commons/e/ef/Public_Lands_Institute_-_Bighorn_National_Forest_-_001.tif?download" download>TIFF</a><a href="https://archive.org/download/pli-bighorn-national-forest/_DSF2909.RAF" download>RAW</a><a href="https://archive.org/download/pli-bighorn-national-forest/_DSF2909.xmp" download>XMP</a></li>
-      <li><span class="use-n">2</span><span class="use-file">_DSF2917.jpg</span><a href="https://upload.wikimedia.org/wikipedia/commons/c/ca/Public_Lands_Institute_-_Bighorn_National_Forest_-_002.tif?download" download>TIFF</a><a href="https://archive.org/download/pli-bighorn-national-forest/_DSF2917.RAF" download>RAW</a><a href="https://archive.org/download/pli-bighorn-national-forest/_DSF2917.xmp" download>XMP</a></li>
-      <li><span class="use-n">3</span><span class="use-file">_DSF2922.jpg</span><a href="https://upload.wikimedia.org/wikipedia/commons/2/23/Public_Lands_Institute_-_Bighorn_National_Forest_-_003.tif?download" download>TIFF</a><a href="https://archive.org/download/pli-bighorn-national-forest/_DSF2922.RAF" download>RAW</a><a href="https://archive.org/download/pli-bighorn-national-forest/_DSF2922.xmp" download>XMP</a></li>
-      <li><span class="use-n">4</span><span class="use-file">_DSF2924.jpg</span><a href="https://upload.wikimedia.org/wikipedia/commons/b/bb/Public_Lands_Institute_-_Bighorn_National_Forest_-_004.tif?download" download>TIFF</a><a href="https://archive.org/download/pli-bighorn-national-forest/_DSF2924.RAF" download>RAW</a><a href="https://archive.org/download/pli-bighorn-national-forest/_DSF2924.xmp" download>XMP</a></li>
-      <li><span class="use-n">5</span><span class="use-file">_DSF2927.jpg</span><a href="https://upload.wikimedia.org/wikipedia/commons/d/da/Public_Lands_Institute_-_Bighorn_National_Forest_-_005.tif?download" download>TIFF</a><a href="https://archive.org/download/pli-bighorn-national-forest/_DSF2927.RAF" download>RAW</a><a href="https://archive.org/download/pli-bighorn-national-forest/_DSF2927.xmp" download>XMP</a></li>
-      <li><span class="use-n">6</span><span class="use-file">_DSF2929.jpg</span><a href="https://upload.wikimedia.org/wikipedia/commons/8/8e/Public_Lands_Institute_-_Bighorn_National_Forest_-_006.tif?download" download>TIFF</a><a href="https://archive.org/download/pli-bighorn-national-forest/_DSF2929.RAF" download>RAW</a><a href="https://archive.org/download/pli-bighorn-national-forest/_DSF2929.xmp" download>XMP</a></li>
-      <li><span class="use-n">7</span><span class="use-file">_DSF2931.jpg</span><a href="https://upload.wikimedia.org/wikipedia/commons/2/26/Public_Lands_Institute_-_Bighorn_National_Forest_-_007.tif?download" download>TIFF</a><a href="https://archive.org/download/pli-bighorn-national-forest/_DSF2931.RAF" download>RAW</a><a href="https://archive.org/download/pli-bighorn-national-forest/_DSF2931.xmp" download>XMP</a></li>
-      <li><span class="use-n">8</span><span class="use-file">_DSF2940.jpg</span><a href="https://upload.wikimedia.org/wikipedia/commons/0/0c/Public_Lands_Institute_-_Bighorn_National_Forest_-_008.tif?download" download>TIFF</a><a href="https://archive.org/download/pli-bighorn-national-forest/_DSF2940.RAF" download>RAW</a><a href="https://archive.org/download/pli-bighorn-national-forest/_DSF2940.xmp" download>XMP</a></li>
+      <li><span class="use-n">1</span> <span class="use-file">_DSF2909.jpg</span> <a href="https://upload.wikimedia.org/wikipedia/commons/e/ef/Public_Lands_Institute_-_Bighorn_National_Forest_-_001.tif?download" download>TIFF</a> <a href="https://archive.org/download/pli-bighorn-national-forest/_DSF2909.RAF" download>RAW</a> <a href="https://archive.org/download/pli-bighorn-national-forest/_DSF2909.xmp" download>XMP</a></li>
+      <li><span class="use-n">2</span> <span class="use-file">_DSF2917.jpg</span> <a href="https://upload.wikimedia.org/wikipedia/commons/c/ca/Public_Lands_Institute_-_Bighorn_National_Forest_-_002.tif?download" download>TIFF</a> <a href="https://archive.org/download/pli-bighorn-national-forest/_DSF2917.RAF" download>RAW</a> <a href="https://archive.org/download/pli-bighorn-national-forest/_DSF2917.xmp" download>XMP</a></li>
+      <li><span class="use-n">3</span> <span class="use-file">_DSF2922.jpg</span> <a href="https://upload.wikimedia.org/wikipedia/commons/2/23/Public_Lands_Institute_-_Bighorn_National_Forest_-_003.tif?download" download>TIFF</a> <a href="https://archive.org/download/pli-bighorn-national-forest/_DSF2922.RAF" download>RAW</a> <a href="https://archive.org/download/pli-bighorn-national-forest/_DSF2922.xmp" download>XMP</a></li>
+      <li><span class="use-n">4</span> <span class="use-file">_DSF2924.jpg</span> <a href="https://upload.wikimedia.org/wikipedia/commons/b/bb/Public_Lands_Institute_-_Bighorn_National_Forest_-_004.tif?download" download>TIFF</a> <a href="https://archive.org/download/pli-bighorn-national-forest/_DSF2924.RAF" download>RAW</a> <a href="https://archive.org/download/pli-bighorn-national-forest/_DSF2924.xmp" download>XMP</a></li>
+      <li><span class="use-n">5</span> <span class="use-file">_DSF2927.jpg</span> <a href="https://upload.wikimedia.org/wikipedia/commons/d/da/Public_Lands_Institute_-_Bighorn_National_Forest_-_005.tif?download" download>TIFF</a> <a href="https://archive.org/download/pli-bighorn-national-forest/_DSF2927.RAF" download>RAW</a> <a href="https://archive.org/download/pli-bighorn-national-forest/_DSF2927.xmp" download>XMP</a></li>
+      <li><span class="use-n">6</span> <span class="use-file">_DSF2929.jpg</span> <a href="https://upload.wikimedia.org/wikipedia/commons/8/8e/Public_Lands_Institute_-_Bighorn_National_Forest_-_006.tif?download" download>TIFF</a> <a href="https://archive.org/download/pli-bighorn-national-forest/_DSF2929.RAF" download>RAW</a> <a href="https://archive.org/download/pli-bighorn-national-forest/_DSF2929.xmp" download>XMP</a></li>
+      <li><span class="use-n">7</span> <span class="use-file">_DSF2931.jpg</span> <a href="https://upload.wikimedia.org/wikipedia/commons/2/26/Public_Lands_Institute_-_Bighorn_National_Forest_-_007.tif?download" download>TIFF</a> <a href="https://archive.org/download/pli-bighorn-national-forest/_DSF2931.RAF" download>RAW</a> <a href="https://archive.org/download/pli-bighorn-national-forest/_DSF2931.xmp" download>XMP</a></li>
+      <li><span class="use-n">8</span> <span class="use-file">_DSF2940.jpg</span> <a href="https://upload.wikimedia.org/wikipedia/commons/0/0c/Public_Lands_Institute_-_Bighorn_National_Forest_-_008.tif?download" download>TIFF</a> <a href="https://archive.org/download/pli-bighorn-national-forest/_DSF2940.RAF" download>RAW</a> <a href="https://archive.org/download/pli-bighorn-national-forest/_DSF2940.xmp" download>XMP</a></li>
   </ul>
 </section>
 <nav class="site-nav">
@@ -405,7 +409,7 @@
 <footer>
   <span>Public Lands Institute · ongoing project</span>
   <span>CC0 Public Domain</span>
-  <span><a href="../prospective.html">Prospective sites</a> · <a href="../contribute.html">Contribute</a> · <a href="../use.html">Use</a></span>
+  <span><a href="../prospective.html">Prospective sites</a> · <a href="../contribute.html">Contribute</a> · <a href="../use.html">Use</a> · <a href="../press.html">Press</a></span>
 </footer>
 </div>
 <script src="../js/lightbox.js?v=53bc35980b"></script>

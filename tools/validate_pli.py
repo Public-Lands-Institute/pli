@@ -212,7 +212,7 @@ def main():
     expected = [f'{base}/', f'{base}/photographs.html', f'{base}/archive.html',
                 f'{base}/about.html', f'{base}/glossary.html',
                 f'{base}/contribute.html', f'{base}/prospective.html',
-                f'{base}/use.html', f'{base}/data/pli-sites.geojson',
+                f'{base}/use.html', f'{base}/press.html', f'{base}/data/pli-sites.geojson',
                 f'{base}/data/pli-sites.csv']
     expected += [f'{base}/sites/{s["slug"]}.html' for s in sites]
     if sorted(locs) != sorted(expected):

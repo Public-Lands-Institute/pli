@@ -309,13 +309,102 @@ def site_counts(all_sites, photos):
     frames = {(slug, camera_filename(e))
               for slug, entries in photos.items() for e in entries}
     acres = sum(s.get('acreage_n') or 0 for s in all_sites)
+    with open('sites_meta.json') as f:
+        meta = json.load(f)
     return {
         'sites': len(all_sites),
+        'agencies': len(lead_agencies(all_sites, meta)),
         'states': len({s['state'] for s in all_sites}),
         'photographs': len(frames),
         'acres': acres,
         'acres_m': f'{acres / 1_000_000:.1f}',
     }
+
+
+def long_date(iso):
+    """'2026-12-09' -> 'December 9, 2026'."""
+    d = datetime.date.fromisoformat(iso)
+    return f'{d.strftime("%B")} {d.day}, {d.year}'
+
+
+def _git(*args):
+    try:
+        return subprocess.run(['git', *args], capture_output=True, text=True,
+                              check=True).stdout
+    except (OSError, subprocess.CalledProcessError):
+        return None
+
+
+_RECORD_DATES = None
+
+
+def record_dates():
+    """{slug: 'YYYY-MM-DD'}: the date of the last commit that changed each
+    site's entry in sites.json. An entry that differs from the committed copy
+    (an edit not yet committed) is dated today. Empty without git history."""
+    global _RECORD_DATES
+    if _RECORD_DATES is not None:
+        return _RECORD_DATES
+    _RECORD_DATES = {}
+    log = _git('log', '--reverse', '--format=%H %cs', '--', 'sites.json')
+    if not log:
+        return _RECORD_DATES
+    prev = {}
+    for line in log.split('\n'):
+        if not line.strip():
+            continue
+        h, day = line.split()
+        text = _git('show', f'{h}:sites.json')
+        try:
+            recs = {s['slug']: s for s in json.loads(text)}
+        except (TypeError, ValueError, KeyError):
+            continue
+        for slug, rec in recs.items():
+            if prev.get(slug) != rec:
+                _RECORD_DATES[slug] = day
+        prev = recs
+    with open('sites.json') as f:
+        current = {s['slug']: s for s in json.load(f)}
+    today = datetime.date.today().isoformat()
+    for slug, rec in current.items():
+        if prev.get(slug) != rec:
+            _RECORD_DATES[slug] = today
+    return _RECORD_DATES
+
+
+INDEX_DATA_FILES = ['sites.json', 'sites_meta.json', 'data/photos.json']
+
+
+def index_updated():
+    """'YYYY-MM-DD' of the last change to the index data: the last commit
+    touching sites.json, sites_meta.json or data/photos.json, or today if any
+    of them has uncommitted changes."""
+    if _git('status', '--porcelain', '--', *INDEX_DATA_FILES):
+        return datetime.date.today().isoformat()
+    day = (_git('log', '-1', '--format=%cs', '--', *INDEX_DATA_FILES) or '').strip()
+    return day or datetime.date.today().isoformat()
+
+
+# Managing agencies are counted by lead agency: the text before any
+# parenthesis, semicolon or slash, with DNR spelled out and division names
+# dropped, plus the aliases below (one agency under two names; a joint
+# designation counted under the agency named first).
+AGENCY_ALIASES = {
+    'Kentucky State Parks': 'Kentucky Department of Parks',
+    'Bureau of Land Management and USDA Forest Service': 'Bureau of Land Management',
+}
+
+
+def lead_agency(agency):
+    a = re.split(r'\s*(?:\(|;|/)', agency or '', maxsplit=1)[0].strip().rstrip(',')
+    a = re.sub(r'\bDNR\b', 'Department of Natural Resources', a)
+    a = re.sub(r',?\s+Division of .*$|,\s+[^,]*Division$', '', a).strip()
+    return AGENCY_ALIASES.get(a, a)
+
+
+def lead_agencies(all_sites, meta):
+    return sorted({lead_agency(meta.get(s['slug'], {}).get('agency', ''))
+                   for s in all_sites} - {''})
 
 
 def counts_line(all_sites, photos):
@@ -646,12 +735,12 @@ def make_use_block(slug, observations):
                 links = f'<a href="{img["tif_download"]}" download>{label}</a>'
             else:
                 links = '<span class="use-pending">Uploading</span>'
-            links += (f'<a href="{img["raw"]}" download>RAW</a>' if img['raw']
-                      else '<span></span>')
-            links += (f'<a href="{img["xmp"]}" download>XMP</a>' if img['xmp']
-                      else '<span></span>')
-            rows += (f'      <li><span class="use-n">{img["caption_index"]}</span>'
-                     f'<span class="use-file">{img["camera_filename"]}</span>{links}</li>\n')
+            links += (f' <a href="{img["raw"]}" download>RAW</a>' if img['raw']
+                      else ' <span></span>')
+            links += (f' <a href="{img["xmp"]}" download>XMP</a>' if img['xmp']
+                      else ' <span></span>')
+            rows += (f'      <li><span class="use-n">{img["caption_index"]}</span> '
+                     f'<span class="use-file">{img["camera_filename"]}</span> {links}</li>\n')
     if not rows:
         return ''
     if USE_REPORT_EMAIL:
@@ -757,6 +846,10 @@ def make_site_page(site, all_sites, photos, meta=None):
     ld_block = json_ld([image_object(site, agency, img, len(all_imgs), f'{page_url}#use')
                         for img in all_imgs])
     use_block = make_use_block(slug, observations)
+    agency_html = f'  <div class="agency">Agency: {esc(agency)}</div>\n' if agency else ''
+    rec_date = record_dates().get(slug)
+    updated_html = (f'  <div class="rec-updated">Record updated <time datetime="{rec_date}">{long_date(rec_date)}</time></div>\n'
+                    if rec_date else '')
 
     og_image_tags = ''
     if os.path.exists(f'img/cards/{slug}.jpg'):
@@ -899,6 +992,8 @@ def make_site_page(site, all_sites, photos, meta=None):
     letter-spacing: 0.2em;
     color: var(--muted);
   }}
+  .site-header .agency {{ font-size: 12px; font-weight: 300; color: var(--fg); margin-top: 6px; }}
+  .site-header .rec-updated {{ font-size: 11px; font-weight: 300; color: var(--muted); margin-top: 4px; }}
   .sources summary {{ cursor: pointer; list-style: none; }}
   .sources summary::-webkit-details-marker {{ display: none; }}
   .sources summary::after {{ content: ' +'; }}
@@ -1041,7 +1136,7 @@ def make_site_page(site, all_sites, photos, meta=None):
 <div class="site-header">
   <h1>{name}</h1>
   <div class="state">{state}</div>
-</div>
+{agency_html}{updated_html}</div>
 <div class="site-layout">
   <aside class="site-record">
 {sections}  </aside>
@@ -1060,7 +1155,7 @@ def make_site_page(site, all_sites, photos, meta=None):
 <footer>
   <span>Public Lands Institute · ongoing project</span>
   <span>CC0 Public Domain</span>
-  <span><a href="../prospective.html">Prospective sites</a> · <a href="../contribute.html">Contribute</a> · <a href="../use.html">Use</a></span>
+  <span><a href="../prospective.html">Prospective sites</a> · <a href="../contribute.html">Contribute</a> · <a href="../use.html">Use</a> · <a href="../press.html">Press</a></span>
 </footer>
 </div>
 <script src="{lightbox_src('../')}"></script>
@@ -1217,7 +1312,7 @@ def make_gallery_page(all_sites, photos, meta=None):
 <footer>
   <span>Public Lands Institute · ongoing project</span>
   <span>CC0 Public Domain</span>
-  <span><a href="prospective.html">Prospective sites</a> · <a href="contribute.html">Contribute</a> · <a href="use.html">Use</a></span>
+  <span><a href="prospective.html">Prospective sites</a> · <a href="contribute.html">Contribute</a> · <a href="use.html">Use</a> · <a href="press.html">Press</a></span>
 </footer>
 </div>
 <script>
@@ -1340,7 +1435,8 @@ def make_archive_page(all_sites, photos):
   }}
   .archive-search::placeholder {{ color: var(--muted); letter-spacing: 0.12em; text-transform: uppercase; font-size: 11px; }}
   .archive-search:focus {{ border-color: rgba(255,255,255,0.45); }}
-  .archive-noresults {{ color: var(--muted); font-size: 12px; padding: 12px 0; display: none; }}
+  .archive-noresults {{ color: var(--muted); font-size: 12px; padding: 12px 0; }}
+  .archive-noresults[hidden] {{ display: none; }}
   .archive-location {{
     border-top: 1px solid var(--border);
     padding: 16px 0 8px 0;
@@ -1403,12 +1499,12 @@ def make_archive_page(all_sites, photos):
 <p class="archive-intro">All photographs are dedicated to the Public Domain under the Creative Commons CC0 license. Full-resolution TIFFs and RAW files are available for download below.</p>
 <p class="archive-intro">The site index is also open data, CC0: <a href="{OPEN_DATA_GEOJSON}">GeoJSON</a> · <a href="{OPEN_DATA_CSV}">CSV</a>, with each site's agency, acreage, page, and Commons and Internet Archive links.</p>
 <input id="archive-search" class="archive-search" type="text" placeholder="Filter by site or state" autocomplete="off" spellcheck="false">
-<p id="archive-noresults" class="archive-noresults">No sites match your search.</p>
+<p id="archive-noresults" class="archive-noresults" hidden>No sites match your search.</p>
 {rows}
 <footer>
   <span>Public Lands Institute · ongoing project</span>
   <span>CC0 Public Domain</span>
-  <span><a href="prospective.html">Prospective sites</a> · <a href="contribute.html">Contribute</a> · <a href="use.html">Use</a></span>
+  <span><a href="prospective.html">Prospective sites</a> · <a href="contribute.html">Contribute</a> · <a href="use.html">Use</a> · <a href="press.html">Press</a></span>
 </footer>
 </div>
 <script>
@@ -1424,7 +1520,7 @@ def make_archive_page(all_sites, photos):
       loc.style.display = match ? '' : 'none';
       if (match) shown++;
     }});
-    noResults.style.display = shown ? 'none' : 'block';
+    noResults.hidden = shown > 0;
   }});
 }})();
 </script>
@@ -1476,7 +1572,80 @@ def update_support_counts(all_sites, photos):
     return new_html != html
 
 
+# ── Marked regions in hand-maintained pages ───────────────────────────────────
+# index.html, about.html and contribute.html carry build-owned spans between
+# <!--pli:NAME--> and <!--/pli:NAME--> comments; build.py rewrites only those.
+
+def replace_marked(html, name, content, page):
+    rx = re.compile(r'(<!--pli:%s-->).*?(<!--/pli:%s-->)' % (name, name), re.S)
+    new, n = rx.subn(lambda m: m.group(1) + content + m.group(2), html)
+    if n != 1:
+        raise RuntimeError(f'{page}: expected 1 <!--pli:{name}--> region, found {n}')
+    return new
+
+
+def update_marked(page, regions):
+    with open(page) as f:
+        html = f.read()
+    new = html
+    for name, content in regions.items():
+        new = replace_marked(new, name, content, page)
+    if new != html:
+        with open(page, 'w') as f:
+            f.write(new)
+    return new != html
+
+
+def short_description(all_sites, photos):
+    """The project's short description with computed figures (press page,
+    map intro, press kit README)."""
+    c = site_counts(all_sites, photos)
+    return ('The Public Lands Institute is an ongoing photographic index of American public lands '
+            f'by the artist Jordan Tate. Since 2025 it has documented {c["sites"]} sites in '
+            f'{c["states"]} states, managed by {c["agencies"]} agencies and covering about '
+            f'{c["acres_m"]} million acres, from national parks to state forests, county preserves, '
+            'reservoirs, and former nuclear and military sites. Every photograph is dedicated to the '
+            'public domain under CC0, with full-resolution files on Wikimedia Commons and the '
+            'Internet Archive. Each site record pairs the photographs with geology, ecology, '
+            'Indigenous territorial history, and a shadow history of how the land became public '
+            'and what happened on it.')
+
+
+def index_updated_line():
+    d = index_updated()
+    return f'Index updated <time datetime="{d}">{long_date(d)}</time>.'
+
+
+def update_index_intro(all_sites, photos):
+    d = index_updated()
+    text = (f'{short_description(all_sites, photos)} '
+            f'<span class="intro-asof">As of <time datetime="{d}">{long_date(d)}</time>.</span>')
+    return update_marked('index.html', {'intro': text})
+
+
+def update_about_extras(all_sites, photos):
+    """Index-updated line and the Dataset JSON-LD on about.html."""
+    ld = json_ld([open_data_dataset(all_sites, photos, date_modified=index_updated())])
+    return update_marked('about.html', {'updated': index_updated_line(), 'dataset': '\n' + ld})
+
+
+def update_contribute_extras():
+    return update_marked('contribute.html', {'updated': index_updated_line()})
+
+
 # ── use.html ───────────────────────────────────────────────────────────────────
+
+CAPTION_FORMAT = '[Site name], [State]. Photograph: Jordan Tate / Public Lands Institute (CC0).'
+PRESS_PATH = 'press.json'
+
+
+def load_press():
+    try:
+        with open(PRESS_PATH) as f:
+            return json.load(f)
+    except FileNotFoundError:
+        return {}
+
 
 COMMONS_CATEGORY_URL = 'https://commons.wikimedia.org/wiki/Category:Public_Lands_Institute'
 IA_SEARCH_URL = 'https://archive.org/search?query=creator%3A%22Public+Lands+Institute%22'
@@ -1484,11 +1653,12 @@ OPEN_DATA_GEOJSON = 'data/pli-sites.geojson'
 OPEN_DATA_CSV = 'data/pli-sites.csv'
 
 
-def open_data_dataset(all_sites, photos):
+def open_data_dataset(all_sites, photos, date_modified=None):
     """schema.org Dataset for the open site index, for Google Dataset Search.
-    No dateModified: it would change the page on every build."""
+    dateModified is the index-updated date (last data commit), so it changes
+    only when the data does."""
     c = site_counts(all_sites, photos)
-    return {
+    ds = {
         '@type': 'Dataset',
         'name': 'Public Lands Institute site index',
         'description': (f'Open index of the {c["sites"]} public land sites in the Public Lands '
@@ -1499,7 +1669,8 @@ def open_data_dataset(all_sites, photos):
         'url': f'{SITE_URL}/use.html',
         'license': CC0_URL,
         'isAccessibleForFree': True,
-        'creator': {'@type': 'Organization', 'name': CREDIT_TEXT, 'url': f'{SITE_URL}/'},
+        'creator': [{'@type': 'Person', 'name': CREATOR_NAME},
+                    {'@type': 'Organization', 'name': CREDIT_TEXT, 'url': f'{SITE_URL}/'}],
         'keywords': ['public lands', 'protected areas', 'national parks', 'state parks',
                      'nature preserves', 'wildlife refuges', 'land management agencies',
                      'photography', 'United States'],
@@ -1511,6 +1682,9 @@ def open_data_dataset(all_sites, photos):
              'contentUrl': f'{SITE_URL}/{OPEN_DATA_CSV}'},
         ],
     }
+    if date_modified:
+        ds['dateModified'] = date_modified
+    return ds
 
 
 def make_use_page(all_sites, photos):
@@ -1523,6 +1697,23 @@ def make_use_page(all_sites, photos):
                  f'<a href="mailto:{FRAME_REQUEST_EMAIL}">{FRAME_REQUEST_EMAIL}</a>.')
     note = (f'<a href="mailto:{USE_REPORT_EMAIL}?subject=Where%20a%20PLI%20image%20was%20used">a note saying where</a>'
             if USE_REPORT_EMAIL else 'a note saying where')
+    sites_by_slug = {x['slug']: x for x in all_sites}
+    in_use = sorted(load_press().get('in_use', []), key=lambda e: e.get('date', ''), reverse=True)
+    in_use_html = ''
+    if in_use:
+        items = ''
+        for e in in_use:
+            outlet = esc(e.get('outlet', ''))
+            outlet = f'<a href="{esc(e["url"])}" target="_blank" rel="noopener">{outlet}</a>' if e.get('url') else outlet
+            site = sites_by_slug.get(e.get('site_slug', ''))
+            where = f', <a href="sites/{site["slug"]}.html">{esc(site["name"])}</a>' if site else ''
+            when = f', {long_date(e["date"])}' if e.get('date') else ''
+            items += f'    <li>{outlet}{where}{when}</li>\n'
+        in_use_html = f'''
+  <h2 id="in-use">In use</h2>
+  <ul class="in-use">
+{items}  </ul>
+'''
     desc = ('Every Public Lands Institute photograph is in the public domain under CC0 1.0: '
             'reuse terms, credit, and where to download full-resolution TIFFs and raw files.')
     return f'''<!DOCTYPE html>
@@ -1551,7 +1742,7 @@ def make_use_page(all_sites, photos):
 <meta property="og:image:height" content="630"/>
 <meta name="twitter:card" content="summary_large_image"/>
 <link href="{SITE_URL}/use.html" rel="canonical"/>
-{json_ld([open_data_dataset(all_sites, photos)])}
+{json_ld([open_data_dataset(all_sites, photos, date_modified=index_updated())])}
 <link href="/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
 <link href="/favicon-16.png" rel="icon" sizes="16x16" type="image/png"/>
 <link href="/apple-touch-icon.png" rel="apple-touch-icon"/>
@@ -1568,6 +1759,8 @@ def make_use_page(all_sites, photos):
   .about-body a {{ border-bottom: 1px solid var(--border); }}
   .about-body a:hover {{ text-decoration: none; border-bottom-color: var(--fg); }}
   .support-counts {{ font-size: 13px; color: var(--muted); margin-bottom: 14px; }}
+  .caption-format {{ font-family: monospace; font-size: 12.5px; color: var(--fg); }}
+  .in-use {{ list-style: none; font-size: 14px; line-height: 1.7; }}
 </style>
 </head>
 <body>
@@ -1586,20 +1779,401 @@ def make_use_page(all_sites, photos):
 </header>
 <div class="divider"></div>
 <div class="about-body">
-  <p class="support-counts">{counts}</p>
+  <p class="support-counts">{counts}. {index_updated_line()}</p>
 
   <h2>Using these images</h2>
   <p>Every photograph in the Public Lands Institute is released into the public domain under <a href="{CC0_URL}" target="_blank" rel="noopener">CC0 1.0</a>. You may copy, crop, print, publish and adapt them for any purpose, commercial or not, without asking permission or paying a fee. Credit is not required. If you would like to credit the work, use: Jordan Tate / Public Lands Institute.</p>
+  <p>Suggested caption format:</p>
+  <p class="caption-format">{esc(CAPTION_FORMAT)}</p>
   <p>Full-resolution TIFFs for every image are on <a href="{COMMONS_CATEGORY_URL}" target="_blank" rel="noopener">Wikimedia Commons</a>, and the original raw camera files, which are in color, are on the <a href="{IA_SEARCH_URL}" target="_blank" rel="noopener">Internet Archive</a> with their XMP sidecars. Both are linked from each photograph's entry on its site page and in the <a href="archive.html">archive</a>.{frame}</p>
   <p>Park friends groups, conservation organizations, journalists, teachers and Wikipedia editors use PLI images. If you publish one, {note} helps the project track its reach.</p>
-
+{in_use_html}
   <h2>Open data</h2>
   <p>The site index is published as open data under CC0: <a href="{OPEN_DATA_GEOJSON}">GeoJSON</a> and <a href="{OPEN_DATA_CSV}">CSV</a>, one row per site with its agency, acreage, page, and Commons and Internet Archive links.</p>
 </div>
 <footer>
   <span>Public Lands Institute · ongoing project</span>
   <span>CC0 Public Domain</span>
-  <span><a href="prospective.html">Prospective sites</a> · <a href="contribute.html">Contribute</a> · <a href="use.html">Use</a></span>
+  <span><a href="prospective.html">Prospective sites</a> · <a href="contribute.html">Contribute</a> · <a href="use.html">Use</a> · <a href="press.html">Press</a></span>
+</footer>
+</div>
+</body>
+</html>'''
+
+
+# ── press.html + img/press/ ────────────────────────────────────────────────────
+# Source: press.json (images, coverage, in_use) plus the computed figures.
+# Press JPEGs are 3000 px on the long edge, made from the TIFF masters in
+# img/full/<slug>/ with every metadata tag copied over by exiftool. img/ is not
+# in the HTML deploy, so img/press/ ships with the image workflow.
+
+PRESS_DIR = 'img/press'
+PRESS_ZIP = f'{PRESS_DIR}/pli-press-images.zip'
+PRESS_LONG_EDGE = 3000
+PRESS_CARD = 'img/cards/press.jpg'
+PROJECT_START = '2025'
+COMMONS_UPLOAD_LOG = '../pli-commons/upload_log.json'
+CREDIT_LINE = 'Jordan Tate / Public Lands Institute'
+
+# Prior-use sites named in the press text: each is named only if its slug is in
+# sites.json and its record text still contains the phrase that supports it.
+PRIOR_USE_SITES = [
+    ('fernald-preserve', 'uranium', 'was a uranium processing plant for nuclear weapons'),
+    ('big-oaks-national-wildlife-refuge', 'Jefferson Proving Ground', 'is the former Jefferson Proving Ground'),
+    ('charlestown-state-park', 'smokeless powder plant',
+     "lies on the riverfront of what was the world's largest smokeless powder plant"),
+]
+
+
+def prior_use_sentence(all_sites):
+    by_slug = {s['slug']: s for s in all_sites}
+    parts = []
+    for slug, needle, phrase in PRIOR_USE_SITES:
+        s = by_slug.get(slug)
+        if s and needle.lower() in ' '.join(str(v) for v in s.values()).lower():
+            parts.append(f'{s["name"]} {phrase}')
+    if not parts:
+        return ''
+    if len(parts) == 1:
+        return parts[0]
+    return ', '.join(parts[:-1]) + (',' if len(parts) > 2 else '') + ' and ' + parts[-1]
+
+
+def commons_file_count(photos):
+    """Files in the Commons upload log that are still in the index (photos.json
+    f values), or None when the log is unavailable."""
+    try:
+        with open(COMMONS_UPLOAD_LOG) as f:
+            log = json.load(f)
+    except (OSError, ValueError):
+        return None
+    logged = {e.get('commons_filename') for e in log if isinstance(e, dict)}
+    current = {e.get('f') for entries in photos.values() for e in entries}
+    return len((logged - {None}) & current)
+
+
+def press_items(all_sites, photos, meta, press):
+    """Resolved press.json images: site, photos.json entry and file paths.
+    Entries naming a missing site or frame are skipped with a notice."""
+    by_slug = {s['slug']: s for s in all_sites}
+    items = []
+    for ref in press.get('images', []):
+        slug, cam = ref.get('slug'), ref.get('file')
+        site = by_slug.get(slug)
+        entry = next((e for e in photos.get(slug, []) if camera_filename(e) == cam), None)
+        if not site or not entry:
+            print(f'  notice: press.json image {slug}/{cam} not found, skipped')
+            continue
+        stem = os.path.splitext(cam)[0]
+        items.append({
+            'site': site, 'entry': entry, 'cam': cam,
+            'agency': meta.get(slug, {}).get('agency', ''),
+            'src': f'img/full/{slug}/{stem}.tif',
+            'jpg': f'{PRESS_DIR}/pli-{slug}-{stem.lstrip("_")}.jpg',
+            'view': f'img/jpg/{slug}/{cam}',
+        })
+    return items
+
+
+def make_press_jpeg(src, dst):
+    from PIL import Image
+    Image.MAX_IMAGE_PIXELS = None
+    with Image.open(src) as im:
+        icc = im.info.get('icc_profile')
+        im = im.convert('RGB')
+        im.thumbnail((PRESS_LONG_EDGE, PRESS_LONG_EDGE), Image.LANCZOS)
+        kw = {'quality': 90, 'subsampling': 0}
+        if icc:
+            kw['icc_profile'] = icc
+        im.save(dst, 'JPEG', **kw)
+    # Copy every tag from the master (EXIF, IPTC, XMP); nothing is stripped.
+    subprocess.run(['exiftool', '-q', '-q', '-overwrite_original', '-TagsFromFile', src,
+                    '-all:all', '-unsafe', dst], check=True)
+
+
+def make_press_assets(items, readme_text):
+    """Press JPEGs, the zip, and the 1200x630 card. Returns a list of notes."""
+    from PIL import Image
+    import zipfile
+    os.makedirs(PRESS_DIR, exist_ok=True)
+    notes = []
+    for it in items:
+        if not os.path.exists(it['src']):
+            notes.append(f'missing TIFF master {it["src"]}; no press JPEG')
+            continue
+        if (not os.path.exists(it['jpg'])
+                or os.path.getmtime(it['jpg']) < os.path.getmtime(it['src'])):
+            make_press_jpeg(it['src'], it['jpg'])
+            notes.append(f'made {it["jpg"]}')
+    made = [it for it in items if os.path.exists(it['jpg'])]
+    # Zip with fixed timestamps so it is byte-identical when nothing changed.
+    buf = io.BytesIO()
+    with zipfile.ZipFile(buf, 'w') as z:
+        info = zipfile.ZipInfo('README.txt', date_time=(2025, 1, 1, 0, 0, 0))
+        info.compress_type = zipfile.ZIP_DEFLATED
+        z.writestr(info, readme_text)
+        for it in made:
+            info = zipfile.ZipInfo(os.path.basename(it['jpg']), date_time=(2025, 1, 1, 0, 0, 0))
+            info.compress_type = zipfile.ZIP_STORED
+            with open(it['jpg'], 'rb') as f:
+                z.writestr(info, f.read())
+    data = buf.getvalue()
+    old = open(PRESS_ZIP, 'rb').read() if os.path.exists(PRESS_ZIP) else None
+    if old != data:
+        with open(PRESS_ZIP, 'wb') as f:
+            f.write(data)
+        notes.append(f'wrote {PRESS_ZIP} ({len(made)} images)')
+    if made and (not os.path.exists(PRESS_CARD)
+                 or os.path.getmtime(PRESS_CARD) < os.path.getmtime(made[0]['jpg'])):
+        with Image.open(made[0]['jpg']) as im:
+            im = im.convert('RGB')
+            scale = max(1200 / im.width, 630 / im.height)
+            im = im.resize((round(im.width * scale), round(im.height * scale)), Image.LANCZOS)
+            left, top = (im.width - 1200) // 2, (im.height - 630) // 2
+            im.crop((left, top, left + 1200, top + 630)).save(PRESS_CARD, 'JPEG', quality=88)
+        notes.append(f'wrote {PRESS_CARD}')
+    return notes
+
+
+def press_facts(all_sites, photos, meta):
+    """[(label, value text, value html)] for the fact sheet and README."""
+    c = site_counts(all_sites, photos)
+    rows = [
+        ('Sites documented', str(c['sites'])),
+        ('States', str(c['states'])),
+        ('Managing agencies', str(c['agencies'])),
+        ('Total acreage', f'about {c["acres_m"]} million'),
+        ('Photographs', str(c['photographs'])),
+    ]
+    n = commons_file_count(photos)
+    if n is not None:
+        rows.append(('Files on Wikimedia Commons', str(n)))
+    rows += [('Project start', PROJECT_START), ('License', 'CC0 1.0 Universal')]
+    out = [(k, v, esc(v)) for k, v in rows]
+    out.append(('Open data', f'{SITE_URL}/{OPEN_DATA_GEOJSON} (GeoJSON), {SITE_URL}/{OPEN_DATA_CSV} (CSV)',
+                f'<a href="{OPEN_DATA_GEOJSON}">GeoJSON</a> · <a href="{OPEN_DATA_CSV}">CSV</a>'))
+    return out
+
+
+def press_caption(it):
+    site, e = it['site'], it['entry']
+    state = STATE_NAMES.get(site['state'], site['state'])
+    parts = [site['name'], state]
+    if it['agency']:
+        parts.append(it['agency'])
+    if e.get('d'):
+        parts.append(long_date(e['d']))
+    return ', '.join(parts)
+
+
+def long_description(all_sites):
+    prior = prior_use_sentence(all_sites)
+    p2 = ('Some of the lands in the index became public because cleaning them up was more '
+          f'expensive than keeping them; {prior}. ' if prior else '')
+    return [
+        ('The index treats every site the same way. A county preserve receives the same '
+         'documentation as Yellowstone: a set of black-and-white photographs made in whatever '
+         'conditions are present on the day, and a structured record drawn from primary sources '
+         'such as EPA cleanup files, National Park Service administrative histories, treaty texts, '
+         'Royce cession maps, court records, and research-grade iNaturalist observations. The '
+         'shadow history field records what standard interpretive materials leave out, including '
+         'contamination, eminent domain displacement, segregated Civilian Conservation Corps '
+         'labor, and the removal of ancestral remains.'),
+        (p2 + 'The project is organized around the managing agency, and it continues through '
+         'annual regional field circuits with no planned endpoint.'),
+        ('The photographs are released with no rights reserved so that anyone, including '
+         'newsrooms, schools, conservation groups, and Wikipedia editors, can use them without '
+         'permission or payment. The site data is also published as CC0 GeoJSON and CSV.'),
+    ]
+
+
+ARTIST_BIO = (
+    'Jordan Tate is an artist and Professor of Art at the University of Cincinnati, where he is '
+    'Head of Photography in the College of Design, Architecture, Art, and Planning. His work has '
+    'long examined the systems that shape how we understand the world, among them language, the '
+    'photographic apparatus, perception, and the institutions of art, and the Public Lands '
+    'Institute extends that inquiry to land and public ownership. He is a Fulbright Fellow, a '
+    'finalist for the Aperture Portfolio Prize, and a FOAM Talent runner-up, and his work is held '
+    'by the Cincinnati Art Museum, the Columbus Museum of Art, the Museum of Contemporary '
+    'Photography, and the Rhizome ArtBase at the New Museum.')
+
+
+def press_readme(all_sites, photos, meta, items):
+    d = index_updated()
+    lines = ['PUBLIC LANDS INSTITUTE: PRESS IMAGES', '', short_description(all_sites, photos), '',
+             f'FACT SHEET (as of {long_date(d)})']
+    lines += [f'{k}: {v}' for k, v, _ in press_facts(all_sites, photos, meta)]
+    lines += ['', 'CREDIT AND USE',
+              'All photographs are dedicated to the public domain under CC0 1.0 Universal. '
+              'No permission or credit is required.',
+              f'Suggested credit: {CREDIT_LINE}',
+              f'Caption format: {CAPTION_FORMAT}',
+              f'If you publish an image, please tell us where: {CONTACT_EMAIL}', '',
+              'IMAGES (3000 px on the long edge)']
+    for it in items:
+        if os.path.exists(it['jpg']):
+            lines.append(f'{os.path.basename(it["jpg"])}: {press_caption(it)}. '
+                         f'Site record: {SITE_URL}/sites/{it["site"]["slug"]}.html')
+    lines += ['', f'Press page: {SITE_URL}/press.html', '']
+    return '\n'.join(lines)
+
+
+def make_press_page(all_sites, photos, meta, press, items):
+    d = index_updated()
+    desc_line = ('Press materials for the Public Lands Institute: project descriptions, a fact '
+                 'sheet, and selected public domain photographs to download.')
+    facts = ''.join(f'    <tr><th scope="row">{esc(k)}</th><td>{h}</td></tr>\n'
+                    for k, _, h in press_facts(all_sites, photos, meta))
+    long_html = ''.join(f'  <p>{esc(p)}</p>\n' for p in long_description(all_sites))
+    grid = ''
+    for it in items:
+        site, e = it['site'], it['entry']
+        links = []
+        if os.path.exists(it['jpg']):
+            links.append(f'<a href="{it["jpg"]}" download>JPEG (3000 px)</a>')
+        if e.get('c'):
+            links.append(f'<a href="{esc(e["c"])}" target="_blank" rel="noopener">Full TIFF (Commons)</a>')
+        links.append(f'<a href="sites/{site["slug"]}.html">Site record</a>')
+        place = f'{site["name"]}, {STATE_NAMES.get(site["state"], site["state"])}'
+        desc = (e.get('desc') or '').strip().rstrip('.')
+        alt = esc(f'{desc}. {place}' if desc else place)
+        grid += (f'    <figure class="press-item">\n'
+                 f'      <img src="{it["view"]}" alt="{alt}" loading="lazy"/>\n'
+                 f'      <figcaption>{esc(press_caption(it))}<span class="press-links">{" · ".join(links)}</span></figcaption>\n'
+                 f'    </figure>\n')
+    zip_link = (f'  <p><a href="{PRESS_ZIP}" download>Download all selected images (zip)</a>, '
+                'with a README holding the description, fact sheet, credit line, and caption format.</p>\n'
+                if os.path.exists(PRESS_ZIP) else '')
+    portrait = ''
+    if os.path.exists(f'{PRESS_DIR}/portrait.jpg'):
+        portrait = (f'  <figure class="press-portrait"><img src="{PRESS_DIR}/portrait.jpg" alt="Jordan Tate"/>'
+                    f'<figcaption><a href="{PRESS_DIR}/portrait.jpg" download>Download portrait</a></figcaption></figure>\n')
+    coverage = sorted(press.get('coverage', []), key=lambda c: c.get('date', ''), reverse=True)
+    coverage_html = ''
+    if coverage:
+        rows = ''
+        for c in coverage:
+            title = esc(c.get('title', ''))
+            if c.get('url'):
+                title = f'<a href="{esc(c["url"])}" target="_blank" rel="noopener">{title}</a>'
+            when = f', {long_date(c["date"])}' if c.get('date') else ''
+            rows += f'    <li>{esc(c.get("outlet", ""))}: {title}{when}</li>\n'
+        coverage_html = f'\n  <h2 id="coverage">Coverage</h2>\n  <ul class="press-list">\n{rows}  </ul>\n'
+    contact_name = esc(press.get('contact_name') or CREATOR_NAME)
+    contact_email = esc(press.get('contact_email') or CONTACT_EMAIL)
+    og_image = ''
+    if os.path.exists(PRESS_CARD):
+        og_image = (f'<meta property="og:image" content="{SITE_URL}/{PRESS_CARD}"/>\n'
+                    '<meta property="og:image:width" content="1200"/>\n'
+                    '<meta property="og:image:height" content="630"/>\n'
+                    '<meta name="twitter:card" content="summary_large_image"/>\n')
+    return f'''<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-TMR79M95R4"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){{dataLayer.push(arguments);}}
+  gtag('js', new Date());
+  gtag('config', 'G-TMR79M95R4');
+</script>
+<meta charset="utf-8"/>
+<title>Press · Public Lands Institute</title>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="index, follow" name="robots"/>
+<meta content="{desc_line}" name="description"/>
+<meta property="og:title" content="Press · Public Lands Institute"/>
+<meta property="og:description" content="{desc_line}"/>
+<meta property="og:type" content="website"/>
+<meta property="og:url" content="{SITE_URL}/press.html"/>
+<meta property="og:site_name" content="Public Lands Institute"/>
+{og_image}<link href="{SITE_URL}/press.html" rel="canonical"/>
+<link href="/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="/favicon-16.png" rel="icon" sizes="16x16" type="image/png"/>
+<link href="/apple-touch-icon.png" rel="apple-touch-icon"/>
+{FONT_LINKS}
+<style>
+{SHARED_CSS}
+  .about-body {{ max-width: 760px; }}
+  .about-body h1 {{ font-size: 26px; font-weight: 300; letter-spacing: -0.01em; line-height: 1.2; margin-bottom: 6px; }}
+  .press-lede {{ font-size: 13px; color: var(--muted); margin-bottom: 28px; }}
+  .about-body h2 {{
+    font-size: 11px; font-weight: 500; text-transform: uppercase;
+    letter-spacing: 0.18em; color: var(--muted); margin: 36px 0 10px 0;
+  }}
+  .about-body p {{ font-size: 14px; line-height: 1.7; margin-bottom: 14px; }}
+  .about-body a {{ border-bottom: 1px solid var(--border); }}
+  .about-body a:hover {{ text-decoration: none; border-bottom-color: var(--fg); }}
+  .asof {{ font-size: 12px; color: var(--muted); margin-bottom: 8px; }}
+  .facts {{ border-collapse: collapse; font-size: 13.5px; width: 100%; max-width: 560px; }}
+  .facts th, .facts td {{ text-align: left; font-weight: 300; padding: 6px 0; border-top: 1px solid var(--border); vertical-align: baseline; }}
+  .facts th {{ color: var(--muted); width: 45%; padding-right: 16px; }}
+  .press-grid {{ display: grid; grid-template-columns: 1fr; gap: 28px; margin: 8px 0 20px; }}
+  .press-item img {{ width: 100%; height: auto; display: block; background: #1f1f1f; }}
+  .press-item figcaption {{ font-size: 12px; line-height: 1.6; color: var(--fg); margin-top: 8px; }}
+  .press-links {{ display: block; color: var(--muted); font-size: 10px; text-transform: uppercase; letter-spacing: 0.14em; margin-top: 4px; }}
+  .press-links a {{ border-bottom: none; }}
+  .press-links a:hover {{ color: var(--fg); }}
+  .press-wide {{ max-width: 1200px; }}
+  .press-portrait img {{ width: 240px; height: auto; display: block; }}
+  .press-portrait figcaption {{ font-size: 11px; margin: 6px 0 14px; }}
+  .press-list {{ list-style: none; font-size: 14px; line-height: 1.7; }}
+  .caption-format {{ font-family: monospace; font-size: 12.5px; }}
+  @media (min-width: 720px) {{ .press-grid {{ grid-template-columns: 1fr 1fr; }} }}
+  @media (min-width: 1148px) {{ .press-grid {{ grid-template-columns: 1fr 1fr 1fr; }} }}
+</style>
+</head>
+<body>
+<div class="page">
+<header>
+  <div class="logotype"><a href="index.html">Public Lands Institute</a></div>
+  <nav class="header-nav">
+    <a href="index.html">Map</a>
+    <a href="photographs.html">Images</a>
+    <a href="archive.html">Archive</a>
+    <a href="glossary.html">Glossary</a>
+    <a href="about.html">About</a>
+    <a href="contribute.html">Contribute</a>
+  </nav>
+</header>
+<div class="divider"></div>
+<div class="about-body">
+  <h1>Press</h1>
+  <p class="press-lede">{desc_line}</p>
+
+  <h2>About the project</h2>
+  <p>{esc(short_description(all_sites, photos))}</p>
+
+  <h2>Long description</h2>
+{long_html}
+  <h2 id="fact-sheet">Fact sheet</h2>
+  <p class="asof">As of <time datetime="{d}">{long_date(d)}</time></p>
+  <table class="facts">
+{facts}  </table>
+</div>
+<div class="about-body press-wide">
+  <h2 id="images">Selected images</h2>
+  <div class="press-grid">
+{grid}  </div>
+{zip_link}</div>
+<div class="about-body">
+  <h2 id="artist">About the artist</h2>
+{portrait}  <p>{esc(ARTIST_BIO)}</p>
+
+  <h2 id="credit">Credit and use</h2>
+  <p>Every photograph is dedicated to the public domain under <a href="{CC0_URL}" target="_blank" rel="noopener">CC0 1.0</a>. No permission is needed and no credit is required. Suggested credit: {esc(CREDIT_LINE)}.</p>
+  <p>Suggested caption format:</p>
+  <p class="caption-format">{esc(CAPTION_FORMAT)}</p>
+  <p>More on reuse, full-resolution TIFFs, and raw files is on the <a href="use.html">Use page</a>. If you publish an image, please <a href="mailto:{contact_email}?subject=Where%20a%20PLI%20image%20was%20published">email where it appeared</a>.</p>
+{coverage_html}
+  <h2 id="contact">Contact</h2>
+  <p>Press inquiries: {contact_name}, <a href="mailto:{contact_email}">{contact_email}</a>.</p>
+</div>
+<footer>
+  <span>Public Lands Institute · ongoing project</span>
+  <span>CC0 Public Domain</span>
+  <span><a href="prospective.html">Prospective sites</a> · <a href="contribute.html">Contribute</a> · <a href="use.html">Use</a> · <a href="press.html">Press</a></span>
 </footer>
 </div>
 </body>
@@ -1706,6 +2280,7 @@ def make_sitemap(all_sites, photos=None):
         (f'{BASE_URL}/contribute.html', 'contribute.html'),
         (f'{BASE_URL}/prospective.html', 'prospective.html'),
         (f'{BASE_URL}/use.html', 'use.html'),
+        (f'{BASE_URL}/press.html', 'press.html'),
         (f'{BASE_URL}/{OPEN_DATA_GEOJSON}', OPEN_DATA_GEOJSON),
         (f'{BASE_URL}/{OPEN_DATA_CSV}', OPEN_DATA_CSV),
     ]
@@ -2018,7 +2593,7 @@ def make_suggested_page(suggestions):
 <footer>
   <span>Public Lands Institute · ongoing project</span>
   <span>CC0 Public Domain</span>
-  <span><a href="prospective.html">Prospective sites</a> · <a href="contribute.html">Contribute</a> · <a href="use.html">Use</a></span>
+  <span><a href="prospective.html">Prospective sites</a> · <a href="contribute.html">Contribute</a> · <a href="use.html">Use</a> · <a href="press.html">Press</a></span>
 </footer>
 </div>
 <script src="vendor/maplibre-gl-4.7.1/maplibre-gl.js"></script>
@@ -2098,8 +2673,8 @@ def make_suggested_page(suggestions):
 
 # ── Main ───────────────────────────────────────────────────────────────────────
 
-ALL_TARGETS = ['sites', 'archive', 'photographs', 'about', 'support', 'mapjs',
-               'prospective', 'use', 'opendata', 'sitemap']
+ALL_TARGETS = ['sites', 'archive', 'photographs', 'about', 'support', 'intro', 'mapjs',
+               'prospective', 'use', 'opendata', 'press', 'sitemap']
 
 
 def main(argv):
@@ -2122,10 +2697,15 @@ def main(argv):
         print('photographs.html')
     if 'about' in targets:
         changed = update_about_stats(sites, photos)
-        print(f'about.html stats sentence{"" if changed else " (unchanged)"}')
+        changed = update_about_extras(sites, photos) or changed
+        print(f'about.html stats, index date, Dataset{"" if changed else " (unchanged)"}')
     if 'support' in targets:
         changed = update_support_counts(sites, photos)
+        changed = update_contribute_extras() or changed
         print(f'contribute.html counts line{"" if changed else " (unchanged)"}')
+    if 'intro' in targets:
+        changed = update_index_intro(sites, photos)
+        print(f'index.html intro{"" if changed else " (unchanged)"}')
     if 'mapjs' in targets:
         with open('data/nations.geojson', 'w') as f:
             json.dump(nations_gj, f, ensure_ascii=False, indent=2)
@@ -2152,6 +2732,13 @@ def main(argv):
         write_if_changed(OPEN_DATA_GEOJSON, gj_text)
         write_if_changed(OPEN_DATA_CSV, csv_text)
         print(f'{OPEN_DATA_GEOJSON} + {OPEN_DATA_CSV}')
+    if 'press' in targets:
+        press = load_press()
+        items = press_items(sites, photos, meta, press)
+        for note in make_press_assets(items, press_readme(sites, photos, meta, items)):
+            print(f'  {note}')
+        write_if_changed('press.html', make_press_page(sites, photos, meta, press, items))
+        print(f'press.html ({len(items)} images{"" if press.get("reviewed") else ", press.json not yet reviewed"})')
     if 'sitemap' in targets:
         # Last so lastmod reflects the files written above
         with open('sitemap.xml', 'w') as f:

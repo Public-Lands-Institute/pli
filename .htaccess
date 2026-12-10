@@ -22,6 +22,8 @@ AddCharset utf-8 .geojson .csv
 Redirect 301 /sites/yellow-springs.html /sites/clifton-gorge-state-nature-preserve.html
 # support.html was renamed contribute.html (2026-11-13); anchors (#donate, #suggest) carry over
 Redirect 301 /support.html /contribute.html
+# The nav calls photographs.html "Images"; images.html is the guessed URL
+Redirect 301 /images.html /photographs.html
 
 # Deny direct access to dotfiles (.env, .gitignore, etc.)
 <FilesMatch "^\.">

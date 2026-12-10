@@ -137,7 +137,8 @@
   }
   .archive-search::placeholder { color: var(--muted); letter-spacing: 0.12em; text-transform: uppercase; font-size: 11px; }
   .archive-search:focus { border-color: rgba(255,255,255,0.45); }
-  .archive-noresults { color: var(--muted); font-size: 12px; padding: 12px 0; display: none; }
+  .archive-noresults { color: var(--muted); font-size: 12px; padding: 12px 0; }
+  .archive-noresults[hidden] { display: none; }
   .archive-location {
     border-top: 1px solid var(--border);
     padding: 16px 0 8px 0;
@@ -200,7 +201,7 @@
 <p class="archive-intro">All photographs are dedicated to the Public Domain under the Creative Commons CC0 license. Full-resolution TIFFs and RAW files are available for download below.</p>
 <p class="archive-intro">The site index is also open data, CC0: <a href="data/pli-sites.geojson">GeoJSON</a> · <a href="data/pli-sites.csv">CSV</a>, with each site's agency, acreage, page, and Commons and Internet Archive links.</p>
 <input id="archive-search" class="archive-search" type="text" placeholder="Filter by site or state" autocomplete="off" spellcheck="false">
-<p id="archive-noresults" class="archive-noresults">No sites match your search.</p>
+<p id="archive-noresults" class="archive-noresults" hidden>No sites match your search.</p>
 <div class="archive-location" data-name="arc of appalachia oh ohio">
   <h2 class="archive-location-name"><a href="sites/arc-of-appalachia.html">Arc of Appalachia · OH</a></h2>
   <div class="archive-item">
@@ -6744,7 +6745,7 @@
 <footer>
   <span>Public Lands Institute · ongoing project</span>
   <span>CC0 Public Domain</span>
-  <span><a href="prospective.html">Prospective sites</a> · <a href="contribute.html">Contribute</a> · <a href="use.html">Use</a></span>
+  <span><a href="prospective.html">Prospective sites</a> · <a href="contribute.html">Contribute</a> · <a href="use.html">Use</a> · <a href="press.html">Press</a></span>
 </footer>
 </div>
 <script>
@@ -6760,7 +6761,7 @@
       loc.style.display = match ? '' : 'none';
       if (match) shown++;
     });
-    noResults.style.display = shown ? 'none' : 'block';
+    noResults.hidden = shown > 0;
   });
 })();
 </script>
