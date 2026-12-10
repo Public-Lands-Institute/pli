@@ -861,6 +861,32 @@
     "hydrology": "Drains to the San Juan River, a major tributary of the Colorado. Cedar Mesa sheds eastward into Comb Wash and the narrow Butler Wash, the paired valleys that flank Comb Ridge, and these largely ephemeral washes carry runoff south to the San Juan; perennial water is limited to scattered springs and alcove seeps, the same sources that sustained the Ancestral Puebloan dwellings.",
     "acreage": "121,096",
     "conservation_status": "Bears Ears National Monument, proclaimed December 28, 2016, reduced December 4, 2017, restored to about 1.36 million acres October 8, 2021, and reduced to about 121,096 acres in the Shash Jáa and Indian Creek units by Proclamation 11043, July 13, 2026; managed by the Bureau of Land Management (Monticello Field Office) and USDA Forest Service (Manti-La Sal National Forest); the Bears Ears Commission, co-manager under the 2022 cooperative agreement, declared disbanded by the 2026 proclamation; Comb Ridge designated a National Natural Landmark (1976)",
+    "status_changes": [
+      {
+        "date": "2026-07-13",
+        "stage": "enacted",
+        "action": "Proclamation 11043 reduced the monument to about 121,096 acres in the Shash Jáa and Indian Creek units, excluding about 1,238,904 acres, and declared the Bears Ears Commission disbanded and terminated.",
+        "source": "Proclamation 11043, Modifying the Bears Ears National Monument, 91 FR 45169, July 17 2026 (FR Doc. 2026-14548)",
+        "url": "https://www.federalregister.gov/documents/2026/07/17/2026-14548/modifying-the-bears-ears-national-monument",
+        "reviewed": false
+      },
+      {
+        "date": "2026-09-02",
+        "stage": "litigation",
+        "action": "Conservation plaintiffs in the litigation begun in 2017 moved in the U.S. District Court for the District of Columbia to amend and supplement their complaint to challenge the 2026 proclamation.",
+        "source": "Motion for leave to amend and supplement the complaint, U.S. District Court for the District of Columbia, September 2 2026",
+        "url": "https://earthjustice.org/wp-content/uploads/2026/09/be-motion-for-leave-to-amend-and-supplement.pdf",
+        "reviewed": false
+      },
+      {
+        "date": "2026-11-18",
+        "stage": "litigation",
+        "action": "Zuni, Ute Mountain Ute, and Hopi plaintiffs filed a complaint in the U.S. District Court for the District of Columbia challenging the 2026 proclamation.",
+        "source": "Tribal complaint, U.S. District Court for the District of Columbia, filed November 18 2026",
+        "url": "https://narf.org/nill/documents/20261118bears-ears-complaint.pdf",
+        "reviewed": false
+      }
+    ],
     "endangered_species": "Mexican spotted owl (Strix occidentalis lucida, federally Threatened); California condor (Gymnogyps californianus, federally Endangered, within range)",
     "gps": "37.5221° N, 109.6325° W",
     "lat": 37.5221,
