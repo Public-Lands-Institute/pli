@@ -834,6 +834,157 @@ def make_sources_block(site):
             f'<ol>{items}</ol></details>' + correct)
 
 
+# ── Status changes (optional sites.json field) ─────────────────────────────────
+# "status_changes": dated, sourced actions that changed or propose to change a
+# site's designation, boundary or management since the project began (2025):
+# proclamations, laws, final and proposed rules, transfers, court filings.
+# Documented actions only, never forecasts. Entries with reviewed false are
+# published like the rest; build.py lists them so they get checked.
+
+STATUS_STAGES = {'enacted': 'Enacted', 'litigation': 'In litigation', 'proposed': 'Proposed'}
+_DASH_RX = re.compile(r'[—–]|(?<![!<-])--(?!>)')
+
+
+def status_entries(site):
+    """A site's status_changes, validated, newest first."""
+    out = []
+    for i, e in enumerate(site.get('status_changes') or []):
+        where = f'{site["slug"]} status_changes[{i}]'
+        try:
+            datetime.date.fromisoformat(e.get('date', ''))
+        except ValueError:
+            raise RuntimeError(f'{where}: date must be YYYY-MM-DD')
+        if e.get('stage') not in STATUS_STAGES:
+            raise RuntimeError(f'{where}: stage must be one of {", ".join(STATUS_STAGES)}')
+        for k in ('action', 'source', 'url'):
+            if not (e.get(k) or '').strip():
+                raise RuntimeError(f'{where}: {k} is required')
+        for k in ('action', 'source'):
+            if _DASH_RX.search(e[k]):
+                raise RuntimeError(f'{where}: {k} contains a dash (house rule)')
+        out.append(e)
+    return sorted(out, key=lambda e: e['date'], reverse=True)
+
+
+def status_item(e, site_link=''):
+    return (f'<li><span class="st-meta"><time datetime="{e["date"]}">{long_date(e["date"])}</time>'
+            f' · {STATUS_STAGES[e["stage"]]}{site_link}</span>'
+            f'{esc(e["action"])} <a href="{esc(e["url"])}" target="_blank" rel="noopener" '
+            f'title="{esc(e["source"])}">Source</a></li>')
+
+
+def make_status_block(site):
+    entries = status_entries(site)
+    if not entries:
+        return ''
+    items = ''.join(status_item(e) for e in entries)
+    return (f'<div class="rec-section"><div class="rec-label">Status Changes'
+            f' <a href="../changes.html" class="rec-glossary-link">All changes →</a></div>'
+            f'<ul class="status-list">{items}</ul></div>')
+
+
+def make_changes_page(all_sites, photos):
+    rows = [(e, s) for s in all_sites for e in status_entries(s)]
+    groups = ''
+    for stage, label in STATUS_STAGES.items():
+        items = sorted([r for r in rows if r[0]['stage'] == stage],
+                       key=lambda r: (r[0]['date'], r[1]['name']), reverse=True)
+        if not items:
+            continue
+        lis = ''.join(
+            '    ' + status_item(e, f' · <a href="sites/{s["slug"]}.html">{esc(s["name"])}</a>, '
+                                  f'{STATE_NAMES.get(s["state"], s["state"])}') + '\n'
+            for e, s in items)
+        groups += f'  <h2 id="{stage}">{label}</h2>\n  <ul class="status-list">\n{lis}  </ul>\n'
+    if not groups:
+        groups = '  <p>No status changes are recorded.</p>\n'
+    n_sites = len({s['slug'] for _, s in rows})
+    desc = ('Dated, sourced changes to the designation, boundary, or management of sites in the '
+            'Public Lands Institute index since 2025.')
+    summary = (f'{len(rows)} recorded action{"" if len(rows) == 1 else "s"} at {n_sites} '
+               f'site{"" if n_sites == 1 else "s"}. {index_updated_line()}')
+    return f'''<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-TMR79M95R4"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){{dataLayer.push(arguments);}}
+  gtag('js', new Date());
+  gtag('config', 'G-TMR79M95R4');
+</script>
+<meta charset="utf-8"/>
+<title>Status changes · Public Lands Institute</title>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="index, follow" name="robots"/>
+<meta content="{desc}" name="description"/>
+<meta property="og:title" content="Status changes · Public Lands Institute"/>
+<meta property="og:description" content="{desc}"/>
+<meta property="og:type" content="website"/>
+<meta property="og:url" content="{SITE_URL}/changes.html"/>
+<meta property="og:site_name" content="Public Lands Institute"/>
+<meta property="og:image" content="{SITE_URL}/img/cards/site.jpg"/>
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="630"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<link href="{SITE_URL}/changes.html" rel="canonical"/>
+<link href="/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="/favicon-16.png" rel="icon" sizes="16x16" type="image/png"/>
+<link href="/apple-touch-icon.png" rel="apple-touch-icon"/>
+{FONT_LINKS}
+<style>
+{SHARED_CSS}
+  .about-body {{ max-width: 760px; }}
+  .about-body h1 {{ font-size: 26px; font-weight: 300; letter-spacing: -0.01em; line-height: 1.2; margin-bottom: 6px; }}
+  .about-body h2 {{
+    font-size: 11px; font-weight: 500; text-transform: uppercase;
+    letter-spacing: 0.18em; color: var(--muted); margin: 36px 0 10px 0;
+  }}
+  .about-body p {{ font-size: 14px; line-height: 1.7; margin-bottom: 14px; }}
+  .about-body a {{ border-bottom: 1px solid var(--border); }}
+  .about-body a:hover {{ text-decoration: none; border-bottom-color: var(--fg); }}
+  .support-counts {{ font-size: 13px; color: var(--muted); }}
+{STATUS_CSS}
+</style>
+</head>
+<body>
+<div class="page">
+<header>
+  <div class="logotype"><a href="index.html">Public Lands Institute</a></div>
+  <nav class="header-nav">
+    <a href="index.html">Map</a>
+    <a href="photographs.html">Images</a>
+    <a href="archive.html">Archive</a>
+    <a href="glossary.html">Glossary</a>
+    <a href="about.html">About</a>
+    <a href="contribute.html">Contribute</a>
+  </nav>
+</header>
+<div class="divider"></div>
+<div class="about-body">
+  <h1>Status changes</h1>
+  <p>Changes to the designation, boundary, or management of sites in the index since the project began in 2025: proclamations, laws, final and proposed rules, transfers of land, and court filings. Each entry is a dated action with its source. Proposed actions are listed at the stage they have reached; nothing here is a forecast.</p>
+  <p class="support-counts">{summary}</p>
+{groups}</div>
+<footer>
+  <span>Public Lands Institute · ongoing project</span>
+  <span>CC0 Public Domain</span>
+  <span><a href="prospective.html">Prospective sites</a> · <a href="changes.html">Status changes</a> · <a href="contribute.html">Contribute</a> · <a href="use.html">Use</a> · <a href="press.html">Press</a></span>
+</footer>
+</div>
+</body>
+</html>'''
+
+
+STATUS_CSS = '''  .status-list { list-style: none; }
+  .status-list li { font-size: 13.5px; font-weight: 300; line-height: 1.7; margin-bottom: 12px; }
+  .status-list .st-meta { display: block; font-size: 10px; font-weight: 400; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); }
+  .status-list .st-meta a { color: var(--fg); }
+  .status-list li > a { color: var(--fg); border-bottom: 1px solid var(--border); }
+  .status-list li > a:hover { text-decoration: none; border-bottom-color: var(--fg); }'''
+
+
 def make_site_page(site, all_sites, photos, meta=None):
     slug  = site['slug']
     name  = site['name']
@@ -886,6 +1037,7 @@ def make_site_page(site, all_sites, photos, meta=None):
     sections += sec('Ecology', site.get('ecology', ''))
     sections += sec('Hydrology', site.get('hydrology', ''))
     sections += sec('Conservation Status', site.get('conservation_status', ''))
+    sections += make_status_block(site)
     sections += sec('Endangered Species', site.get('endangered_species', ''))
     sections += sec('Acreage', format_acreage(site.get('acreage', '')))
     sections += sec('GPS', gps_val)
@@ -994,6 +1146,7 @@ def make_site_page(site, all_sites, photos, meta=None):
   }}
   .site-header .agency {{ font-size: 12px; font-weight: 300; color: var(--fg); margin-top: 6px; }}
   .site-header .rec-updated {{ font-size: 11px; font-weight: 300; color: var(--muted); margin-top: 4px; }}
+{STATUS_CSS}
   .sources summary {{ cursor: pointer; list-style: none; }}
   .sources summary::-webkit-details-marker {{ display: none; }}
   .sources summary::after {{ content: ' +'; }}
@@ -1155,7 +1308,7 @@ def make_site_page(site, all_sites, photos, meta=None):
 <footer>
   <span>Public Lands Institute · ongoing project</span>
   <span>CC0 Public Domain</span>
-  <span><a href="../prospective.html">Prospective sites</a> · <a href="../contribute.html">Contribute</a> · <a href="../use.html">Use</a> · <a href="../press.html">Press</a></span>
+  <span><a href="../prospective.html">Prospective sites</a> · <a href="../changes.html">Status changes</a> · <a href="../contribute.html">Contribute</a> · <a href="../use.html">Use</a> · <a href="../press.html">Press</a></span>
 </footer>
 </div>
 <script src="{lightbox_src('../')}"></script>
@@ -1312,7 +1465,7 @@ def make_gallery_page(all_sites, photos, meta=None):
 <footer>
   <span>Public Lands Institute · ongoing project</span>
   <span>CC0 Public Domain</span>
-  <span><a href="prospective.html">Prospective sites</a> · <a href="contribute.html">Contribute</a> · <a href="use.html">Use</a> · <a href="press.html">Press</a></span>
+  <span><a href="prospective.html">Prospective sites</a> · <a href="changes.html">Status changes</a> · <a href="contribute.html">Contribute</a> · <a href="use.html">Use</a> · <a href="press.html">Press</a></span>
 </footer>
 </div>
 <script>
@@ -1504,7 +1657,7 @@ def make_archive_page(all_sites, photos):
 <footer>
   <span>Public Lands Institute · ongoing project</span>
   <span>CC0 Public Domain</span>
-  <span><a href="prospective.html">Prospective sites</a> · <a href="contribute.html">Contribute</a> · <a href="use.html">Use</a> · <a href="press.html">Press</a></span>
+  <span><a href="prospective.html">Prospective sites</a> · <a href="changes.html">Status changes</a> · <a href="contribute.html">Contribute</a> · <a href="use.html">Use</a> · <a href="press.html">Press</a></span>
 </footer>
 </div>
 <script>
@@ -1794,7 +1947,7 @@ def make_use_page(all_sites, photos):
 <footer>
   <span>Public Lands Institute · ongoing project</span>
   <span>CC0 Public Domain</span>
-  <span><a href="prospective.html">Prospective sites</a> · <a href="contribute.html">Contribute</a> · <a href="use.html">Use</a> · <a href="press.html">Press</a></span>
+  <span><a href="prospective.html">Prospective sites</a> · <a href="changes.html">Status changes</a> · <a href="contribute.html">Contribute</a> · <a href="use.html">Use</a> · <a href="press.html">Press</a></span>
 </footer>
 </div>
 </body>
@@ -2173,7 +2326,7 @@ def make_press_page(all_sites, photos, meta, press, items):
 <footer>
   <span>Public Lands Institute · ongoing project</span>
   <span>CC0 Public Domain</span>
-  <span><a href="prospective.html">Prospective sites</a> · <a href="contribute.html">Contribute</a> · <a href="use.html">Use</a> · <a href="press.html">Press</a></span>
+  <span><a href="prospective.html">Prospective sites</a> · <a href="changes.html">Status changes</a> · <a href="contribute.html">Contribute</a> · <a href="use.html">Use</a> · <a href="press.html">Press</a></span>
 </footer>
 </div>
 </body>
@@ -2281,6 +2434,7 @@ def make_sitemap(all_sites, photos=None):
         (f'{BASE_URL}/prospective.html', 'prospective.html'),
         (f'{BASE_URL}/use.html', 'use.html'),
         (f'{BASE_URL}/press.html', 'press.html'),
+        (f'{BASE_URL}/changes.html', 'changes.html'),
         (f'{BASE_URL}/{OPEN_DATA_GEOJSON}', OPEN_DATA_GEOJSON),
         (f'{BASE_URL}/{OPEN_DATA_CSV}', OPEN_DATA_CSV),
     ]
@@ -2593,7 +2747,7 @@ def make_suggested_page(suggestions):
 <footer>
   <span>Public Lands Institute · ongoing project</span>
   <span>CC0 Public Domain</span>
-  <span><a href="prospective.html">Prospective sites</a> · <a href="contribute.html">Contribute</a> · <a href="use.html">Use</a> · <a href="press.html">Press</a></span>
+  <span><a href="prospective.html">Prospective sites</a> · <a href="changes.html">Status changes</a> · <a href="contribute.html">Contribute</a> · <a href="use.html">Use</a> · <a href="press.html">Press</a></span>
 </footer>
 </div>
 <script src="vendor/maplibre-gl-4.7.1/maplibre-gl.js"></script>
@@ -2674,7 +2828,7 @@ def make_suggested_page(suggestions):
 # ── Main ───────────────────────────────────────────────────────────────────────
 
 ALL_TARGETS = ['sites', 'archive', 'photographs', 'about', 'support', 'intro', 'mapjs',
-               'prospective', 'use', 'opendata', 'press', 'sitemap']
+               'prospective', 'use', 'opendata', 'press', 'changes', 'sitemap']
 
 
 def main(argv):
@@ -2739,6 +2893,14 @@ def main(argv):
             print(f'  {note}')
         write_if_changed('press.html', make_press_page(sites, photos, meta, press, items))
         print(f'press.html ({len(items)} images{"" if press.get("reviewed") else ", press.json not yet reviewed"})')
+    if 'changes' in targets:
+        write_if_changed('changes.html', make_changes_page(sites, photos))
+        pending = [(s['slug'], e['date']) for s in sites for e in status_entries(s)
+                   if not e.get('reviewed')]
+        print(f'changes.html ({sum(len(status_entries(s)) for s in sites)} entries)')
+        if pending:
+            print(f'  notice: {len(pending)} status_changes entries not yet reviewed: '
+                  + ', '.join(f'{a} {b}' for a, b in pending))
     if 'sitemap' in targets:
         # Last so lastmod reflects the files written above
         with open('sitemap.xml', 'w') as f:

@@ -564,6 +564,16 @@
     "hydrology": "Little Tennessee River watershed (Tennessee River system); the Nantahala River, regulated by TVA releases from Nantahala Dam through the Nantahala Gorge, is a major tributary; Fontana Lake, formed by the 1944 TVA Fontana Dam, borders the forest's Cheoah Ranger District.",
     "acreage": "531,148",
     "conservation_status": "National Forest (established January 29, 1920); includes Joyce Kilmer-Slickrock Wilderness and Southern Nantahala Wilderness; jointly administered with the Pisgah, Uwharrie, and Croatan National Forests from Asheville, NC.",
+    "status_changes": [
+      {
+        "date": "2026-08-20",
+        "stage": "proposed",
+        "action": "The USDA Forest Service proposed rescinding the 2001 Roadless Area Conservation Rule nationwide, outside the state rules in Idaho and Colorado, which would end the national designation of inventoried roadless areas on National Forest System lands; the comment period, extended by 15 days, closed October 6, 2026.",
+        "source": "Special Areas; Roadless Area Conservation, proposed rule, 91 FR 53827, August 20 2026 (FR Doc. 2026-16965); comment period extension, FR Doc. 2026-18648, September 11 2026",
+        "url": "https://www.federalregister.gov/documents/2026/08/20/2026-16965/special-areas-roadless-area-conservation",
+        "reviewed": false
+      }
+    ],
     "endangered_species": "Northern long-eared bat, Indiana bat, Virginia big-eared bat, gray bat; Appalachian elktoe mussel (Alasmidonta raveneliana); eastern hellbender and Carolina northern flying squirrel documented as species of conservation concern.",
     "gps": "35.1804° N, 83.5604° W",
     "lat": 35.1804,
@@ -616,6 +626,16 @@
     "hydrology": "Headwaters of the Chattahoochee River (which supplies metro Atlanta) rise in this forest, alongside the Toccoa River and Chattooga River (Wild and Scenic) headwaters; Dukes Creek and Frogtown Creek (site of DeSoto Falls) are tributaries within the Chattahoochee and Chestatee watersheds respectively. Blue Ridge crystalline bedrock, no karst.",
     "acreage": "751,069",
     "conservation_status": "National Forest (proclaimed July 9, 1936); jointly administered as the Chattahoochee-Oconee National Forests; includes federally designated Wilderness Areas (e.g. Cohutta Wilderness, ~37,000 acres); Chattooga Wild and Scenic River; the Appalachian National Scenic Trail's southern terminus (Springer Mountain) is within the forest.",
+    "status_changes": [
+      {
+        "date": "2026-08-20",
+        "stage": "proposed",
+        "action": "The USDA Forest Service proposed rescinding the 2001 Roadless Area Conservation Rule nationwide, outside the state rules in Idaho and Colorado, which would end the national designation of inventoried roadless areas on National Forest System lands; the comment period, extended by 15 days, closed October 6, 2026.",
+        "source": "Special Areas; Roadless Area Conservation, proposed rule, 91 FR 53827, August 20 2026 (FR Doc. 2026-16965); comment period extension, FR Doc. 2026-18648, September 11 2026",
+        "url": "https://www.federalregister.gov/documents/2026/08/20/2026-16965/special-areas-roadless-area-conservation",
+        "reviewed": false
+      }
+    ],
     "endangered_species": "Smooth coneflower (Echinacea laevigata), Georgia aster (Symphyotrichum georgianum), swamp pink (Helonias bullata), white fringeless orchid (Platanthera integrilabia); Northern long-eared bat (Myotis septentrionalis) confirmed present via USFWS mist-net surveys",
     "gps": "34.7066° N, 83.9153° W",
     "lat": 34.7066,
@@ -643,6 +663,24 @@
     "hydrology": "Ocmulgee River floodplain and associated alluvial wetlands and sloughs, historically called Ochese Creek by English traders.",
     "acreage": "3,336",
     "conservation_status": "National Historical Park (since 2019); National Register of Historic Places (1966); previously Ocmulgee National Monument (1936-2019); National Historic Landmark",
+    "status_changes": [
+      {
+        "date": "2026-06-24",
+        "stage": "proposed",
+        "action": "Representative Austin Scott introduced H.R. 9416, the Ocmulgee Mounds National Park Redesignation Act, which would redesignate the national historical park as Ocmulgee Mounds National Park.",
+        "source": "H.R. 9416, 119th Congress, introduced June 24 2026",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/9416",
+        "reviewed": false
+      },
+      {
+        "date": "2026-11-18",
+        "stage": "proposed",
+        "action": "The House Committee on Natural Resources ordered H.R. 9416 reported with an amendment in the nature of a substitute, by unanimous consent.",
+        "source": "H.R. 9416 bill status, 119th Congress",
+        "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9416.xml",
+        "reviewed": false
+      }
+    ],
     "endangered_species": "none documented",
     "gps": "32.8382° N, 83.6022° W",
     "lat": 32.8382,
@@ -929,6 +967,16 @@
     "hydrology": "Headwaters of the Tongue River, fed by snowpack and spring groundwater, draining north into the Yellowstone River system; the forest also forms the divide between the Bighorn River drainage to the west and the Powder River drainage to the east, with the Tongue, Bighorn, and Powder Rivers all ultimately tributary to the Yellowstone River.",
     "acreage": "1,115,171",
     "conservation_status": "National Forest (established February 22, 1897, one of the first national forests); Cloud Peak Wilderness (designated 1984, ~189,000 acres); Medicine Wheel/Medicine Mountain National Historic Landmark",
+    "status_changes": [
+      {
+        "date": "2026-08-20",
+        "stage": "proposed",
+        "action": "The USDA Forest Service proposed rescinding the 2001 Roadless Area Conservation Rule nationwide, outside the state rules in Idaho and Colorado, which would end the national designation of inventoried roadless areas on National Forest System lands; the comment period, extended by 15 days, closed October 6, 2026.",
+        "source": "Special Areas; Roadless Area Conservation, proposed rule, 91 FR 53827, August 20 2026 (FR Doc. 2026-16965); comment period extension, FR Doc. 2026-18648, September 11 2026",
+        "url": "https://www.federalregister.gov/documents/2026/08/20/2026-16965/special-areas-roadless-area-conservation",
+        "reviewed": false
+      }
+    ],
     "endangered_species": "Canada lynx (Lynx canadensis, federally Threatened)",
     "gps": "44.7878° N, 107.5081° W",
     "lat": 44.7878,
@@ -981,6 +1029,16 @@
     "hydrology": "The Black Hills form the headwaters divide between the Cheyenne River (southern and eastern drainages) and the Belle Fourche River (northern drainage), both Missouri River tributaries; principal streams include Spearfish Creek, Rapid Creek, French Creek, and Beaver Creek; 11 stocked reservoirs; the Madison and Minnelusa aquifers are recharged within the Black Hills and provide the primary regional water supply for western South Dakota; karst springs at limestone formation bases produce unusually stable base flow.",
     "acreage": "1,253,308",
     "conservation_status": "National Forest (proclaimed 1897 as Black Hills Forest Reserve); Black Elk Wilderness (13,541 acres, designated 1980); Norbeck Wildlife Preserve (46,096 acres, designated 1920)",
+    "status_changes": [
+      {
+        "date": "2026-08-20",
+        "stage": "proposed",
+        "action": "The USDA Forest Service proposed rescinding the 2001 Roadless Area Conservation Rule nationwide, outside the state rules in Idaho and Colorado, which would end the national designation of inventoried roadless areas on National Forest System lands; the comment period, extended by 15 days, closed October 6, 2026.",
+        "source": "Special Areas; Roadless Area Conservation, proposed rule, 91 FR 53827, August 20 2026 (FR Doc. 2026-16965); comment period extension, FR Doc. 2026-18648, September 11 2026",
+        "url": "https://www.federalregister.gov/documents/2026/08/20/2026-16965/special-areas-roadless-area-conservation",
+        "reviewed": false
+      }
+    ],
     "endangered_species": "Black-footed ferret (Mustela nigripes, federally Endangered, reintroduced adjacent populations); Canada lynx (Lynx canadensis, federally Threatened)",
     "gps": "44.4197° N, 103.8072° W",
     "lat": 44.4197,
