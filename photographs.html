@@ -120,7 +120,11 @@
   .feed-sort-btn { background: transparent; border: 1px solid var(--border); color: var(--muted); font-family: inherit; font-size: 11px; letter-spacing: 0.08em; padding: 5px 11px; cursor: pointer; transition: border-color 0.2s, color 0.2s; }
   .feed-sort-btn:hover { color: var(--fg); }
   .feed-sort-btn.active { color: var(--fg); border-color: rgba(255,255,255,0.5); }
+  .feed-state-label { margin-left: 14px; }
+  .feed-state { background: transparent; border: 1px solid var(--border); color: var(--fg); font-family: inherit; font-size: 11px; letter-spacing: 0.04em; padding: 5px 8px; }
+  .feed-state option { background: #1a1a1a; }
   .feed-park { margin-bottom: 36px; }
+  .feed-park[hidden] { display: none; }
   .feed-park-head { display: flex; align-items: baseline; gap: 12px; border-bottom: 1px solid var(--border); padding-bottom: 8px; margin-bottom: 10px; flex-wrap: wrap; }
   .feed-park-name { font-size: 14px; font-weight: 400; letter-spacing: 0.02em; color: var(--fg); }
   .feed-park-name:hover { text-decoration: underline; }
@@ -143,9 +147,9 @@
     <a href="index.html">Map</a>
     <a href="photographs.html" class="active">Images</a>
     <a href="archive.html">Archive</a>
-    <a href="glossary.html">Glossary</a>
     <a href="about.html">About</a>
     <a href="contribute.html">Contribute</a>
+    <a href="press.html">Press</a>
   </nav>
 </header>
 <div class="divider"></div>
@@ -154,9 +158,11 @@
   <span class="feed-sort-label">Sort</span>
   <button class="feed-sort-btn active" data-sort="recent">Most recent</button>
   <button class="feed-sort-btn" data-sort="alpha">A to Z</button>
+  <label class="feed-sort-label feed-state-label" for="feed-state">State</label>
+  <select id="feed-state" class="feed-state"><option value="">All states</option><option value="CO">Colorado</option><option value="GA">Georgia</option><option value="IL">Illinois</option><option value="IN">Indiana</option><option value="IA">Iowa</option><option value="KS">Kansas</option><option value="KY">Kentucky</option><option value="MI">Michigan</option><option value="MN">Minnesota</option><option value="MO">Missouri</option><option value="NC">North Carolina</option><option value="OH">Ohio</option><option value="OK">Oklahoma</option><option value="SC">South Carolina</option><option value="SD">South Dakota</option><option value="TN">Tennessee</option><option value="TX">Texas</option><option value="UT">Utah</option><option value="WV">West Virginia</option><option value="WY">Wyoming</option></select>
 </div>
 <div id="feed-parks">
-  <section class="feed-park" data-name="carter caves state resort park" data-recent="2026-11-07">
+  <section class="feed-park" data-name="carter caves state resort park" data-recent="2026-11-07" data-state="KY">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/carter-caves-state-resort-park.html">Carter Caves State Resort Park</a>
       <span class="feed-park-meta">KY · November 2026</span>
@@ -219,7 +225,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="hemlock cliffs" data-recent="2026-11-02">
+  <section class="feed-park" data-name="hemlock cliffs" data-recent="2026-11-02" data-state="IN">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/hemlock-cliffs.html">Hemlock Cliffs</a>
       <span class="feed-park-meta">IN · November 2026</span>
@@ -252,7 +258,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="wesley chapel gulf" data-recent="2026-11-02">
+  <section class="feed-park" data-name="wesley chapel gulf" data-recent="2026-11-02" data-state="IN">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/wesley-chapel-gulf.html">Wesley Chapel Gulf</a>
       <span class="feed-park-meta">IN · November 2026</span>
@@ -280,7 +286,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="spring mill state park" data-recent="2026-11-02">
+  <section class="feed-park" data-name="spring mill state park" data-recent="2026-11-02" data-state="IN">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/spring-mill-state-park.html">Spring Mill State Park</a>
       <span class="feed-park-meta">IN · November 2026</span>
@@ -313,7 +319,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="charlestown state park" data-recent="2026-11-01">
+  <section class="feed-park" data-name="charlestown state park" data-recent="2026-11-01" data-state="IN">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/charlestown-state-park.html">Charlestown State Park</a>
       <span class="feed-park-meta">IN · November 2026</span>
@@ -346,7 +352,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="serpent mound" data-recent="2026-10-30">
+  <section class="feed-park" data-name="serpent mound" data-recent="2026-10-30" data-state="OH">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/serpent-mound.html">Serpent Mound</a>
       <span class="feed-park-meta">OH · October 2026</span>
@@ -379,7 +385,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="fort ancient earthworks and nature preserve" data-recent="2026-09-11">
+  <section class="feed-park" data-name="fort ancient earthworks and nature preserve" data-recent="2026-09-11" data-state="OH">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/fort-ancient-earthworks.html">Fort Ancient Earthworks and Nature Preserve</a>
       <span class="feed-park-meta">OH · September 2026</span>
@@ -422,7 +428,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="miamisburg mound" data-recent="2026-09-11">
+  <section class="feed-park" data-name="miamisburg mound" data-recent="2026-09-11" data-state="OH">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/miamisburg-mound.html">Miamisburg Mound</a>
       <span class="feed-park-meta">OH · September 2026</span>
@@ -450,7 +456,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="spring valley wildlife area" data-recent="2026-09-11">
+  <section class="feed-park" data-name="spring valley wildlife area" data-recent="2026-09-11" data-state="OH">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/spring-valley-wildlife-area.html">Spring Valley Wildlife Area</a>
       <span class="feed-park-meta">OH · September 2026</span>
@@ -483,7 +489,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="huffman prairie flying field" data-recent="2026-09-11">
+  <section class="feed-park" data-name="huffman prairie flying field" data-recent="2026-09-11" data-state="OH">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/huffman-prairie-flying-field.html">Huffman Prairie Flying Field</a>
       <span class="feed-park-meta">OH · September 2026</span>
@@ -511,7 +517,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="caldwell nature preserve" data-recent="2026-09-06">
+  <section class="feed-park" data-name="caldwell nature preserve" data-recent="2026-09-06" data-state="OH">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/caldwell-nature-preserve.html">Caldwell Nature Preserve</a>
       <span class="feed-park-meta">OH · September 2026</span>
@@ -544,7 +550,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="falls of the ohio state park" data-recent="2026-08-31">
+  <section class="feed-park" data-name="falls of the ohio state park" data-recent="2026-08-31" data-state="IN">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/falls-of-the-ohio-state-park.html">Falls of the Ohio State Park</a>
       <span class="feed-park-meta">IN · August 2026</span>
@@ -587,7 +593,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="cave-in-rock state park" data-recent="2026-08-31">
+  <section class="feed-park" data-name="cave-in-rock state park" data-recent="2026-08-31" data-state="IL">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/cave-in-rock-state-park.html">Cave-in-Rock State Park</a>
       <span class="feed-park-meta">IL · August 2026</span>
@@ -630,7 +636,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="bell smith springs recreation area" data-recent="2026-08-30">
+  <section class="feed-park" data-name="bell smith springs recreation area" data-recent="2026-08-30" data-state="IL">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/bell-smith-springs.html">Bell Smith Springs Recreation Area</a>
       <span class="feed-park-meta">IL · August 2026</span>
@@ -673,7 +679,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="hovey lake fish and wildlife area" data-recent="2026-08-30">
+  <section class="feed-park" data-name="hovey lake fish and wildlife area" data-recent="2026-08-30" data-state="IN">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/hovey-lake-fish-and-wildlife-area.html">Hovey Lake Fish and Wildlife Area</a>
       <span class="feed-park-meta">IN · August 2026</span>
@@ -716,7 +722,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="general butler state resort park" data-recent="2026-08-18">
+  <section class="feed-park" data-name="general butler state resort park" data-recent="2026-08-18" data-state="KY">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/general-butler-state-resort-park.html">General Butler State Resort Park</a>
       <span class="feed-park-meta">KY · August 2026</span>
@@ -759,7 +765,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="big oaks national wildlife refuge" data-recent="2026-08-14">
+  <section class="feed-park" data-name="big oaks national wildlife refuge" data-recent="2026-08-14" data-state="IN">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/big-oaks-national-wildlife-refuge.html">Big Oaks National Wildlife Refuge</a>
       <span class="feed-park-meta">IN · August 2026</span>
@@ -802,7 +808,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="versailles state park" data-recent="2026-08-14">
+  <section class="feed-park" data-name="versailles state park" data-recent="2026-08-14" data-state="IN">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/versailles-state-park.html">Versailles State Park</a>
       <span class="feed-park-meta">IN · August 2026</span>
@@ -830,7 +836,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="cave run lake" data-recent="2026-08-12">
+  <section class="feed-park" data-name="cave run lake" data-recent="2026-08-12" data-state="KY">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/cave-run-lake.html">Cave Run Lake</a>
       <span class="feed-park-meta">KY · August 2026</span>
@@ -868,7 +874,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="silver lake state park" data-recent="2026-08-06">
+  <section class="feed-park" data-name="silver lake state park" data-recent="2026-08-06" data-state="MI">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/silver-lake-state-park.html">Silver Lake State Park</a>
       <span class="feed-park-meta">MI · August 2026</span>
@@ -921,7 +927,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="saugatuck dunes state park" data-recent="2026-08-06">
+  <section class="feed-park" data-name="saugatuck dunes state park" data-recent="2026-08-06" data-state="MI">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/saugatuck-dunes-state-park.html">Saugatuck Dunes State Park</a>
       <span class="feed-park-meta">MI · August 2026</span>
@@ -974,7 +980,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="p.j. hoffmaster state park" data-recent="2026-08-06">
+  <section class="feed-park" data-name="p.j. hoffmaster state park" data-recent="2026-08-06" data-state="MI">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/pj-hoffmaster-state-park.html">P.J. Hoffmaster State Park</a>
       <span class="feed-park-meta">MI · August 2026</span>
@@ -1017,7 +1023,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="warren dunes state park" data-recent="2026-08-06">
+  <section class="feed-park" data-name="warren dunes state park" data-recent="2026-08-06" data-state="MI">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/warren-dunes-state-park.html">Warren Dunes State Park</a>
       <span class="feed-park-meta">MI · August 2026</span>
@@ -1055,7 +1061,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="chain o'lakes state park" data-recent="2026-08-05">
+  <section class="feed-park" data-name="chain o'lakes state park" data-recent="2026-08-05" data-state="IN">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/chain-o-lakes-state-park.html">Chain O'Lakes State Park</a>
       <span class="feed-park-meta">IN · August 2026</span>
@@ -1088,7 +1094,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="eagle marsh nature preserve" data-recent="2026-08-05">
+  <section class="feed-park" data-name="eagle marsh nature preserve" data-recent="2026-08-05" data-state="IN">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/eagle-marsh-nature-preserve.html">Eagle Marsh Nature Preserve</a>
       <span class="feed-park-meta">IN · August 2026</span>
@@ -1121,7 +1127,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="great smoky mountains national park" data-recent="2026-07-07">
+  <section class="feed-park" data-name="great smoky mountains national park" data-recent="2026-07-07" data-state="TN">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/great-smoky-mountains-national-park.html">Great Smoky Mountains National Park</a>
       <span class="feed-park-meta">TN · July 2026</span>
@@ -1169,7 +1175,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="nantahala national forest" data-recent="2026-07-06">
+  <section class="feed-park" data-name="nantahala national forest" data-recent="2026-07-06" data-state="NC">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/nantahala-national-forest.html">Nantahala National Forest</a>
       <span class="feed-park-meta">NC · July 2026</span>
@@ -1222,7 +1228,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="blood mountain wilderness" data-recent="2026-07-06">
+  <section class="feed-park" data-name="blood mountain wilderness" data-recent="2026-07-06" data-state="GA">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/blood-mountain-wilderness.html">Blood Mountain Wilderness</a>
       <span class="feed-park-meta">GA · July 2026</span>
@@ -1250,7 +1256,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="chattahoochee national forest" data-recent="2026-07-06">
+  <section class="feed-park" data-name="chattahoochee national forest" data-recent="2026-07-06" data-state="GA">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/chattahoochee-national-forest.html">Chattahoochee National Forest</a>
       <span class="feed-park-meta">GA · July 2026</span>
@@ -1298,7 +1304,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="ocmulgee mounds national historical park" data-recent="2026-07-05">
+  <section class="feed-park" data-name="ocmulgee mounds national historical park" data-recent="2026-07-05" data-state="GA">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/ocmulgee-mounds-national-historical-park.html">Ocmulgee Mounds National Historical Park</a>
       <span class="feed-park-meta">GA · July 2026</span>
@@ -1331,7 +1337,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="high falls state park" data-recent="2026-07-05">
+  <section class="feed-park" data-name="high falls state park" data-recent="2026-07-05" data-state="GA">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/high-falls-state-park.html">High Falls State Park</a>
       <span class="feed-park-meta">GA · July 2026</span>
@@ -1369,7 +1375,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="ohoopee dunes wildlife management area" data-recent="2026-07-04">
+  <section class="feed-park" data-name="ohoopee dunes wildlife management area" data-recent="2026-07-04" data-state="GA">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/ohoopee-dunes-wildlife-management-area.html">Ohoopee Dunes Wildlife Management Area</a>
       <span class="feed-park-meta">GA · July 2026</span>
@@ -1412,7 +1418,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="pinckney island national wildlife refuge" data-recent="2026-07-02">
+  <section class="feed-park" data-name="pinckney island national wildlife refuge" data-recent="2026-07-02" data-state="SC">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/pinckney-island-national-wildlife-refuge.html">Pinckney Island National Wildlife Refuge</a>
       <span class="feed-park-meta">SC · July 2026</span>
@@ -1450,7 +1456,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="chisholm creek park" data-recent="2026-06-19">
+  <section class="feed-park" data-name="chisholm creek park" data-recent="2026-06-19" data-state="KS">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/chisholm-creek-park.html">Chisholm Creek Park</a>
       <span class="feed-park-meta">KS · June 2026</span>
@@ -1478,7 +1484,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="lathrop state park" data-recent="2026-06-17">
+  <section class="feed-park" data-name="lathrop state park" data-recent="2026-06-17" data-state="CO">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/lathrop-state-park.html">Lathrop State Park</a>
       <span class="feed-park-meta">CO · June 2026</span>
@@ -1536,7 +1542,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="mesa verde national park" data-recent="2026-06-17">
+  <section class="feed-park" data-name="mesa verde national park" data-recent="2026-06-17" data-state="CO">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/mesa-verde-national-park.html">Mesa Verde National Park</a>
       <span class="feed-park-meta">CO · June 2026</span>
@@ -1619,7 +1625,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="bears ears national monument" data-recent="2026-06-16">
+  <section class="feed-park" data-name="bears ears national monument" data-recent="2026-06-16" data-state="UT">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/bears-ears-national-monument.html">Bears Ears National Monument</a>
       <span class="feed-park-meta">UT · June 2026</span>
@@ -1677,7 +1683,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="arches national park" data-recent="2026-06-15">
+  <section class="feed-park" data-name="arches national park" data-recent="2026-06-15" data-state="UT">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/arches-national-park.html">Arches National Park</a>
       <span class="feed-park-meta">UT · June 2026</span>
@@ -1790,7 +1796,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="bryce canyon national park" data-recent="2026-06-13">
+  <section class="feed-park" data-name="bryce canyon national park" data-recent="2026-06-13" data-state="UT">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/bryce-canyon-national-park.html">Bryce Canyon National Park</a>
       <span class="feed-park-meta">UT · June 2026</span>
@@ -1873,7 +1879,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="yellowstone national park" data-recent="2026-06-11">
+  <section class="feed-park" data-name="yellowstone national park" data-recent="2026-06-11" data-state="WY">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/yellowstone-national-park.html">Yellowstone National Park</a>
       <span class="feed-park-meta">WY · June 2026</span>
@@ -1991,7 +1997,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="bighorn national forest" data-recent="2026-06-09">
+  <section class="feed-park" data-name="bighorn national forest" data-recent="2026-06-09" data-state="WY">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/bighorn-national-forest.html">Bighorn National Forest</a>
       <span class="feed-park-meta">WY · June 2026</span>
@@ -2039,7 +2045,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="mount rushmore national memorial" data-recent="2026-06-08">
+  <section class="feed-park" data-name="mount rushmore national memorial" data-recent="2026-06-08" data-state="SD">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/mount-rushmore-national-memorial.html">Mount Rushmore National Memorial</a>
       <span class="feed-park-meta">SD · June 2026</span>
@@ -2097,7 +2103,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="black hills national forest" data-recent="2026-06-08">
+  <section class="feed-park" data-name="black hills national forest" data-recent="2026-06-08" data-state="SD">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/black-hills-national-forest.html">Black Hills National Forest</a>
       <span class="feed-park-meta">SD · June 2026</span>
@@ -2155,7 +2161,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="badlands national park" data-recent="2026-06-07">
+  <section class="feed-park" data-name="badlands national park" data-recent="2026-06-07" data-state="SD">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/badlands-national-park.html">Badlands National Park</a>
       <span class="feed-park-meta">SD · June 2026</span>
@@ -2228,7 +2234,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="pipestone national monument" data-recent="2026-06-06">
+  <section class="feed-park" data-name="pipestone national monument" data-recent="2026-06-06" data-state="MN">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/pipestone-national-monument.html">Pipestone National Monument</a>
       <span class="feed-park-meta">MN · June 2026</span>
@@ -2281,7 +2287,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="palisades state park" data-recent="2026-06-06">
+  <section class="feed-park" data-name="palisades state park" data-recent="2026-06-06" data-state="SD">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/palisades-state-park.html">Palisades State Park</a>
       <span class="feed-park-meta">SD · June 2026</span>
@@ -2329,7 +2335,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="myre-big island state park" data-recent="2026-06-05">
+  <section class="feed-park" data-name="myre-big island state park" data-recent="2026-06-05" data-state="MN">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/myre-big-island-state-park.html">Myre-Big Island State Park</a>
       <span class="feed-park-meta">MN · June 2026</span>
@@ -2362,7 +2368,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="maquoketa caves state park" data-recent="2026-06-05">
+  <section class="feed-park" data-name="maquoketa caves state park" data-recent="2026-06-05" data-state="IA">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/maquoketa-caves-state-park.html">Maquoketa Caves State Park</a>
       <span class="feed-park-meta">IA · June 2026</span>
@@ -2425,7 +2431,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="mississippi palisades state park" data-recent="2026-06-04">
+  <section class="feed-park" data-name="mississippi palisades state park" data-recent="2026-06-04" data-state="IL">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/mississippi-palisades-state-park.html">Mississippi Palisades State Park</a>
       <span class="feed-park-meta">IL · June 2026</span>
@@ -2463,7 +2469,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="mounds state park" data-recent="2026-05-22">
+  <section class="feed-park" data-name="mounds state park" data-recent="2026-05-22" data-state="IN">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/mounds-state-park.html">Mounds State Park</a>
       <span class="feed-park-meta">IN · May 2026</span>
@@ -2521,7 +2527,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="pine hills nature preserve" data-recent="2026-05-21">
+  <section class="feed-park" data-name="pine hills nature preserve" data-recent="2026-05-21" data-state="IN">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/pine-hills-nature-preserve.html">Pine Hills Nature Preserve</a>
       <span class="feed-park-meta">IN · May 2026</span>
@@ -2559,7 +2565,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="prophetstown state park" data-recent="2026-05-21">
+  <section class="feed-park" data-name="prophetstown state park" data-recent="2026-05-21" data-state="IN">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/prophetstown-state-park.html">Prophetstown State Park</a>
       <span class="feed-park-meta">IN · May 2026</span>
@@ -2602,7 +2608,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="shades state park" data-recent="2026-05-21">
+  <section class="feed-park" data-name="shades state park" data-recent="2026-05-21" data-state="IN">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/shades-state-park.html">Shades State Park</a>
       <span class="feed-park-meta">IN · May 2026</span>
@@ -2675,7 +2681,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="fort hill state memorial" data-recent="2026-05-18">
+  <section class="feed-park" data-name="fort hill state memorial" data-recent="2026-05-18" data-state="OH">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/fort-hill-state-memorial.html">Fort Hill State Memorial</a>
       <span class="feed-park-meta">OH · May 2026</span>
@@ -2718,7 +2724,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="cuyahoga valley national park" data-recent="2026-05-13">
+  <section class="feed-park" data-name="cuyahoga valley national park" data-recent="2026-05-13" data-state="OH">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/cuyahoga-valley-national-park.html">Cuyahoga Valley National Park</a>
       <span class="feed-park-meta">OH · May 2026</span>
@@ -2766,7 +2772,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="krejci dump, cuyahoga valley national park" data-recent="2026-05-13">
+  <section class="feed-park" data-name="krejci dump, cuyahoga valley national park" data-recent="2026-05-13" data-state="OH">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/krejci-dump.html">Krejci Dump, Cuyahoga Valley National Park</a>
       <span class="feed-park-meta">OH · May 2026</span>
@@ -2799,7 +2805,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="flint ridge state memorial" data-recent="2026-05-13">
+  <section class="feed-park" data-name="flint ridge state memorial" data-recent="2026-05-13" data-state="OH">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/flint-ridge-state-memorial.html">Flint Ridge State Memorial</a>
       <span class="feed-park-meta">OH · May 2026</span>
@@ -2827,7 +2833,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="octagon earthworks" data-recent="2026-05-13">
+  <section class="feed-park" data-name="octagon earthworks" data-recent="2026-05-13" data-state="OH">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/octagon-earthworks.html">Octagon Earthworks</a>
       <span class="feed-park-meta">OH · May 2026</span>
@@ -2855,7 +2861,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="newark earthworks" data-recent="2026-05-13">
+  <section class="feed-park" data-name="newark earthworks" data-recent="2026-05-13" data-state="OH">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/newark-earthworks.html">Newark Earthworks</a>
       <span class="feed-park-meta">OH · May 2026</span>
@@ -2908,7 +2914,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="magee marsh wildlife area" data-recent="2026-05-07">
+  <section class="feed-park" data-name="magee marsh wildlife area" data-recent="2026-05-07" data-state="OH">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/magee-marsh-wildlife-area.html">Magee Marsh Wildlife Area</a>
       <span class="feed-park-meta">OH · May 2026</span>
@@ -2956,7 +2962,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="killdeer plains wildlife area" data-recent="2026-05-07">
+  <section class="feed-park" data-name="killdeer plains wildlife area" data-recent="2026-05-07" data-state="OH">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/killdeer-plains-wildlife-area.html">Killdeer Plains Wildlife Area</a>
       <span class="feed-park-meta">OH · May 2026</span>
@@ -2984,7 +2990,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="oak openings metropark" data-recent="2026-05-06">
+  <section class="feed-park" data-name="oak openings metropark" data-recent="2026-05-06" data-state="OH">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/oak-openings-metropark.html">Oak Openings Metropark</a>
       <span class="feed-park-meta">OH · May 2026</span>
@@ -3037,7 +3043,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="ford marsh unit, detroit river international wildlife refuge" data-recent="2026-05-06">
+  <section class="feed-park" data-name="ford marsh unit, detroit river international wildlife refuge" data-recent="2026-05-06" data-state="MI">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/ford-marsh-unit.html">Ford Marsh Unit, Detroit River International Wildlife Refuge</a>
       <span class="feed-park-meta">MI · May 2026</span>
@@ -3065,7 +3071,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="william c. sterling state park" data-recent="2026-05-06">
+  <section class="feed-park" data-name="william c. sterling state park" data-recent="2026-05-06" data-state="MI">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/william-c-sterling-state-park.html">William C. Sterling State Park</a>
       <span class="feed-park-meta">MI · May 2026</span>
@@ -3108,7 +3114,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="pointe mouillee state game area" data-recent="2026-05-06">
+  <section class="feed-park" data-name="pointe mouillee state game area" data-recent="2026-05-06" data-state="MI">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/pointe-mouillee-state-game-area.html">Pointe Mouillee State Game Area</a>
       <span class="feed-park-meta">MI · May 2026</span>
@@ -3176,7 +3182,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="edge of appalachia preserve" data-recent="2026-05-01">
+  <section class="feed-park" data-name="edge of appalachia preserve" data-recent="2026-05-01" data-state="OH">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/edge-of-appalachia.html">Edge of Appalachia Preserve</a>
       <span class="feed-park-meta">OH · May 2026</span>
@@ -3264,7 +3270,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="st. anne's woods and wetlands" data-recent="2026-04-30">
+  <section class="feed-park" data-name="st. anne's woods and wetlands" data-recent="2026-04-30" data-state="KY">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/st-annes-woods-and-wetlands.html">St. Anne's Woods and Wetlands</a>
       <span class="feed-park-meta">KY · April 2026</span>
@@ -3327,7 +3333,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="red river gorge geological area" data-recent="2026-04-28">
+  <section class="feed-park" data-name="red river gorge geological area" data-recent="2026-04-28" data-state="KY">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/red-river-gorge-geological-area.html">Red River Gorge Geological Area</a>
       <span class="feed-park-meta">KY · April 2026</span>
@@ -3390,7 +3396,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="seip earthworks" data-recent="2026-04-20">
+  <section class="feed-park" data-name="seip earthworks" data-recent="2026-04-20" data-state="OH">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/seip-earthworks.html">Seip Earthworks</a>
       <span class="feed-park-meta">OH · April 2026</span>
@@ -3438,7 +3444,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="rocky fork state park" data-recent="2026-04-20">
+  <section class="feed-park" data-name="rocky fork state park" data-recent="2026-04-20" data-state="OH">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/rocky-fork-state-park.html">Rocky Fork State Park</a>
       <span class="feed-park-meta">OH · April 2026</span>
@@ -3471,7 +3477,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="hopewell culture national historical park" data-recent="2026-04-20">
+  <section class="feed-park" data-name="hopewell culture national historical park" data-recent="2026-04-20" data-state="OH">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/hopewell-culture-national-historical-park.html">Hopewell Culture National Historical Park</a>
       <span class="feed-park-meta">OH · April 2026</span>
@@ -3524,7 +3530,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="new river gorge national park and preserve" data-recent="2026-04-18">
+  <section class="feed-park" data-name="new river gorge national park and preserve" data-recent="2026-04-18" data-state="WV">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/new-river-gorge-national-park.html">New River Gorge National Park and Preserve</a>
       <span class="feed-park-meta">WV · April 2026</span>
@@ -3622,7 +3628,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="big bone lick state historic site" data-recent="2026-04-08">
+  <section class="feed-park" data-name="big bone lick state historic site" data-recent="2026-04-08" data-state="KY">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/big-bone-lick.html">Big Bone Lick State Historic Site</a>
       <span class="feed-park-meta">KY · April 2026</span>
@@ -3670,7 +3676,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="dinsmore woods state nature preserve" data-recent="2026-04-08">
+  <section class="feed-park" data-name="dinsmore woods state nature preserve" data-recent="2026-04-08" data-state="KY">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/dinsmore-woods.html">Dinsmore Woods State Nature Preserve</a>
       <span class="feed-park-meta">KY · April 2026</span>
@@ -3703,7 +3709,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="shawnee lookout" data-recent="2026-04-03">
+  <section class="feed-park" data-name="shawnee lookout" data-recent="2026-04-03" data-state="OH">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/shawnee-lookout.html">Shawnee Lookout</a>
       <span class="feed-park-meta">OH · April 2026</span>
@@ -3736,7 +3742,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="fernald preserve" data-recent="2026-04-03">
+  <section class="feed-park" data-name="fernald preserve" data-recent="2026-04-03" data-state="OH">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/fernald-preserve.html">Fernald Preserve</a>
       <span class="feed-park-meta">OH · April 2026</span>
@@ -3774,7 +3780,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="clifty falls state park" data-recent="2026-03-30">
+  <section class="feed-park" data-name="clifty falls state park" data-recent="2026-03-30" data-state="IN">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/clifty-falls-state-park.html">Clifty Falls State Park</a>
       <span class="feed-park-meta">IN · March 2026</span>
@@ -3832,7 +3838,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="french park" data-recent="2026-03-25">
+  <section class="feed-park" data-name="french park" data-recent="2026-03-25" data-state="OH">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/french-park.html">French Park</a>
       <span class="feed-park-meta">OH · March 2026</span>
@@ -3900,7 +3906,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="big south fork national river and recreation area" data-recent="2026-03-16">
+  <section class="feed-park" data-name="big south fork national river and recreation area" data-recent="2026-03-16" data-state="TN">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/big-south-fork-national-river-and-recreation-area.html">Big South Fork National River and Recreation Area</a>
       <span class="feed-park-meta">TN · March 2026</span>
@@ -3948,7 +3954,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="mammoth cave national park" data-recent="2026-03-08">
+  <section class="feed-park" data-name="mammoth cave national park" data-recent="2026-03-08" data-state="KY">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/mammoth-cave-national-park.html">Mammoth Cave National Park</a>
       <span class="feed-park-meta">KY · March 2026</span>
@@ -4096,7 +4102,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="sea rim state park" data-recent="2026-01-09">
+  <section class="feed-park" data-name="sea rim state park" data-recent="2026-01-09" data-state="TX">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/sea-rim-state-park.html">Sea Rim State Park</a>
       <span class="feed-park-meta">TX · January 2026</span>
@@ -4124,7 +4130,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="caprock canyons state park" data-recent="2026-01-08">
+  <section class="feed-park" data-name="caprock canyons state park" data-recent="2026-01-08" data-state="TX">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/caprock-canyon.html">Caprock Canyons State Park</a>
       <span class="feed-park-meta">TX · January 2026</span>
@@ -4187,7 +4193,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="palo duro canyon state park" data-recent="2026-01-07">
+  <section class="feed-park" data-name="palo duro canyon state park" data-recent="2026-01-07" data-state="TX">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/palo-duro-canyon.html">Palo Duro Canyon State Park</a>
       <span class="feed-park-meta">TX · January 2026</span>
@@ -4260,7 +4266,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="charon's garden wilderness area" data-recent="2026-01-07">
+  <section class="feed-park" data-name="charon's garden wilderness area" data-recent="2026-01-07" data-state="OK">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/charons-garden-wilderness-area.html">Charon's Garden Wilderness Area</a>
       <span class="feed-park-meta">OK · January 2026</span>
@@ -4288,7 +4294,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="wichita mountains national wildlife refuge" data-recent="2026-01-07">
+  <section class="feed-park" data-name="wichita mountains national wildlife refuge" data-recent="2026-01-07" data-state="OK">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/wichita-mountains-national-wildlife-refuge.html">Wichita Mountains National Wildlife Refuge</a>
       <span class="feed-park-meta">OK · January 2026</span>
@@ -4371,7 +4377,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="johnson's shut-ins state park" data-recent="2026-01-06">
+  <section class="feed-park" data-name="johnson's shut-ins state park" data-recent="2026-01-06" data-state="MO">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/johnsons-shut-ins-state-park.html">Johnson's Shut-Ins State Park</a>
       <span class="feed-park-meta">MO · January 2026</span>
@@ -4414,7 +4420,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="elephant rocks state park" data-recent="2026-01-05">
+  <section class="feed-park" data-name="elephant rocks state park" data-recent="2026-01-05" data-state="MO">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/elephant-rocks-state-park.html">Elephant Rocks State Park</a>
       <span class="feed-park-meta">MO · January 2026</span>
@@ -4447,7 +4453,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="john bryan state park" data-recent="2025-12-05">
+  <section class="feed-park" data-name="john bryan state park" data-recent="2025-12-05" data-state="OH">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/john-bryan-state-park.html">John Bryan State Park</a>
       <span class="feed-park-meta">OH · December 2025</span>
@@ -4490,7 +4496,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="caesar creek state park" data-recent="2025-11-17">
+  <section class="feed-park" data-name="caesar creek state park" data-recent="2025-11-17" data-state="OH">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/caesar-creek.html">Caesar Creek State Park</a>
       <span class="feed-park-meta">OH · November 2025</span>
@@ -4518,7 +4524,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="hocking hills state park" data-recent="2025-11-08">
+  <section class="feed-park" data-name="hocking hills state park" data-recent="2025-11-08" data-state="OH">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/hocking-hills.html">Hocking Hills State Park</a>
       <span class="feed-park-meta">OH · November 2025</span>
@@ -4596,7 +4602,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="arc of appalachia" data-recent="2025-10-27">
+  <section class="feed-park" data-name="arc of appalachia" data-recent="2025-10-27" data-state="OH">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/arc-of-appalachia.html">Arc of Appalachia</a>
       <span class="feed-park-meta">OH · October 2025</span>
@@ -4629,7 +4635,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="glen helen nature preserve" data-recent="2025-10-06">
+  <section class="feed-park" data-name="glen helen nature preserve" data-recent="2025-10-06" data-state="OH">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/glen-helen-nature-preserve.html">Glen Helen Nature Preserve</a>
       <span class="feed-park-meta">OH · October 2025</span>
@@ -4677,7 +4683,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="parker woods" data-recent="2025-09-26">
+  <section class="feed-park" data-name="parker woods" data-recent="2025-09-26" data-state="OH">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/parker-woods.html">Parker Woods</a>
       <span class="feed-park-meta">OH · September 2025</span>
@@ -4715,7 +4721,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="mount airy forest" data-recent="2025-09-24">
+  <section class="feed-park" data-name="mount airy forest" data-recent="2025-09-24" data-state="OH">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/mount-airy-forest.html">Mount Airy Forest</a>
       <span class="feed-park-meta">OH · September 2025</span>
@@ -4738,7 +4744,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="clifton gorge state nature preserve" data-recent="2025-09-17">
+  <section class="feed-park" data-name="clifton gorge state nature preserve" data-recent="2025-09-17" data-state="OH">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/clifton-gorge-state-nature-preserve.html">Clifton Gorge State Nature Preserve</a>
       <span class="feed-park-meta">OH · September 2025</span>
@@ -4771,7 +4777,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="bender mountain nature preserve" data-recent="2025-09-15">
+  <section class="feed-park" data-name="bender mountain nature preserve" data-recent="2025-09-15" data-state="OH">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/bender-mountain-nature-preserve.html">Bender Mountain Nature Preserve</a>
       <span class="feed-park-meta">OH · September 2025</span>
@@ -4809,7 +4815,7 @@
       </figure>
     </div>
   </section>
-  <section class="feed-park" data-name="otto armleder memorial park" data-recent="2025-09-11">
+  <section class="feed-park" data-name="otto armleder memorial park" data-recent="2025-09-11" data-state="OH">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/otto-armleder-memorial-park.html">Otto Armleder Memorial Park</a>
       <span class="feed-park-meta">OH · September 2025</span>
@@ -4839,9 +4845,9 @@
   </section>
 </div>
 <footer>
-  <span>Public Lands Institute · ongoing project</span>
+  <span>Public Lands Institute · fiscally sponsored by <a href="contribute.html#donate">CENTER</a>, a 501(c)(3)</span>
   <span>CC0 Public Domain</span>
-  <span><a href="prospective.html">Prospective sites</a> · <a href="changes.html">Status changes</a> · <a href="contribute.html">Contribute</a> · <a href="use.html">Use</a> · <a href="press.html">Press</a></span>
+  <span><a href="prospective.html">Prospective sites</a> · <a href="changes.html">Status changes</a> · <a href="contribute.html">Contribute</a> · <a href="use.html">Use</a> · <a href="glossary.html">Glossary</a> · <a href="press.html">Press</a></span>
 </footer>
 </div>
 <script>
@@ -4856,6 +4862,11 @@
     });
     sorted.forEach(function(s) { container.appendChild(s); });
   }
+  var stateSel = document.getElementById('feed-state');
+  stateSel.addEventListener('change', function() {
+    var v = stateSel.value;
+    sections.forEach(function(s) { s.hidden = !!v && s.getAttribute('data-state') !== v; });
+  });
   btns.forEach(function(btn) {
     btn.addEventListener('click', function() {
       btns.forEach(function(b) { b.classList.remove('active'); });
@@ -4865,6 +4876,6 @@
   });
 })();
 </script>
-<script src="js/lightbox.js?v=53bc35980b"></script>
+<script src="js/lightbox.js?v=7e77f1eb3a"></script>
 </body>
 </html>

@@ -9,8 +9,9 @@
   // Read figures in their *current* DOM order so navigation follows what the user
   // sees: the Images feed can re-sort its park sections after load. Static site
   // pages never reorder, so this is identical to the load-time order there.
+  // Figures inside a section hidden by the Images state filter are skipped.
   const orderedFigures = () => [...document.querySelectorAll('figure')].filter(
-    f => f.querySelector('a[download]') && f.querySelector('img')
+    f => f.querySelector('a[download]') && f.querySelector('img') && !f.closest('[hidden]')
   );
   const imageData = f => {
     const img = f.querySelector('img');

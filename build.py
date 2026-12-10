@@ -956,9 +956,9 @@ def make_changes_page(all_sites, photos):
     <a href="index.html">Map</a>
     <a href="photographs.html">Images</a>
     <a href="archive.html">Archive</a>
-    <a href="glossary.html">Glossary</a>
     <a href="about.html">About</a>
     <a href="contribute.html">Contribute</a>
+    <a href="press.html">Press</a>
   </nav>
 </header>
 <div class="divider"></div>
@@ -968,9 +968,9 @@ def make_changes_page(all_sites, photos):
   <p class="support-counts">{summary}</p>
 {groups}</div>
 <footer>
-  <span>Public Lands Institute · ongoing project</span>
+  <span>Public Lands Institute · fiscally sponsored by <a href="contribute.html#donate">CENTER</a>, a 501(c)(3)</span>
   <span>CC0 Public Domain</span>
-  <span><a href="prospective.html">Prospective sites</a> · <a href="changes.html">Status changes</a> · <a href="contribute.html">Contribute</a> · <a href="use.html">Use</a> · <a href="press.html">Press</a></span>
+  <span><a href="prospective.html">Prospective sites</a> · <a href="changes.html">Status changes</a> · <a href="contribute.html">Contribute</a> · <a href="use.html">Use</a> · <a href="glossary.html">Glossary</a> · <a href="press.html">Press</a></span>
 </footer>
 </div>
 </body>
@@ -1043,9 +1043,10 @@ def make_site_page(site, all_sites, photos, meta=None):
     sections += sec('GPS', gps_val)
     sections += make_sources_block(site)
 
-    # The summary is shown in the map panel and used as the page description;
-    # it is not repeated in the page body, where the full record follows.
+    # The summary is shown in the map panel, used as the page description, and
+    # printed under the site name so the page opens with the central fact.
     summary = site.get('summary', '')
+    summary_html = f'  <p class="summary">{amp(summary)}</p>\n' if summary else ''
     meta_desc = esc(summary) if summary else f'{name}. Public Lands Institute photographic index. CC0 Public Domain.'
 
     show_obs_headers = len(observations) > 1 or any(obs.get('notes') for obs in observations)
@@ -1146,6 +1147,7 @@ def make_site_page(site, all_sites, photos, meta=None):
   }}
   .site-header .agency {{ font-size: 12px; font-weight: 300; color: var(--fg); margin-top: 6px; }}
   .site-header .rec-updated {{ font-size: 11px; font-weight: 300; color: var(--muted); margin-top: 4px; }}
+  .site-header .summary {{ font-size: 15px; font-weight: 300; line-height: 1.55; color: var(--fg); max-width: 62ch; margin: 16px 0 0; }}
 {STATUS_CSS}
   .sources summary {{ cursor: pointer; list-style: none; }}
   .sources summary::-webkit-details-marker {{ display: none; }}
@@ -1280,16 +1282,16 @@ def make_site_page(site, all_sites, photos, meta=None):
     <a href="../index.html">Map</a>
     <a href="../photographs.html">Images</a>
     <a href="../archive.html">Archive</a>
-    <a href="../glossary.html">Glossary</a>
     <a href="../about.html">About</a>
     <a href="../contribute.html">Contribute</a>
+    <a href="../press.html">Press</a>
   </nav>
 </header>
 <div class="divider"></div>
 <div class="site-header">
   <h1>{name}</h1>
   <div class="state">{state}</div>
-{agency_html}{updated_html}</div>
+{agency_html}{updated_html}{summary_html}</div>
 <div class="site-layout">
   <aside class="site-record">
 {sections}  </aside>
@@ -1306,9 +1308,9 @@ def make_site_page(site, all_sites, photos, meta=None):
   {nav_next}
 </nav>
 <footer>
-  <span>Public Lands Institute · ongoing project</span>
+  <span>Public Lands Institute · fiscally sponsored by <a href="../contribute.html#donate">CENTER</a>, a 501(c)(3)</span>
   <span>CC0 Public Domain</span>
-  <span><a href="../prospective.html">Prospective sites</a> · <a href="../changes.html">Status changes</a> · <a href="../contribute.html">Contribute</a> · <a href="../use.html">Use</a> · <a href="../press.html">Press</a></span>
+  <span><a href="../prospective.html">Prospective sites</a> · <a href="../changes.html">Status changes</a> · <a href="../contribute.html">Contribute</a> · <a href="../use.html">Use</a> · <a href="../glossary.html">Glossary</a> · <a href="../press.html">Press</a></span>
 </footer>
 </div>
 <script src="{lightbox_src('../')}"></script>
@@ -1349,6 +1351,8 @@ def make_gallery_page(all_sites, photos, meta=None):
                            for g in groups})
     total = gallery['photographs']
     n_sites = gallery['sites']
+    states = sorted({g['site']['state'] for g in groups}, key=lambda s: STATE_NAMES.get(s, s))
+    state_opts = ''.join(f'<option value="{s}">{STATE_NAMES.get(s, s)}</option>' for s in states)
 
     sections = ''
     for g in groups:
@@ -1378,7 +1382,7 @@ def make_gallery_page(all_sites, photos, meta=None):
       </figure>
 '''
         meta_suffix = f' · {date_label}' if date_label else ''
-        sections += f'''  <section class="feed-park" data-name="{name.lower()}" data-recent="{g['recent']}">
+        sections += f'''  <section class="feed-park" data-name="{name.lower()}" data-recent="{g['recent']}" data-state="{site['state']}">
     <div class="feed-park-head">
       <a class="feed-park-name" href="sites/{slug}.html">{name}</a>
       <span class="feed-park-meta">{site['state']}{meta_suffix}</span>
@@ -1425,7 +1429,11 @@ def make_gallery_page(all_sites, photos, meta=None):
   .feed-sort-btn {{ background: transparent; border: 1px solid var(--border); color: var(--muted); font-family: inherit; font-size: 11px; letter-spacing: 0.08em; padding: 5px 11px; cursor: pointer; transition: border-color 0.2s, color 0.2s; }}
   .feed-sort-btn:hover {{ color: var(--fg); }}
   .feed-sort-btn.active {{ color: var(--fg); border-color: rgba(255,255,255,0.5); }}
+  .feed-state-label {{ margin-left: 14px; }}
+  .feed-state {{ background: transparent; border: 1px solid var(--border); color: var(--fg); font-family: inherit; font-size: 11px; letter-spacing: 0.04em; padding: 5px 8px; }}
+  .feed-state option {{ background: #1a1a1a; }}
   .feed-park {{ margin-bottom: 36px; }}
+  .feed-park[hidden] {{ display: none; }}
   .feed-park-head {{ display: flex; align-items: baseline; gap: 12px; border-bottom: 1px solid var(--border); padding-bottom: 8px; margin-bottom: 10px; flex-wrap: wrap; }}
   .feed-park-name {{ font-size: 14px; font-weight: 400; letter-spacing: 0.02em; color: var(--fg); }}
   .feed-park-name:hover {{ text-decoration: underline; }}
@@ -1448,9 +1456,9 @@ def make_gallery_page(all_sites, photos, meta=None):
     <a href="index.html">Map</a>
     <a href="photographs.html" class="active">Images</a>
     <a href="archive.html">Archive</a>
-    <a href="glossary.html">Glossary</a>
     <a href="about.html">About</a>
     <a href="contribute.html">Contribute</a>
+    <a href="press.html">Press</a>
   </nav>
 </header>
 <div class="divider"></div>
@@ -1459,13 +1467,15 @@ def make_gallery_page(all_sites, photos, meta=None):
   <span class="feed-sort-label">Sort</span>
   <button class="feed-sort-btn active" data-sort="recent">Most recent</button>
   <button class="feed-sort-btn" data-sort="alpha">A to Z</button>
+  <label class="feed-sort-label feed-state-label" for="feed-state">State</label>
+  <select id="feed-state" class="feed-state"><option value="">All states</option>{state_opts}</select>
 </div>
 <div id="feed-parks">
 {sections}</div>
 <footer>
-  <span>Public Lands Institute · ongoing project</span>
+  <span>Public Lands Institute · fiscally sponsored by <a href="contribute.html#donate">CENTER</a>, a 501(c)(3)</span>
   <span>CC0 Public Domain</span>
-  <span><a href="prospective.html">Prospective sites</a> · <a href="changes.html">Status changes</a> · <a href="contribute.html">Contribute</a> · <a href="use.html">Use</a> · <a href="press.html">Press</a></span>
+  <span><a href="prospective.html">Prospective sites</a> · <a href="changes.html">Status changes</a> · <a href="contribute.html">Contribute</a> · <a href="use.html">Use</a> · <a href="glossary.html">Glossary</a> · <a href="press.html">Press</a></span>
 </footer>
 </div>
 <script>
@@ -1480,6 +1490,11 @@ def make_gallery_page(all_sites, photos, meta=None):
     }});
     sorted.forEach(function(s) {{ container.appendChild(s); }});
   }}
+  var stateSel = document.getElementById('feed-state');
+  stateSel.addEventListener('change', function() {{
+    var v = stateSel.value;
+    sections.forEach(function(s) {{ s.hidden = !!v && s.getAttribute('data-state') !== v; }});
+  }});
   btns.forEach(function(btn) {{
     btn.addEventListener('click', function() {{
       btns.forEach(function(b) {{ b.classList.remove('active'); }});
@@ -1643,9 +1658,9 @@ def make_archive_page(all_sites, photos):
     <a href="index.html">Map</a>
     <a href="photographs.html">Images</a>
     <a href="archive.html" class="active">Archive</a>
-    <a href="glossary.html">Glossary</a>
     <a href="about.html">About</a>
     <a href="contribute.html">Contribute</a>
+    <a href="press.html">Press</a>
   </nav>
 </header>
 <div class="divider"></div>
@@ -1655,9 +1670,9 @@ def make_archive_page(all_sites, photos):
 <p id="archive-noresults" class="archive-noresults" hidden>No sites match your search.</p>
 {rows}
 <footer>
-  <span>Public Lands Institute · ongoing project</span>
+  <span>Public Lands Institute · fiscally sponsored by <a href="contribute.html#donate">CENTER</a>, a 501(c)(3)</span>
   <span>CC0 Public Domain</span>
-  <span><a href="prospective.html">Prospective sites</a> · <a href="changes.html">Status changes</a> · <a href="contribute.html">Contribute</a> · <a href="use.html">Use</a> · <a href="press.html">Press</a></span>
+  <span><a href="prospective.html">Prospective sites</a> · <a href="changes.html">Status changes</a> · <a href="contribute.html">Contribute</a> · <a href="use.html">Use</a> · <a href="glossary.html">Glossary</a> · <a href="press.html">Press</a></span>
 </footer>
 </div>
 <script>
@@ -1925,9 +1940,9 @@ def make_use_page(all_sites, photos):
     <a href="index.html">Map</a>
     <a href="photographs.html">Images</a>
     <a href="archive.html">Archive</a>
-    <a href="glossary.html">Glossary</a>
     <a href="about.html">About</a>
     <a href="contribute.html">Contribute</a>
+    <a href="press.html">Press</a>
   </nav>
 </header>
 <div class="divider"></div>
@@ -1945,9 +1960,9 @@ def make_use_page(all_sites, photos):
   <p>The site index is published as open data under CC0: <a href="{OPEN_DATA_GEOJSON}">GeoJSON</a> and <a href="{OPEN_DATA_CSV}">CSV</a>, one row per site with its agency, acreage, page, and Commons and Internet Archive links.</p>
 </div>
 <footer>
-  <span>Public Lands Institute · ongoing project</span>
+  <span>Public Lands Institute · fiscally sponsored by <a href="contribute.html#donate">CENTER</a>, a 501(c)(3)</span>
   <span>CC0 Public Domain</span>
-  <span><a href="prospective.html">Prospective sites</a> · <a href="changes.html">Status changes</a> · <a href="contribute.html">Contribute</a> · <a href="use.html">Use</a> · <a href="press.html">Press</a></span>
+  <span><a href="prospective.html">Prospective sites</a> · <a href="changes.html">Status changes</a> · <a href="contribute.html">Contribute</a> · <a href="use.html">Use</a> · <a href="glossary.html">Glossary</a> · <a href="press.html">Press</a></span>
 </footer>
 </div>
 </body>
@@ -2285,9 +2300,9 @@ def make_press_page(all_sites, photos, meta, press, items):
     <a href="index.html">Map</a>
     <a href="photographs.html">Images</a>
     <a href="archive.html">Archive</a>
-    <a href="glossary.html">Glossary</a>
     <a href="about.html">About</a>
     <a href="contribute.html">Contribute</a>
+    <a href="press.html">Press</a>
   </nav>
 </header>
 <div class="divider"></div>
@@ -2324,9 +2339,9 @@ def make_press_page(all_sites, photos, meta, press, items):
   <p>Press inquiries: {contact_name}, <a href="mailto:{contact_email}">{contact_email}</a>.</p>
 </div>
 <footer>
-  <span>Public Lands Institute · ongoing project</span>
+  <span>Public Lands Institute · fiscally sponsored by <a href="contribute.html#donate">CENTER</a>, a 501(c)(3)</span>
   <span>CC0 Public Domain</span>
-  <span><a href="prospective.html">Prospective sites</a> · <a href="changes.html">Status changes</a> · <a href="contribute.html">Contribute</a> · <a href="use.html">Use</a> · <a href="press.html">Press</a></span>
+  <span><a href="prospective.html">Prospective sites</a> · <a href="changes.html">Status changes</a> · <a href="contribute.html">Contribute</a> · <a href="use.html">Use</a> · <a href="glossary.html">Glossary</a> · <a href="press.html">Press</a></span>
 </footer>
 </div>
 </body>
@@ -2732,9 +2747,9 @@ def make_suggested_page(suggestions):
     <a href="index.html">Map</a>
     <a href="photographs.html">Images</a>
     <a href="archive.html">Archive</a>
-    <a href="glossary.html">Glossary</a>
     <a href="about.html">About</a>
     <a href="contribute.html">Contribute</a>
+    <a href="press.html">Press</a>
   </nav>
 </header>
 <div class="divider"></div>
@@ -2745,9 +2760,9 @@ def make_suggested_page(suggestions):
 {chr(10).join(cards)}
 </div>
 <footer>
-  <span>Public Lands Institute · ongoing project</span>
+  <span>Public Lands Institute · fiscally sponsored by <a href="contribute.html#donate">CENTER</a>, a 501(c)(3)</span>
   <span>CC0 Public Domain</span>
-  <span><a href="prospective.html">Prospective sites</a> · <a href="changes.html">Status changes</a> · <a href="contribute.html">Contribute</a> · <a href="use.html">Use</a> · <a href="press.html">Press</a></span>
+  <span><a href="prospective.html">Prospective sites</a> · <a href="changes.html">Status changes</a> · <a href="contribute.html">Contribute</a> · <a href="use.html">Use</a> · <a href="glossary.html">Glossary</a> · <a href="press.html">Press</a></span>
 </footer>
 </div>
 <script src="vendor/maplibre-gl-4.7.1/maplibre-gl.js"></script>
