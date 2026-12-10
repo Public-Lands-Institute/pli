@@ -2502,6 +2502,7 @@ def build_sites_geojson(all_sites, meta):
             'state': site['state'],
             'summary': site.get('summary', ''),
             'acreage': site.get('acreage', ''),
+            'acreage_n': site.get('acreage_n'),
             'geology': site.get('geological_age', ''),
             'epoch': site.get('epoch', ''),
             'agency': m.get('agency', ''),
