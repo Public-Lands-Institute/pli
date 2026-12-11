@@ -1797,8 +1797,11 @@ Arc of Appalachia, Highlands Nature Sanctuary, natural history (Rocky Fork Gorge
 Ohio Department of Natural Resources, Division of Geological Survey, Miller Sanctuary State Nature Preserve geology guide, 2020 (Peebles Dolomite over the Lilley and Bisher Formations, Silurian; arches in the Peebles; Bisher waterfalls; Rocky Fork Gorge cut after Illinoian glaciation and a proglacial lake in the Rocky Fork valley)
   https://dam.assets.ohio.gov/image/upload/ohiodnr.gov/documents/geology/Guide_MillerSanctuary_2020.pdf
 
-Macrostrat geologic map units at 38.82, -83.54 (Estill Shale, Llandovery, 443.1 to 432.9 Ma; carbonate-clast loamy colluvium)
-  https://macrostrat.org/api/v2/geologic_units/map?lat=38.82&lng=-83.54
+Macrostrat geologic map units at 39.2232, -83.3579 (Peebles Dolomite, Lilley and Bisher Formations undivided, Wenlock to Ludlow, 433.4 to 427.4 Ma; Illinoian kames of ice-contact sand and gravel) and at 39.2161, -83.3614 (Late Devonian Ohio Shale)
+  https://macrostrat.org/api/v2/geologic_units/map?lat=39.2232&lng=-83.3579
+
+OpenStreetMap, Highlands Nature Sanctuary (nature reserve, 39.2161, -83.3614) and Appalachian Forest Museum, 7660 Cave Road, Bainbridge (39.2232, -83.3579), queried December 10 2026
+  https://nominatim.openstreetmap.org/search?q=Appalachian+Forest+Museum+Bainbridge&format=json
 
 Arc of Appalachia, Chaparral Prairie Preserve (60-acre addition bought with the ODNR Division of Natural Areas and Preserves in 2015; Arc holds title, state manages it as part of Chaparral State Nature Preserve)
   https://arcofappalachia.org/chaparral-prairie
