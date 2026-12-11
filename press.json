@@ -4,12 +4,18 @@
   "contact_email": "contact@publiclandsinstitute.net",
   "images": [
     {
+      "slug": "bears-ears-national-monument",
+      "file": "_DSF3451.jpg",
+      "agency": "Bureau of Land Management and USDA Forest Service (formerly co-managed with the Bears Ears Commission)"
+    },
+    {
       "slug": "fernald-preserve",
       "file": "_DSF1138.jpg"
     },
     {
       "slug": "big-oaks-national-wildlife-refuge",
-      "file": "_DSF4262.jpg"
+      "file": "_DSF4262.jpg",
+      "agency": "U.S. Fish and Wildlife Service (land owned by the U.S. Army)"
     },
     {
       "slug": "charlestown-state-park",
@@ -20,16 +26,13 @@
       "file": "_DSF2943.jpg"
     },
     {
-      "slug": "bears-ears-national-monument",
-      "file": "_DSF3451.jpg"
-    },
-    {
       "slug": "nantahala-national-forest",
       "file": "_DSF3899.jpg"
     },
     {
       "slug": "cave-run-lake",
-      "file": "_DSF4211.jpg"
+      "file": "_DSF4211.jpg",
+      "agency": "U.S. Army Corps of Engineers and USDA Forest Service"
     },
     {
       "slug": "palo-duro-canyon",

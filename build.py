@@ -2052,7 +2052,8 @@ def press_items(all_sites, photos, meta, press):
         stem = os.path.splitext(cam)[0]
         items.append({
             'site': site, 'entry': entry, 'cam': cam,
-            'agency': meta.get(slug, {}).get('agency', ''),
+            # press.json may give a shorter agency line for press captions.
+            'agency': ref.get('agency') or meta.get(slug, {}).get('agency', ''),
             'src': f'img/full/{slug}/{stem}.tif',
             'jpg': f'{PRESS_DIR}/pli-{slug}-{stem.lstrip("_")}.jpg',
             # Name inside the zip: PLI_<slug>_<camera filename>, so an editor can
@@ -2121,15 +2122,21 @@ def make_press_assets(items, readme_text, kit_fn):
         with open(PRESS_ZIP, 'wb') as f:
             f.write(data)
         notes.append(f'wrote {PRESS_ZIP} ({len(made)} images)')
-    if made and (not os.path.exists(PRESS_CARD)
-                 or os.path.getmtime(PRESS_CARD) < os.path.getmtime(made[0]['jpg'])):
+    if made:
+        # Card from the first press image; rewritten only when its bytes change
+        # (a reorder in press.json changes it).
         with Image.open(made[0]['jpg']) as im:
             im = im.convert('RGB')
             scale = max(1200 / im.width, 630 / im.height)
             im = im.resize((round(im.width * scale), round(im.height * scale)), Image.LANCZOS)
             left, top = (im.width - 1200) // 2, (im.height - 630) // 2
-            im.crop((left, top, left + 1200, top + 630)).save(PRESS_CARD, 'JPEG', quality=88)
-        notes.append(f'wrote {PRESS_CARD}')
+            card = io.BytesIO()
+            im.crop((left, top, left + 1200, top + 630)).save(card, 'JPEG', quality=88)
+        old = open(PRESS_CARD, 'rb').read() if os.path.exists(PRESS_CARD) else None
+        if old != card.getvalue():
+            with open(PRESS_CARD, 'wb') as f:
+                f.write(card.getvalue())
+            notes.append(f'wrote {PRESS_CARD}')
     return notes
 
 
