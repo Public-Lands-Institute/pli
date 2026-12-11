@@ -1794,6 +1794,12 @@ ARC OF APPALACHIA (Adams/Highland Counties, Ohio)
 Arc of Appalachia, Highlands Nature Sanctuary, natural history (Rocky Fork Gorge dolomite; the commercial cave park known as Seven Caves; 1995 purchase of 47 of its 60 acres; 2005 purchase of the remaining 13 acres and buildings)
   https://www.arcofappalachia.org/hns-natural-history
 
+Ohio Department of Natural Resources, Division of Geological Survey, Miller Sanctuary State Nature Preserve geology guide, 2020 (Peebles Dolomite over the Lilley and Bisher Formations, Silurian; arches in the Peebles; Bisher waterfalls; Rocky Fork Gorge cut after Illinoian glaciation and a proglacial lake in the Rocky Fork valley)
+  https://dam.assets.ohio.gov/image/upload/ohiodnr.gov/documents/geology/Guide_MillerSanctuary_2020.pdf
+
+Macrostrat geologic map units at 38.82, -83.54 (Estill Shale, Llandovery, 443.1 to 432.9 Ma; carbonate-clast loamy colluvium)
+  https://macrostrat.org/api/v2/geologic_units/map?lat=38.82&lng=-83.54
+
 Arc of Appalachia, Chaparral Prairie Preserve (60-acre addition bought with the ODNR Division of Natural Areas and Preserves in 2015; Arc holds title, state manages it as part of Chaparral State Nature Preserve)
   https://arcofappalachia.org/chaparral-prairie
 
