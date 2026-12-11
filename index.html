@@ -60,7 +60,11 @@ html, body { height: 100%; font-family: 'Inter', sans-serif; background: var(--i
 .sg-leg { display: flex; align-items: center; gap: 8px; font-size: 11px; font-weight: 300; letter-spacing: 0.06em; color: var(--sand); }
 #suggest-toggle a { color: inherit; opacity: 0.6; margin-left: 6px; text-transform: none; letter-spacing: 0.04em; }
 #intro { position: fixed; bottom: 44px; right: 32px; z-index: 5; max-width: 340px; margin: 0; padding: 12px 14px; background: rgba(18,18,18,0.85); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); border: 1px solid rgba(255,255,255,0.15); font-family: 'Inter', sans-serif; font-size: 11px; font-weight: 300; line-height: 1.55; letter-spacing: 0.02em; color: rgba(232,232,232,0.72); pointer-events: none; }
-#intro .intro-asof { display: block; margin-top: 4px; color: rgba(232,232,232,0.5); }
+#intro { display: flex; flex-direction: column; }
+#intro .intro-asof { display: block; margin-top: 4px; color: rgba(232,232,232,0.5); order: 3; }
+#intro .intro-featured, #intro .intro-contact { display: block; margin-top: 8px; color: rgba(232,232,232,0.88); }
+#intro a { pointer-events: auto; color: #e8e8e8; text-decoration: underline; text-decoration-color: rgba(232,232,232,0.4); text-underline-offset: 2px; }
+#intro a:hover { text-decoration-color: #e8e8e8; }
 #legend.visible ~ #intro, body.touched #intro { display: none; }
 #legend { position: fixed; bottom: 32px; right: 32px; z-index: 10; background: rgba(18,18,18,0.85); backdrop-filter: blur(8px); border: 1px solid rgba(255,255,255,0.15); padding: 14px 16px; min-width: 200px; display: none; max-height: calc(100vh - 64px); overflow-y: auto; }
 .legend-item .legend-n { margin-left: auto; padding-left: 14px; opacity: 0.5; font-variant-numeric: tabular-nums; }
@@ -187,7 +191,7 @@ html, body { height: 100%; font-family: 'Inter', sans-serif; background: var(--i
   <div id="sg-legend" hidden></div>
 </div>
 <div id="legend"><div id="legend-title"></div><div id="legend-items"></div><div id="legend-note"></div></div>
-<p id="intro"><!--pli:intro-->The Public Lands Institute is an ongoing photographic index of American public lands by the artist Jordan Tate. Since 2025 it has documented 97 sites in 20 states, managed by 29 agencies and covering about 7.6 million acres, from national parks to state forests, county preserves, reservoirs, and former nuclear and military sites. Every photograph is dedicated to the public domain under CC0, with full-resolution files on Wikimedia Commons and the Internet Archive. Each site record pairs the photographs with geology, ecology, Indigenous territorial history, and a shadow history of how the land became public and what happened on it. <span class="intro-asof">As of <time datetime="2026-12-10">December 10, 2026</time>.</span><!--/pli:intro--></p>
+<p id="intro"><!--pli:intro-->The Public Lands Institute is an ongoing photographic index of American public lands by the artist Jordan Tate. Since 2025 it has documented 97 sites in 20 states, managed by 29 agencies and covering about 7.6 million acres, from national parks to state forests, county preserves, reservoirs, and former nuclear and military sites. Every photograph is dedicated to the public domain under CC0, with full-resolution files on Wikimedia Commons and the Internet Archive. Each site record pairs the photographs with geology, ecology, Indigenous territorial history, and a shadow history of how the land became public and what happened on it. <span class="intro-asof">As of <time datetime="2026-12-10">December 10, 2026</time>.</span><!--/pli:intro--><span class="intro-featured" id="intro-featured">Among the records: <a href="sites/yellowstone-national-park.html">Yellowstone</a>, whose founding removed the Tukudika to reservations by about 1880; <a href="sites/big-oaks-national-wildlife-refuge.html">Big Oaks</a>, a wildlife refuge on a former Army proving ground where visitors sign a danger waiver; and <a href="sites/serpent-mound.html">Serpent Mound</a>, preserved because it was bought in 1886 to be excavated.</span><span class="intro-contact"><a href="mailto:contact@publiclandsinstitute.net">contact@publiclandsinstitute.net</a> · <a href="press.html">Press</a></span></p>
 <div id="panel">
   <div id="panel-close"><button aria-label="Close panel">&#x2715;</button></div>
   <div id="panel-body"></div>
@@ -839,6 +843,37 @@ searchInput.addEventListener('keydown', e => {
 });
 document.addEventListener('click', e => { if (!searchBox.contains(e.target)) searchResults.classList.remove('visible'); });
 document.addEventListener('click', () => document.body.classList.add('touched'), { capture: true, once: true });
+</script>
+<script>
+/* Featured records in the intro: three of the pool below, chosen on each visit,
+   shown in pool order. The static sentence in the page is the no-script fallback.
+   Each hook is drawn from that site's record in sites.json; house writing rules apply. */
+(function () {
+  var pool = [
+    ['yellowstone-national-park', 'Yellowstone', 'whose founding removed the Tukudika to reservations by about 1880'],
+    ['big-oaks-national-wildlife-refuge', 'Big Oaks', 'a wildlife refuge on a former Army proving ground where visitors sign a danger waiver'],
+    ['serpent-mound', 'Serpent Mound', 'preserved because it was bought in 1886 to be excavated'],
+    ['bears-ears-national-monument', 'Bears Ears', 'where a 2009 federal case charged about two dozen people with looting burials and dwellings'],
+    ['mammoth-cave-national-park', 'Mammoth Cave', 'where in 1842 enslaved workers built huts inside the cave for a tuberculosis hospital'],
+    ['fernald-preserve', 'Fernald', 'a prairie on the site of a plant that refined uranium for nuclear weapons from 1951 to 1989']
+  ];
+  var box = document.getElementById('intro-featured');
+  if (!box) return;
+  var idx = pool.map(function (_, i) { return i; });
+  for (var i = idx.length - 1; i > 0; i--) {
+    var j = Math.floor(Math.random() * (i + 1)), tmp = idx[i]; idx[i] = idx[j]; idx[j] = tmp;
+  }
+  var pick = idx.slice(0, 3).sort(function (a, b) { return a - b; });
+  box.textContent = 'Among the records: ';
+  pick.forEach(function (k, n) {
+    var a = document.createElement('a');
+    a.href = 'sites/' + pool[k][0] + '.html';
+    a.textContent = pool[k][1];
+    if (n === 2) box.appendChild(document.createTextNode('and '));
+    box.appendChild(a);
+    box.appendChild(document.createTextNode(', ' + pool[k][2] + (n === 2 ? '.' : '; ')));
+  });
+})();
 </script>
 </body>
 </html>
