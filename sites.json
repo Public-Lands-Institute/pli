@@ -428,11 +428,11 @@
     "epoch": "Holocene (dune sand) over Late Pleistocene (Wisconsin glaciation)",
     "native_lands": "Odawa (Ottawa), Bodéwadmi (Potawatomi), and Ojibwe of the Council of Three Fires (Anishinaabe); the dunes lie in the Kalamazoo River valley, where Ottawa and Potawatomi villages worked the river mouth and lakeshore and the Chief's Band kept its principal town upriver; this was the country of the Match-E-Be-Nash-She-Wish (Gun Lake) Band of Potawatomi.",
     "displacement_tenure": "Cession 117: Treaty of Chicago (August 29, 1821), signed by Lewis Cass and Solomon Sibley with the Ottawa, Chippewa, and Potawatomi, ceded the Michigan Territory south of the Grand River and west of Jackson, the first cession to directly affect the peoples of the Kalamazoo valley and the tract that includes the park; removal pressure mounted through the 1833 Treaty of Chicago, but the Match-E-Be-Nash-She-Wish Band avoided forced removal west by relocating north of the Kalamazoo River under the protection of an Episcopal mission in Allegan County, keeping the west Michigan community that won federal recognition as the Gun Lake Tribe in 1999.",
-    "shadow_history": "The wooded ridge inside the park carried the buildings of St. Augustine Seminary High School, run by the Chicago Province of the Augustinian friars from 1949 to 1977; when the seminary closed, the State of Michigan converted its physical plant into the minimum-security Saugatuck Dunes Correctional Facility, a state prison that operated on this public parkland from 1977 until it closed in 1991, its building and the 1928 Dorr E. Felt mansion inholding sold to Laketown Township for one dollar in 1995.",
+    "shadow_history": "The wooded ridge inside the park carried the buildings of St. Augustine Seminary High School, run by the Chicago Province of the Augustinian friars from 1949 to 1977; when the seminary closed, the State of Michigan converted its physical plant into the minimum-security Saugatuck Dunes Correctional Facility, a state prison that opened in 1978 on this public parkland and closed in 1991, its building and the 1928 Dorr E. Felt mansion inholding sold to Laketown Township for one dollar in 1996.",
     "ecology": "A Lake Michigan coastal dune complex ranging from wind-active open dunes and large blowouts held by marram grass, back through stabilized wooded dunes of black oak and beech-maple forest, with interdunal wetland troughs (slacks) in the swales; the 300-acre Patty Birkholz Natural Area holds federally threatened Pitcher's thistle (Cirsium pitcheri) and other state-listed dune plants on the open foredunes.",
     "hydrology": "Drains directly to Lake Michigan (Great Lakes and St. Lawrence basin) along about 2.5 miles of shoreline; sits at the north edge of the Kalamazoo River watershed just north of the Kalamazoo River mouth at Saugatuck, with interdunal wetland troughs perched in the dune swales that rise and fall with Lake Michigan-Huron water levels.",
     "acreage": "1,000",
-    "conservation_status": "Michigan state park (established 1977); includes the 300-acre Patty Birkholz Natural Area (formerly the Saugatuck Dunes Natural Area)",
+    "conservation_status": "Michigan state park (opened 1978); includes the 300-acre Patty Birkholz Natural Area (formerly the Saugatuck Dunes Natural Area)",
     "endangered_species": "Pitcher's thistle (Cirsium pitcheri), federally threatened; state-listed dune plants including Lake Huron tansy (Tanacetum bipinnatum ssp. huronense)",
     "gps": "42.7059° N, 86.2020° W",
     "lat": 42.7059,
@@ -2203,7 +2203,7 @@
     "geological_age": "~1.47 billion years ago (granite intrusion).",
     "epoch": "Proterozoic eon; Mesoproterozoic era, Calymmian period; Graniteville Granite pluton emplaced during the 1.48 to 1.45 Ga anorogenic magmatism of the Eastern Granite-Rhyolite Province on the southern Laurentian margin; spheroidal weathering forms developed over millions of subsequent years.",
     "native_lands": "Osage Nation (Wazhazhe) · earlier Archaic and Woodland period peoples; Osage ancestral domain included all of southern Missouri; forced removal 1825.",
-    "displacement_tenure": "Cession 67: Treaty with the Osage (1808); Iron County granite quarried commercially from 1869 under the Iron Mountain and Southern Railroad and successors, producing Missouri Red paving granite for the Eads Bridge piers and St. Louis streets; Dr. John Stafford Brown purchased the site and deeded 134 acres to the Missouri Department of Natural Resources in 1966, with a deed clause prohibiting commercial granite extraction for 99 years; the park opened in 1970.",
+    "displacement_tenure": "Cession 67: Treaty with the Osage (1808); Iron County granite quarried commercially from 1869 under the Iron Mountain and Southern Railroad and successors, producing facing stone for the Eads Bridge piers and Missouri Red paving granite for St. Louis streets; Dr. John Stafford Brown purchased the site and deeded 134 acres to the Missouri Department of Natural Resources in 1966, with a deed clause prohibiting commercial granite extraction for 99 years; the park opened in 1970.",
     "ecology": "Igneous glade and savanna; rare lichen communities on granite surfaces; St. Francois Mountains endemic flora.",
     "hydrology": "Headwaters of Stout Creek; ephemeral drainage between boulder fields.",
     "acreage": "132 acres",
@@ -2220,7 +2220,7 @@
       "Kiikaapoi (Kickapoo)",
       "Očhéthi Šakówiŋ"
     ],
-    "shadow_history": "The Graniteville quarry operated beginning in 1869 as a company town with approximately 700 residents at peak; the company owned the hotel, post office, store, railroad depot, and workers' homes; the quarry supplied paving granite for the Eads Bridge piers and St. Louis streets; silica dust exposure in granite quarrying was a nationally documented occupational hazard by the 1890s, producing silicosis in quarry workers, though no site-specific injury or fatality records for Graniteville appear in accessible public records; two abandoned quarry pits remain within the park without documented environmental remediation.",
+    "shadow_history": "The Graniteville quarry operated beginning in 1869 as a company town with more than 700 residents around 1890; the company owned the hotel, post office, store, railroad depot, and workers' homes; the quarry supplied facing stone for the Eads Bridge piers and paving granite for St. Louis streets; silica dust exposure in granite quarrying was a nationally documented occupational hazard by the 1890s, producing silicosis in quarry workers, though no site-specific injury or fatality records for Graniteville appear in accessible public records; two abandoned quarry pits remain within the park without documented environmental remediation.",
     "acreage_n": 132
   },
   {
@@ -2476,15 +2476,15 @@
     "slug": "otto-armleder-memorial-park",
     "name": "Otto Armleder Memorial Park",
     "state": "OH",
-    "summary": "A 347-acre Cincinnati park on the Little Miami floodplain, downstream of an industrial corridor whose streambed sediments carry insecticides and PCBs.",
+    "summary": "A 313-acre park on the Little Miami River floodplain in Cincinnati's Linwood neighborhood, in a river basin whose streambed sediments and fish carry organochlorine insecticides and PCBs.",
     "geological_age": "~450 million years ago (Ordovician bedrock); floodplain deposits Holocene.",
     "epoch": "Ordovician period (Cincinnatian); overlain by Quaternary glacial outwash and Holocene alluvium; site lies on Little Miami River floodplain shaped by Wisconsin glaciation meltwater.",
     "native_lands": "Shawnee (Shawanwaki) · Fort Ancient culture (900-1650 CE); Little Miami River a principal Shawnee corridor; Shawnee ceded Ohio lands via Treaty of Greene Ville 1795.",
     "displacement_tenure": "Cession 11: Treaty of Greene Ville (1795); the Little Miami floodplain site remained largely undeveloped due to periodic flooding; the park was funded through the Otto Armleder Trust, established by the 1935 will of Cincinnati businessman Otto Armleder (1862 to 1935), directing his estate toward charitable and civic projects in Hamilton County.",
     "ecology": "Floodplain wetland; bottomland hardwood forest; willow, cottonwood, silver maple, boxelder; critical migratory bird stopover on the Ohio flyway; 76+ documented bird species.",
     "hydrology": "Little Miami River floodplain on the west bank; subject to periodic inundation; adjacent to the Lunken Airfield oxbow, about two miles above the Little Miami confluence with the Ohio River.",
-    "acreage": "347 acres",
-    "conservation_status": "Municipal park (Cincinnati Parks), jointly managed with Great Parks of Hamilton County.",
+    "acreage": "313 acres",
+    "conservation_status": "Jointly managed and operated by Great Parks of Hamilton County, the Cincinnati Park Board, and the Cincinnati Recreation Commission.",
     "endangered_species": "none documented.",
     "gps": "39.1020° N, 84.4280° W",
     "lat": 39.102,
@@ -2496,8 +2496,8 @@
       "Kaskaskia",
       "Myaamia"
     ],
-    "shadow_history": "Ohio EPA and USGS assessments of the Little Miami basin have documented elevated trace elements and synthetic organic compounds including organochlorine insecticides and PCBs in streambed sediments downstream of Cincinnati's industrial corridor; no Superfund listing specific to the Armleder floodplain section appears in EPA records; the park's floodplain location, which prevented prior development and made acquisition relatively inexpensive, reflects the same industrial contamination history that kept the land undeveloped.",
-    "acreage_n": 347
+    "shadow_history": "USGS sampling of the Little Miami River basin documented trace elements and synthetic organic compounds, including organochlorine insecticides and PCBs, in streambed sediment and fish tissue; no Superfund listing specific to the Armleder floodplain section appears in EPA records.",
+    "acreage_n": 313
   },
   {
     "slug": "bender-mountain-nature-preserve",
