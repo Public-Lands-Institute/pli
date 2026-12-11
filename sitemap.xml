@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <url><loc>https://publiclandsinstitute.net/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://publiclandsinstitute.net/photographs.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://publiclandsinstitute.net/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://publiclandsinstitute.net/photographs.html</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://publiclandsinstitute.net/archive.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://publiclandsinstitute.net/about.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://publiclandsinstitute.net/about.html</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://publiclandsinstitute.net/glossary.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://publiclandsinstitute.net/contribute.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://publiclandsinstitute.net/prospective.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://publiclandsinstitute.net/use.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://publiclandsinstitute.net/press.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://publiclandsinstitute.net/changes.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://publiclandsinstitute.net/contribute.html</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://publiclandsinstitute.net/prospective.html</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://publiclandsinstitute.net/use.html</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://publiclandsinstitute.net/press.html</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://publiclandsinstitute.net/changes.html</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://publiclandsinstitute.net/data/pli-sites.geojson</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://publiclandsinstitute.net/data/pli-sites.csv</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://publiclandsinstitute.net/sites/carter-caves-state-resort-park.html</loc><lastmod>2026-12-10</lastmod>
@@ -163,7 +163,7 @@
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/cave-run-lake/_DSF4251.jpg</image:loc></image:image>
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/cave-run-lake/_DSF4261.jpg</image:loc></image:image>
   </url>
-  <url><loc>https://publiclandsinstitute.net/sites/silver-lake-state-park.html</loc><lastmod>2026-12-10</lastmod>
+  <url><loc>https://publiclandsinstitute.net/sites/silver-lake-state-park.html</loc><lastmod>2026-12-11</lastmod>
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/silver-lake-state-park/_DSF4146.jpg</image:loc></image:image>
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/silver-lake-state-park/_DSF4159.jpg</image:loc></image:image>
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/silver-lake-state-park/_DSF4161.jpg</image:loc></image:image>
@@ -466,7 +466,7 @@
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/palisades-state-park/_DSF2674.jpg</image:loc></image:image>
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/palisades-state-park/_DSF2686.jpg</image:loc></image:image>
   </url>
-  <url><loc>https://publiclandsinstitute.net/sites/myre-big-island-state-park.html</loc><lastmod>2026-12-10</lastmod>
+  <url><loc>https://publiclandsinstitute.net/sites/myre-big-island-state-park.html</loc><lastmod>2026-12-11</lastmod>
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/myre-big-island-state-park/_DSF2573.jpg</image:loc></image:image>
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/myre-big-island-state-park/_DSF2577.jpg</image:loc></image:image>
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/myre-big-island-state-park/_DSF2579.jpg</image:loc></image:image>
@@ -773,7 +773,7 @@
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/fernald-preserve/_DSF1164.jpg</image:loc></image:image>
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/fernald-preserve/_DSF1165.jpg</image:loc></image:image>
   </url>
-  <url><loc>https://publiclandsinstitute.net/sites/clifty-falls-state-park.html</loc><lastmod>2026-12-10</lastmod>
+  <url><loc>https://publiclandsinstitute.net/sites/clifty-falls-state-park.html</loc><lastmod>2026-12-11</lastmod>
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/clifty-falls-state-park/_DSF1072.jpg</image:loc></image:image>
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/clifty-falls-state-park/_DSF1075.jpg</image:loc></image:image>
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/clifty-falls-state-park/_DSF1084.jpg</image:loc></image:image>
@@ -956,7 +956,7 @@
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/clifton-gorge-state-nature-preserve/_DSC0405.jpg</image:loc></image:image>
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/clifton-gorge-state-nature-preserve/_DSC0408.jpg</image:loc></image:image>
   </url>
-  <url><loc>https://publiclandsinstitute.net/sites/parker-woods.html</loc><lastmod>2026-12-10</lastmod>
+  <url><loc>https://publiclandsinstitute.net/sites/parker-woods.html</loc><lastmod>2026-12-11</lastmod>
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/parker-woods/_DSF0040.jpg</image:loc></image:image>
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/parker-woods/_DSF0045.jpg</image:loc></image:image>
     <image:image><image:loc>https://publiclandsinstitute.net/img/jpg/parker-woods/_DSF0048.jpg</image:loc></image:image>
