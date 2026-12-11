@@ -215,6 +215,9 @@ def main():
                 f'{base}/use.html', f'{base}/press.html', f'{base}/changes.html', f'{base}/data/pli-sites.geojson',
                 f'{base}/data/pli-sites.csv']
     expected += [f'{base}/sites/{s["slug"]}.html' for s in sites]
+    sys.path.insert(0, ROOT)
+    from build import SUPPORT_PAGES
+    expected += [f'{base}/{p}' for p in SUPPORT_PAGES]
     if sorted(locs) != sorted(expected):
         missing = set(expected) - set(locs)
         extra = set(locs) - set(expected)
@@ -223,6 +226,8 @@ def main():
     else:
         for loc, lastmod in zip(locs, lastmods):
             path = loc[len(base):].lstrip('/') or 'index.html'
+            if path.endswith('/'):
+                path += 'index.html'
             if os.path.exists(path):
                 mtime = datetime.date.fromtimestamp(os.path.getmtime(path)).isoformat()
                 if lastmod != mtime:

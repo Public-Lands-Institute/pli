@@ -983,9 +983,9 @@ def make_changes_page(all_sites, photos):
   <p class="support-counts">{summary}</p>
 {groups}</div>
 <footer>
-  <span>Public Lands Institute · fiscally sponsored by <a href="contribute.html#donate">CENTER</a>, a 501(c)(3)</span>
+  <span>Public Lands Institute · fiscally sponsored by <a href="support/">CENTER</a>, a 501(c)(3)</span>
   <span>CC0 Public Domain</span>
-  <span><a href="prospective.html">Prospective sites</a> · <a href="changes.html">Status changes</a> · <a href="contribute.html">Contribute</a> · <a href="use.html">Use</a> · <a href="glossary.html">Glossary</a> · <a href="press.html">Press</a></span>
+  <span><a href="prospective.html">Prospective sites</a> · <a href="changes.html">Status changes</a> · <a href="contribute.html">Contribute</a> · <a href="use.html">Use</a> · <a href="glossary.html">Glossary</a> · <a href="press.html">Press</a> · <a href="support/">Support</a></span>
 </footer>
 </div>
 </body>
@@ -1323,9 +1323,9 @@ def make_site_page(site, all_sites, photos, meta=None):
   {nav_next}
 </nav>
 <footer>
-  <span>Public Lands Institute · fiscally sponsored by <a href="../contribute.html#donate">CENTER</a>, a 501(c)(3)</span>
+  <span>Public Lands Institute · fiscally sponsored by <a href="../support/">CENTER</a>, a 501(c)(3)</span>
   <span>CC0 Public Domain</span>
-  <span><a href="../prospective.html">Prospective sites</a> · <a href="../changes.html">Status changes</a> · <a href="../contribute.html">Contribute</a> · <a href="../use.html">Use</a> · <a href="../glossary.html">Glossary</a> · <a href="../press.html">Press</a></span>
+  <span><a href="../prospective.html">Prospective sites</a> · <a href="../changes.html">Status changes</a> · <a href="../contribute.html">Contribute</a> · <a href="../use.html">Use</a> · <a href="../glossary.html">Glossary</a> · <a href="../press.html">Press</a> · <a href="../support/">Support</a></span>
 </footer>
 </div>
 <script src="{lightbox_src('../')}"></script>
@@ -1488,9 +1488,9 @@ def make_gallery_page(all_sites, photos, meta=None):
 <div id="feed-parks">
 {sections}</div>
 <footer>
-  <span>Public Lands Institute · fiscally sponsored by <a href="contribute.html#donate">CENTER</a>, a 501(c)(3)</span>
+  <span>Public Lands Institute · fiscally sponsored by <a href="support/">CENTER</a>, a 501(c)(3)</span>
   <span>CC0 Public Domain</span>
-  <span><a href="prospective.html">Prospective sites</a> · <a href="changes.html">Status changes</a> · <a href="contribute.html">Contribute</a> · <a href="use.html">Use</a> · <a href="glossary.html">Glossary</a> · <a href="press.html">Press</a></span>
+  <span><a href="prospective.html">Prospective sites</a> · <a href="changes.html">Status changes</a> · <a href="contribute.html">Contribute</a> · <a href="use.html">Use</a> · <a href="glossary.html">Glossary</a> · <a href="press.html">Press</a> · <a href="support/">Support</a></span>
 </footer>
 </div>
 <script>
@@ -1685,9 +1685,9 @@ def make_archive_page(all_sites, photos):
 <p id="archive-noresults" class="archive-noresults" hidden>No sites match your search.</p>
 {rows}
 <footer>
-  <span>Public Lands Institute · fiscally sponsored by <a href="contribute.html#donate">CENTER</a>, a 501(c)(3)</span>
+  <span>Public Lands Institute · fiscally sponsored by <a href="support/">CENTER</a>, a 501(c)(3)</span>
   <span>CC0 Public Domain</span>
-  <span><a href="prospective.html">Prospective sites</a> · <a href="changes.html">Status changes</a> · <a href="contribute.html">Contribute</a> · <a href="use.html">Use</a> · <a href="glossary.html">Glossary</a> · <a href="press.html">Press</a></span>
+  <span><a href="prospective.html">Prospective sites</a> · <a href="changes.html">Status changes</a> · <a href="contribute.html">Contribute</a> · <a href="use.html">Use</a> · <a href="glossary.html">Glossary</a> · <a href="press.html">Press</a> · <a href="support/">Support</a></span>
 </footer>
 </div>
 <script>
@@ -1975,9 +1975,9 @@ def make_use_page(all_sites, photos):
   <p>The site index is published as open data under CC0: <a href="{OPEN_DATA_GEOJSON}">GeoJSON</a> and <a href="{OPEN_DATA_CSV}">CSV</a>, one row per site with its agency, acreage, page, and Commons and Internet Archive links.</p>
 </div>
 <footer>
-  <span>Public Lands Institute · fiscally sponsored by <a href="contribute.html#donate">CENTER</a>, a 501(c)(3)</span>
+  <span>Public Lands Institute · fiscally sponsored by <a href="support/">CENTER</a>, a 501(c)(3)</span>
   <span>CC0 Public Domain</span>
-  <span><a href="prospective.html">Prospective sites</a> · <a href="changes.html">Status changes</a> · <a href="contribute.html">Contribute</a> · <a href="use.html">Use</a> · <a href="glossary.html">Glossary</a> · <a href="press.html">Press</a></span>
+  <span><a href="prospective.html">Prospective sites</a> · <a href="changes.html">Status changes</a> · <a href="contribute.html">Contribute</a> · <a href="use.html">Use</a> · <a href="glossary.html">Glossary</a> · <a href="press.html">Press</a> · <a href="support/">Support</a></span>
 </footer>
 </div>
 </body>
@@ -2544,9 +2544,9 @@ def make_press_page(all_sites, photos, meta, press, items):
   <p>Press inquiries: {contact_name}, <a href="mailto:{contact_email}">{contact_email}</a>.</p>
 </div>
 <footer>
-  <span>Public Lands Institute · fiscally sponsored by <a href="contribute.html#donate">CENTER</a>, a 501(c)(3)</span>
+  <span>Public Lands Institute · fiscally sponsored by <a href="support/">CENTER</a>, a 501(c)(3)</span>
   <span>CC0 Public Domain</span>
-  <span><a href="prospective.html">Prospective sites</a> · <a href="changes.html">Status changes</a> · <a href="contribute.html">Contribute</a> · <a href="use.html">Use</a> · <a href="glossary.html">Glossary</a> · <a href="press.html">Press</a></span>
+  <span><a href="prospective.html">Prospective sites</a> · <a href="changes.html">Status changes</a> · <a href="contribute.html">Contribute</a> · <a href="use.html">Use</a> · <a href="glossary.html">Glossary</a> · <a href="press.html">Press</a> · <a href="support/">Support</a></span>
 </footer>
 </div>
 </body>
@@ -2635,6 +2635,12 @@ def make_open_data(all_sites, meta, photos):
 
 BASE_URL = 'https://publiclandsinstitute.net'
 
+# Static pages under support/ (written by hand, not generated). The California
+# circuit is built but unpublished, so it stays out of the sitemap until listed here.
+SUPPORT_PAGES = ['support/', 'support/ordnance-to-prairie/', 'support/bought-back-and-handed-down/',
+                 'support/the-1854-cession/', 'support/front-range-to-the-arkansas/',
+                 'support/excised-and-conveyed/']
+
 
 def make_sitemap(all_sites, photos=None):
     """URL sitemap with Google image extensions: each site page lists its
@@ -2655,6 +2661,9 @@ def make_sitemap(all_sites, photos=None):
         (f'{BASE_URL}/use.html', 'use.html'),
         (f'{BASE_URL}/press.html', 'press.html'),
         (f'{BASE_URL}/changes.html', 'changes.html'),
+    ] + [
+        (f'{BASE_URL}/{p}', p + 'index.html') for p in SUPPORT_PAGES
+    ] + [
         (f'{BASE_URL}/{OPEN_DATA_GEOJSON}', OPEN_DATA_GEOJSON),
         (f'{BASE_URL}/{OPEN_DATA_CSV}', OPEN_DATA_CSV),
     ]
@@ -2877,7 +2886,7 @@ def make_suggested_page(suggestions):
     <div class="sg-facts">{' · '.join(facts)}</div>
     {f'<div class="sg-themes">{themes}</div>' if themes else ''}
     {f'<p class="sg-note">{esc(s["note"])}</p>' if s.get('note') else ''}
-    {'<p class="sg-support"><a href="contribute.html#donate">Support this fieldwork</a></p>' if s['status'] == 'pending' else ''}
+    {'<p class="sg-support"><a href="support/">Support this fieldwork</a></p>' if s['status'] == 'pending' else ''}
   </article>''')
     n_total = len(rows)
     n_states = len({s.get('state') for s in rows if s.get('state')})
@@ -2966,9 +2975,9 @@ def make_suggested_page(suggestions):
 {chr(10).join(cards)}
 </div>
 <footer>
-  <span>Public Lands Institute · fiscally sponsored by <a href="contribute.html#donate">CENTER</a>, a 501(c)(3)</span>
+  <span>Public Lands Institute · fiscally sponsored by <a href="support/">CENTER</a>, a 501(c)(3)</span>
   <span>CC0 Public Domain</span>
-  <span><a href="prospective.html">Prospective sites</a> · <a href="changes.html">Status changes</a> · <a href="contribute.html">Contribute</a> · <a href="use.html">Use</a> · <a href="glossary.html">Glossary</a> · <a href="press.html">Press</a></span>
+  <span><a href="prospective.html">Prospective sites</a> · <a href="changes.html">Status changes</a> · <a href="contribute.html">Contribute</a> · <a href="use.html">Use</a> · <a href="glossary.html">Glossary</a> · <a href="press.html">Press</a> · <a href="support/">Support</a></span>
 </footer>
 </div>
 <script src="vendor/maplibre-gl-4.7.1/maplibre-gl.js"></script>
