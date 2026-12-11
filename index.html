@@ -32,12 +32,12 @@
 :root { --sand: #e8e8e8; --ink: #161616; --moss: #444444; --stone: #8c8c8c; --panel-w: 440px; }
 html, body { height: 100%; font-family: 'Inter', sans-serif; background: var(--ink); }
 #map { position: fixed; inset: 0; }
-#wordmark { position: fixed; top: 28px; left: 32px; z-index: 10; pointer-events: none; }
+#wordmark { position: fixed; top: 28px; left: max(32px, calc((100vw - 1500px) / 2 + 32px)); z-index: 10; pointer-events: none; }
 #wordmark h1 { font-family: 'Inter', sans-serif; font-size: 13px; font-weight: 300; letter-spacing: 0.2em; text-transform: uppercase; color: var(--sand); opacity: 0.85; line-height: 1; }
-#topnav { position: fixed; top: 28px; right: 32px; z-index: 10; display: flex; gap: 18px; align-items: baseline; }
-#topnav a { color: rgba(255,255,255,0.55); font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; font-weight: 300; text-decoration: none; transition: color 0.15s; }
-#topnav a:hover { color: var(--sand); }
-#site-count { color: rgba(255,255,255,0.3); font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; font-weight: 300; }
+#topnav { position: fixed; top: 28px; right: max(32px, calc((100vw - 1500px) / 2 + 32px)); z-index: 10; display: flex; gap: 18px; align-items: flex-start; }
+#topnav a { line-height: 1; color: rgba(255,255,255,0.55); font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; font-weight: 300; text-decoration: none; transition: color 0.15s; }
+#topnav a:hover, #topnav a.active { color: var(--sand); }
+#site-count { position: absolute; right: 0; top: 100%; margin-top: 8px; white-space: nowrap; color: rgba(255,255,255,0.3); font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; font-weight: 300; }
 #search { position: fixed; top: 58px; left: 32px; z-index: 11; width: 240px; }
 #search-input { width: 100%; box-sizing: border-box; background: rgba(18,18,18,0.72); border: 1px solid rgba(255,255,255,0.2); color: var(--sand); font-family: 'Inter', sans-serif; font-size: 12px; font-weight: 300; letter-spacing: 0.06em; padding: 7px 12px; backdrop-filter: blur(8px); outline: none; transition: border-color 0.2s; }
 #search-input::placeholder { color: rgba(255,255,255,0.4); letter-spacing: 0.12em; text-transform: uppercase; font-size: 11px; }
@@ -176,6 +176,7 @@ html, body { height: 100%; font-family: 'Inter', sans-serif; background: var(--i
   <div id="search-results"></div>
 </div>
 <nav id="topnav">
+  <a href="index.html" class="active">Map</a>
   <a href="photographs.html">Images</a>
   <a href="archive.html">Archive</a>
   <a href="about.html">About</a>
