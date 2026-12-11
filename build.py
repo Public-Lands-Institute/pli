@@ -1977,6 +1977,8 @@ def make_use_page(all_sites, photos):
 
 PRESS_DIR = 'img/press'
 PRESS_ZIP = f'{PRESS_DIR}/pli-press-images.zip'
+PRESS_KIT = f'{PRESS_DIR}/pli-press-kit.pdf'
+PRESS_KIT_LONG_EDGE = 2400
 PRESS_LONG_EDGE = 3000
 PRESS_CARD = 'img/cards/press.jpg'
 PROJECT_START = '2025'
@@ -2038,6 +2040,9 @@ def press_items(all_sites, photos, meta, press):
             'agency': meta.get(slug, {}).get('agency', ''),
             'src': f'img/full/{slug}/{stem}.tif',
             'jpg': f'{PRESS_DIR}/pli-{slug}-{stem.lstrip("_")}.jpg',
+            # Name inside the zip: PLI_<slug>_<camera filename>, so an editor can
+            # tell the files apart after unzipping.
+            'zip_name': f'PLI_{slug}_{cam}',
             'view': f'img/jpg/{slug}/{cam}',
         })
     return items
@@ -2059,8 +2064,9 @@ def make_press_jpeg(src, dst):
                     '-all:all', '-unsafe', dst], check=True)
 
 
-def make_press_assets(items, readme_text):
-    """Press JPEGs, the zip, and the 1200x630 card. Returns a list of notes."""
+def make_press_assets(items, readme_text, kit_fn):
+    """Press JPEGs, the press kit PDF (kit_fn() returns its bytes once the
+    JPEGs exist), the zip, and the 1200x630 card. Returns a list of notes."""
     from PIL import Image
     import zipfile
     os.makedirs(PRESS_DIR, exist_ok=True)
@@ -2074,6 +2080,12 @@ def make_press_assets(items, readme_text):
             make_press_jpeg(it['src'], it['jpg'])
             notes.append(f'made {it["jpg"]}')
     made = [it for it in items if os.path.exists(it['jpg'])]
+    kit = kit_fn()
+    old = open(PRESS_KIT, 'rb').read() if os.path.exists(PRESS_KIT) else None
+    if old != kit:
+        with open(PRESS_KIT, 'wb') as f:
+            f.write(kit)
+        notes.append(f'wrote {PRESS_KIT} ({len(kit) / 1_000_000:.1f} MB)')
     # Zip with fixed timestamps so it is byte-identical when nothing changed.
     buf = io.BytesIO()
     with zipfile.ZipFile(buf, 'w') as z:
@@ -2081,10 +2093,13 @@ def make_press_assets(items, readme_text):
         info.compress_type = zipfile.ZIP_DEFLATED
         z.writestr(info, readme_text)
         for it in made:
-            info = zipfile.ZipInfo(os.path.basename(it['jpg']), date_time=(2025, 1, 1, 0, 0, 0))
+            info = zipfile.ZipInfo(it['zip_name'], date_time=(2025, 1, 1, 0, 0, 0))
             info.compress_type = zipfile.ZIP_STORED
             with open(it['jpg'], 'rb') as f:
                 z.writestr(info, f.read())
+        info = zipfile.ZipInfo(os.path.basename(PRESS_KIT), date_time=(2025, 1, 1, 0, 0, 0))
+        info.compress_type = zipfile.ZIP_STORED
+        z.writestr(info, kit)
     data = buf.getvalue()
     old = open(PRESS_ZIP, 'rb').read() if os.path.exists(PRESS_ZIP) else None
     if old != data:
@@ -2180,10 +2195,172 @@ def press_readme(all_sites, photos, meta, items):
               'IMAGES (3000 px on the long edge)']
     for it in items:
         if os.path.exists(it['jpg']):
-            lines.append(f'{os.path.basename(it["jpg"])}: {press_caption(it)}. '
+            lines.append(f'{it["zip_name"]}: {press_caption(it)}. '
                          f'Site record: {SITE_URL}/sites/{it["site"]["slug"]}.html')
-    lines += ['', f'Press page: {SITE_URL}/press.html', '']
+    lines += ['', f'Press kit: {os.path.basename(PRESS_KIT)}', f'Press page: {SITE_URL}/press.html', '']
     return '\n'.join(lines)
+
+
+def make_press_kit(all_sites, photos, meta, press, items):
+    """img/press/pli-press-kit.pdf as bytes: a cover page with the short
+    description and fact sheet, one press image per page with its caption and
+    credit, the long description and artist note, and a page on use. Set in
+    Inter (the site typeface, fonts/) and drawn with rl_config.invariant so the
+    bytes only change when the content does. Images are downsampled to 2400 px
+    on the long edge at JPEG quality 85."""
+    from PIL import Image as PILImage
+    from reportlab import rl_config
+    from reportlab.lib.enums import TA_LEFT
+    from reportlab.lib.pagesizes import letter
+    from reportlab.lib.styles import ParagraphStyle
+    from reportlab.lib.units import inch
+    from reportlab.pdfbase import pdfmetrics
+    from reportlab.pdfbase.ttfonts import TTFont
+    from reportlab.platypus import (BaseDocTemplate, Frame, Image, KeepTogether, PageBreak,
+                                    PageTemplate, Paragraph, Spacer, Table, TableStyle)
+    from reportlab.lib.fonts import addMapping
+
+    rl_config.invariant = 1
+    if 'Inter' not in pdfmetrics.getRegisteredFontNames():
+        try:
+            pdfmetrics.registerFont(TTFont('Inter', 'fonts/Inter-Regular.ttf'))
+            pdfmetrics.registerFont(TTFont('Inter-Bold', 'fonts/Inter-Medium.ttf'))
+            for bold in (0, 1):
+                for italic in (0, 1):
+                    addMapping('Inter', bold, italic, 'Inter-Bold' if bold else 'Inter')
+        except Exception:
+            pass
+    face, bold_face = (('Inter', 'Inter-Bold') if 'Inter' in pdfmetrics.getRegisteredFontNames()
+                       else ('Helvetica', 'Helvetica-Bold'))
+
+    page_w, page_h = letter
+    margin = 0.85 * inch
+    frame_w, frame_h = page_w - 2 * margin, page_h - 2 * margin
+
+    def st(name, size, lead, font=face, space=0, **kw):
+        return ParagraphStyle(name, fontName=font, fontSize=size, leading=lead,
+                              spaceAfter=space, alignment=TA_LEFT, textColor='black', **kw)
+    title = st('title', 24, 29, bold_face, 6)
+    sub = st('sub', 11.5, 15, face, 18)
+    h2 = st('h2', 13, 17, bold_face, 8, spaceBefore=6)
+    body = st('body', 10, 14.5, face, 9)
+    small = st('small', 8.5, 12, face, 6)
+    cap1 = st('cap1', 10.5, 14, bold_face, 1)
+    cap = st('cap', 9.5, 13, face, 1)
+    capid = st('capid', 7.5, 10.5, face, 3)
+    credit = st('credit', 8.5, 12, face, 0)
+
+    def link(url, text=None):
+        return f'<a href="{esc(url)}">{esc(text or url)}</a>'
+
+    d = index_updated()
+    facts = []
+    for k, v, _ in press_facts(all_sites, photos, meta):
+        if k == 'Open data':
+            val = (f'{link(f"{SITE_URL}/{OPEN_DATA_GEOJSON}", "GeoJSON")}, '
+                   f'{link(f"{SITE_URL}/{OPEN_DATA_CSV}", "CSV")}')
+        else:
+            val = esc(v)
+        facts.append([Paragraph(esc(k), small), Paragraph(val, small)])
+    fact_table = Table(facts, colWidths=[1.9 * inch, frame_w - 1.9 * inch], hAlign='LEFT')
+    fact_table.setStyle(TableStyle([
+        ('VALIGN', (0, 0), (-1, -1), 'TOP'),
+        ('LINEBELOW', (0, 0), (-1, -1), 0.4, 'black'),
+        ('LEFTPADDING', (0, 0), (-1, -1), 0), ('RIGHTPADDING', (0, 0), (-1, -1), 6),
+        ('TOPPADDING', (0, 0), (-1, -1), 4), ('BOTTOMPADDING', (0, 0), (-1, -1), 1),
+    ]))
+
+    story = [
+        Paragraph('Public Lands Institute', title),
+        Paragraph('An ongoing photographic index of American public lands by Jordan Tate', sub),
+        Paragraph(esc(short_description(all_sites, photos)), body),
+        Spacer(1, 8),
+        Paragraph('Fact sheet', h2),
+        Paragraph(f'As of {long_date(d)}', small),
+        fact_table,
+        Spacer(1, 18),
+        Paragraph(link(SITE_URL, 'publiclandsinstitute.net'), body),
+    ]
+
+    credit_line = f'Photograph: {CREDIT_LINE} (CC0)'
+    for it in items:
+        if not os.path.exists(it['jpg']):
+            continue
+        site, e = it['site'], it['entry']
+        state = STATE_NAMES.get(site['state'], site['state'])
+        second = ', '.join(x for x in (it['agency'], long_date(e['d']) if e.get('d') else '') if x)
+        ident = esc(it['cam'])
+        if e.get('c'):
+            ident += ' · ' + link(e['c'])
+        caption = [Paragraph(esc(f'{site["name"]}, {state}'), cap1)]
+        if second:
+            caption.append(Paragraph(esc(second), cap))
+        caption += [Paragraph(ident, capid), Paragraph(esc(credit_line), credit)]
+        cap_h = sum(p.wrap(frame_w, frame_h)[1] + p.getSpaceAfter() for p in caption) + 14
+        with PILImage.open(it['jpg']) as im:
+            im = im.convert('RGB')
+            im.thumbnail((PRESS_KIT_LONG_EDGE, PRESS_KIT_LONG_EDGE), PILImage.LANCZOS)
+            w, h = im.size
+            buf = io.BytesIO()
+            im.save(buf, 'JPEG', quality=85)
+        buf.seek(0)
+        scale = min(frame_w / w, (frame_h - cap_h) / h)
+        img = Image(buf, width=w * scale, height=h * scale)
+        img.hAlign = 'LEFT'
+        story += [PageBreak(), KeepTogether([img, Spacer(1, 10), *caption])]
+
+    story += [PageBreak(), Paragraph('About the project', h2)]
+    story += [Paragraph(esc(p), body) for p in long_description(all_sites)]
+    story += [Spacer(1, 10), Paragraph('About the artist', h2), Paragraph(esc(ARTIST_BIO), body)]
+
+    contact_name = press.get('contact_name') or CREATOR_NAME
+    contact_email = press.get('contact_email') or CONTACT_EMAIL
+    story += [
+        PageBreak(),
+        Paragraph('Using these images', h2),
+        Paragraph(f'Every photograph is dedicated to the public domain under '
+                  f'{link(CC0_URL, "CC0 1.0 Universal")}. No permission is needed and no credit '
+                  'is required.', body),
+        Paragraph(f'Suggested credit: {esc(CREDIT_LINE)}', body),
+        Paragraph(f'Caption format: {esc(CAPTION_FORMAT)}', body),
+        Paragraph(f'Full-resolution TIFFs are on Wikimedia Commons and raw files on the Internet '
+                  f'Archive; see {link(f"{SITE_URL}/use.html")}. If you publish an image, please '
+                  f'email {link("mailto:" + contact_email, contact_email)} with where it appeared.', body),
+        Spacer(1, 8),
+        Paragraph('Open data', h2),
+        Paragraph(f'The site index is published as CC0 GeoJSON '
+                  f'({link(f"{SITE_URL}/{OPEN_DATA_GEOJSON}")}) and CSV '
+                  f'({link(f"{SITE_URL}/{OPEN_DATA_CSV}")}).', body),
+        Spacer(1, 8),
+        Paragraph('Contact', h2),
+        Paragraph(f'Press inquiries: {esc(contact_name)}, '
+                  f'{link("mailto:" + contact_email, contact_email)}', body),
+        Paragraph(f'Press page: {link(f"{SITE_URL}/press.html")}', body),
+    ]
+
+    def number(canvas, doc):
+        canvas.saveState()
+        canvas.setFont(face, 8)
+        canvas.drawCentredString(page_w / 2, margin / 2, str(doc.page))
+        canvas.restoreState()
+
+    out = io.BytesIO()
+    doc = BaseDocTemplate(out, pagesize=letter, leftMargin=margin, rightMargin=margin,
+                          topMargin=margin, bottomMargin=margin,
+                          title='Public Lands Institute Press Kit', author=CREATOR_NAME,
+                          subject='Press kit', creator='Public Lands Institute build.py')
+    frame = Frame(margin, margin, frame_w, frame_h, leftPadding=0, rightPadding=0,
+                  topPadding=0, bottomPadding=0, id='f')
+    doc.addPageTemplates([PageTemplate(id='first', frames=[frame]),
+                          PageTemplate(id='rest', frames=[frame], onPage=number)])
+    story.insert(1, _NextTemplate('rest'))
+    doc.build(story)
+    return out.getvalue()
+
+
+def _NextTemplate(name):
+    from reportlab.platypus.doctemplate import NextPageTemplate
+    return NextPageTemplate(name)
 
 
 def make_press_page(all_sites, photos, meta, press, items):
@@ -2209,9 +2386,15 @@ def make_press_page(all_sites, photos, meta, press, items):
                  f'      <img src="{it["view"]}" alt="{alt}" loading="lazy"/>\n'
                  f'      <figcaption>{esc(press_caption(it))}<span class="press-links">{" · ".join(links)}</span></figcaption>\n'
                  f'    </figure>\n')
-    zip_link = (f'  <p><a href="{PRESS_ZIP}" download>Download all selected images (zip)</a>, '
-                'with a README holding the description, fact sheet, credit line, and caption format.</p>\n'
-                if os.path.exists(PRESS_ZIP) else '')
+    dl = []
+    if os.path.exists(PRESS_KIT):
+        dl.append(f'<a href="{PRESS_KIT}" download>Press kit (PDF)</a>')
+    if os.path.exists(PRESS_ZIP):
+        dl.append(f'<a href="{PRESS_ZIP}" download>All images (ZIP)</a>')
+    zip_link = (f'  <p class="press-downloads">{" · ".join(dl)}</p>\n'
+                '  <p class="press-note">The zip holds the 3000 px JPEGs, the press kit, and a README '
+                'with the description, fact sheet, credit line, and caption format.</p>\n'
+                if dl else '')
     portrait = ''
     if os.path.exists(f'{PRESS_DIR}/portrait.jpg'):
         portrait = (f'  <figure class="press-portrait"><img src="{PRESS_DIR}/portrait.jpg" alt="Jordan Tate"/>'
@@ -2905,7 +3088,8 @@ def main(argv):
     if 'press' in targets:
         press = load_press()
         items = press_items(sites, photos, meta, press)
-        for note in make_press_assets(items, press_readme(sites, photos, meta, items)):
+        for note in make_press_assets(items, press_readme(sites, photos, meta, items),
+                                      lambda: make_press_kit(sites, photos, meta, press, items)):
             print(f'  {note}')
         write_if_changed('press.html', make_press_page(sites, photos, meta, press, items))
         print(f'press.html ({len(items)} images{"" if press.get("reviewed") else ", press.json not yet reviewed"})')

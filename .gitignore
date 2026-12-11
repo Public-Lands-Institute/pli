@@ -52,3 +52,5 @@ submissions/suggestions.csv
 # Press kit zip: rebuilt by build.py from img/press/*.jpg; its README carries the
 # index date, so tracking it would add a copy to history on every data update
 img/press/*.zip
+# Press kit PDF (about 14 MB): rebuilt by build.py, carries the same date
+img/press/*.pdf
