@@ -5,59 +5,9 @@ Generated 2026-07-08.
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 GEOLOGIC TIME
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Wikipedia, Geologic time scale
-  https://en.wikipedia.org/wiki/Geologic_time_scale
 
-Wikipedia, Cambrian (period and Furongian epoch boundaries)
-  https://en.wikipedia.org/wiki/Cambrian
-
-Wikipedia, Ordovician (period boundaries)
-  https://en.wikipedia.org/wiki/Ordovician
-
-Wikipedia, Silurian (period and Llandovery/Wenlock/Ludlow series boundaries)
-  https://en.wikipedia.org/wiki/Silurian
-
-Wikipedia, Devonian (period boundaries)
-  https://en.wikipedia.org/wiki/Devonian
-
-Wikipedia, Eifelian (stage boundaries)
-  https://en.wikipedia.org/wiki/Eifelian
-
-Wikipedia, Givetian (stage boundaries)
-  https://en.wikipedia.org/wiki/Givetian
-
-Wikipedia, Mississippian (geology) (subperiod boundaries; North American series named but not individually dated)
-  https://en.wikipedia.org/wiki/Mississippian_(geology)
-
-Wikipedia, Pennsylvanian (geology) (subperiod boundaries; North American series named but not individually dated)
-  https://en.wikipedia.org/wiki/Pennsylvanian_(geology)
-
-Wikipedia, Permian (period boundaries; Leonardian noted as North American Lower Permian series)
-  https://en.wikipedia.org/wiki/Permian
-
-Wikipedia, Triassic (period and Carnian/Norian stage boundaries)
-  https://en.wikipedia.org/wiki/Triassic
-
-Wikipedia, Cretaceous (period and Campanian stage boundaries)
-  https://en.wikipedia.org/wiki/Cretaceous
-
-Wikipedia, Archean (eon boundaries)
-  https://en.wikipedia.org/wiki/Archean
-
-Wikipedia, Proterozoic (eon and Neoproterozoic era boundaries)
-  https://en.wikipedia.org/wiki/Proterozoic
-
-Wikipedia, Paleoproterozoic (era and Rhyacian period boundaries)
-  https://en.wikipedia.org/wiki/Paleoproterozoic
-
-Wikipedia, Holocene (epoch and Meghalayan age boundaries)
-  https://en.wikipedia.org/wiki/Holocene
-
-Wikipedia, Wisconsin glaciation (date range)
-  https://en.wikipedia.org/wiki/Wisconsin_glaciation
-
-Wikipedia, Illinoian glaciation (date range)
-  https://en.wikipedia.org/wiki/Illinoian_glaciation
+International Commission on Stratigraphy, International Chronostratigraphic Chart (period, epoch and stage boundaries)
+  https://stratigraphy.org/chart
 
 Web search aggregating Britannica, USGS Geolex/pamphlets, and Kansas Geological Survey material, used for the
 North American regional Mississippian series (Kinderhookian, Osagean, Meramecian) and Pennsylvanian series
