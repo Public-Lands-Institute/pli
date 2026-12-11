@@ -1026,6 +1026,12 @@ Garretson historical marker (quarry and town history), Historical Marker Databas
 Palisades State Park land expansion project, South Dakota Parks and Wildlife Foundation
   https://www.parkswildlifefoundation.org/projects/palisades-state-park
 
+Macrostrat geologic map units at 43.69, -96.514 (Sioux Quartzite, Paleoproterozoic, 1,700 to 1,680 Ma in the South Dakota map unit and 1,750 to 1,630 Ma in compilations; pink to reddish iron-stained orthoquartzite, more than 1,000 feet thick)
+  https://macrostrat.org/api/v2/geologic_units/map?lat=43.69&lng=-96.514
+
+U.S. Geological Survey Bulletin 1904-N, paleomagnetism of the Sioux Quartzite (structurally corrected paleopole implies an age of 1,700 to 1,650 Ma)
+  https://pubs.usgs.gov/bul/1904n/report.pdf
+
 National Park Service, Pipestone National Monument, Geologic Formations (pipestone, or catlinite, layers sandwiched between thicker beds of Sioux quartzite)
   https://www.nps.gov/pipe/learn/nature/geologicformations.htm
 
