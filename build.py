@@ -2639,7 +2639,8 @@ BASE_URL = 'https://publiclandsinstitute.net'
 # circuit is built but unpublished, so it stays out of the sitemap until listed here.
 SUPPORT_PAGES = ['support/', 'support/ordnance-to-prairie/', 'support/bought-back-and-handed-down/',
                  'support/the-1854-cession/', 'support/front-range-to-the-arkansas/',
-                 'support/excised-and-conveyed/', 'support/hill-farms-and-drained-marshes/']
+                 'support/excised-and-conveyed/', 'support/hill-farms-and-drained-marshes/',
+                 'support/central-arizona/', 'support/eastern-ohio/']
 
 
 def make_sitemap(all_sites, photos=None):
