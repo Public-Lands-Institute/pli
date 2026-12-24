@@ -1,9 +1,9 @@
-Date generated: November 07, 2026
-Total sites: 97
-Total images: 782
+Date generated: December 16, 2026
+Total sites: 100
+Total images: 804
 States represented: 20
 State list: CO, GA, IA, IL, IN, KS, KY, MI, MN, MO, NC, OH, OK, SC, SD, TN, TX, UT, WV, WY
-Total acreage represented: 8,817,810
-Managing agencies represented: 47
-Total Wikimedia Commons uploads: 792
+Total acreage represented: 7,581,157
+Managing agencies represented: 50
+Total Wikimedia Commons uploads: 808
 Total Wikimedia Commons file views: check manually

@@ -9,6 +9,75 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -84.2843,
+     39.8756
+    ]
+   },
+   "properties": {
+    "name": "Englewood MetroPark",
+    "slug": "englewood-metropark",
+    "state": "OH",
+    "state_name": "Ohio",
+    "agency": "Five Rivers MetroParks, on Miami Conservancy District land",
+    "agency_type": "County park",
+    "acreage": 1900,
+    "photographs": 7,
+    "page_url": "https://publiclandsinstitute.net/sites/englewood-metropark.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_Englewood_MetroPark_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-englewood-metropark"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.1486,
+     39.916
+    ]
+   },
+   "properties": {
+    "name": "Charleston Falls Preserve",
+    "slug": "charleston-falls-preserve",
+    "state": "OH",
+    "state_name": "Ohio",
+    "agency": "Miami County Park District",
+    "agency_type": "County park",
+    "acreage": 216,
+    "photographs": 7,
+    "page_url": "https://publiclandsinstitute.net/sites/charleston-falls-preserve.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_Charleston_Falls_Preserve_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-charleston-falls-preserve"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -83.8288,
+     39.7378
+    ]
+   },
+   "properties": {
+    "name": "Indian Mound Reserve",
+    "slug": "indian-mound-reserve",
+    "state": "OH",
+    "state_name": "Ohio",
+    "agency": "Greene County Parks & Trails",
+    "agency_type": "County park",
+    "acreage": 169,
+    "photographs": 8,
+    "page_url": "https://publiclandsinstitute.net/sites/indian-mound-reserve.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_Indian_Mound_Reserve_-_&namespace=6",
+    "internet_archive_url": "https://archive.org/details/pli-indian-mound-reserve"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -83.1222,
      38.3739
     ]
@@ -2090,7 +2159,7 @@
     "state_name": "Ohio",
     "agency": "Arc of Appalachia Preserve System",
     "agency_type": "Private preserve",
-    "acreage": 15677,
+    "acreage": 20816,
     "photographs": 5,
     "page_url": "https://publiclandsinstitute.net/sites/arc-of-appalachia.html",
     "commons_url": "https://commons.wikimedia.org/wiki/Special:PrefixIndex?prefix=Public_Lands_Institute_-_Arc_of_Appalachia_-_&namespace=6",
@@ -2226,8 +2295,8 @@
     "slug": "bender-mountain-nature-preserve",
     "state": "OH",
     "state_name": "Ohio",
-    "agency": "Cincinnati Parks",
-    "agency_type": "Municipal park",
+    "agency": "Western Wildlife Corridor",
+    "agency_type": "Private preserve",
     "acreage": 130,
     "photographs": 6,
     "page_url": "https://publiclandsinstitute.net/sites/bender-mountain-nature-preserve.html",

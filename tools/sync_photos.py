@@ -13,7 +13,7 @@ caption numbers never shift. Each new entry gets:
   f / t / c / commons_n  from ../pli-commons/upload_log.json when uploaded;
                  until then f=camera filename and t/c stay empty ("Uploading"
                  state in the archive)
-  r / x          Internet Archive download URLs for the RAW master (.RAF|.NEF)
+  r / x          Internet Archive download URLs for the RAW master (.RAF|.NEF|.DNG)
                  and .xmp sidecar (item pli-<slug>), emitted when the local
                  img/RAW/<slug>/ source exists
 """
@@ -104,7 +104,7 @@ def main():
             # pli-<slug>; the local img/RAW file is the upload source and gates
             # whether the link is emitted.
             raw = next((f'https://archive.org/download/pli-{slug}/{stem}{ext}'
-                        for ext in ('.RAF', '.NEF')
+                        for ext in ('.RAF', '.NEF', '.dng', '.DNG')
                         if os.path.exists(f'img/RAW/{slug}/{stem}{ext}')), '')
             xmp = next((f'https://archive.org/download/pli-{slug}/{stem}{ext}'
                         for ext in ('.xmp', '.XMP')

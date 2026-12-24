@@ -240,7 +240,7 @@ generate_metadata.py overwrites archive-metadata/archive.csv with a full metadat
 Write as a flowing series of facts separated by semicolons. Include: nation names with indigenous-language names in parentheses where known, territorial context, specific historical events (battles, treaties) with dates, and forced removal or reservation outcome. The native-land.ca API results (nativeland_cache.json) give territory names as a starting point — use web search to fill in the historical narrative.
 
 **Model entry:**
-> Shawnee (Shawanwaki) · Miami · Adena and Hopewell cultures; Little Miami River a major Shawnee territory; Shawnee ceded Ohio lands via Treaty of Greene Ville 1795
+> Shawnee (Saawanooki) · Miami · Adena and Hopewell cultures; Little Miami River a major Shawnee territory; Shawnee ceded Ohio lands via Treaty of Greene Ville 1795
 
 Do not write generic statements. Be specific about which nations, which events, which dates.
 

@@ -157,7 +157,7 @@ Then add: territorial context, specific historical events (battles, treaties)
 with dates, and forced removal or reservation outcome.
 Be specific: which nations, which events, which dates.
 Do not write generic statements.
-Example: Shawnee (Shawanwaki) · Miami · Adena and Hopewell cultures; Little Miami
+Example: Shawnee (Saawanooki) · Miami · Adena and Hopewell cultures; Little Miami
 River a major Shawnee territory; Shawnee ceded Ohio lands via Treaty of Greene
 Ville 1795
 """.strip()

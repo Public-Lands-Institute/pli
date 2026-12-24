@@ -6,6 +6,134 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -84.2843,
+          39.8756
+        ]
+      },
+      "properties": {
+        "slug": "englewood-metropark",
+        "nation": "Shawnee",
+        "group": "nation",
+        "color": "#c45be8"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.2843,
+          39.8756
+        ]
+      },
+      "properties": {
+        "slug": "englewood-metropark",
+        "nation": "Myaamia (Miami)",
+        "group": "nation",
+        "color": "#9e6abf"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.1486,
+          39.916
+        ]
+      },
+      "properties": {
+        "slug": "charleston-falls-preserve",
+        "nation": "Shawnee",
+        "group": "nation",
+        "color": "#c45be8"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.1486,
+          39.916
+        ]
+      },
+      "properties": {
+        "slug": "charleston-falls-preserve",
+        "nation": "Myaamia (Miami)",
+        "group": "nation",
+        "color": "#9e6abf"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.8288,
+          39.7378
+        ]
+      },
+      "properties": {
+        "slug": "indian-mound-reserve",
+        "nation": "Shawnee",
+        "group": "nation",
+        "color": "#c45be8"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.8288,
+          39.7378
+        ]
+      },
+      "properties": {
+        "slug": "indian-mound-reserve",
+        "nation": "Myaamia (Miami)",
+        "group": "nation",
+        "color": "#9e6abf"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.8288,
+          39.7378
+        ]
+      },
+      "properties": {
+        "slug": "indian-mound-reserve",
+        "nation": "Adena",
+        "group": "culture",
+        "color": "#5bbf8c"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.8288,
+          39.7378
+        ]
+      },
+      "properties": {
+        "slug": "indian-mound-reserve",
+        "nation": "Hopewell",
+        "group": "culture",
+        "color": "#bf6e5b"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -83.1222,
           38.3739
         ]
@@ -5388,6 +5516,22 @@
       },
       "properties": {
         "slug": "arc-of-appalachia",
+        "nation": "Myaamia (Miami)",
+        "group": "nation",
+        "color": "#9e6abf"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.3579,
+          39.2232
+        ]
+      },
+      "properties": {
+        "slug": "arc-of-appalachia",
         "nation": "Adena",
         "group": "culture",
         "color": "#5bbf8c"
@@ -5436,6 +5580,22 @@
       },
       "properties": {
         "slug": "mount-airy-forest",
+        "nation": "Myaamia (Miami)",
+        "group": "nation",
+        "color": "#9e6abf"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.587,
+          39.168
+        ]
+      },
+      "properties": {
+        "slug": "mount-airy-forest",
         "nation": "Fort Ancient culture",
         "group": "culture",
         "color": "#5bc4e8"
@@ -5631,6 +5791,22 @@
         "nation": "Shawnee",
         "group": "nation",
         "color": "#c45be8"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.428,
+          39.102
+        ]
+      },
+      "properties": {
+        "slug": "otto-armleder-memorial-park",
+        "nation": "Myaamia (Miami)",
+        "group": "nation",
+        "color": "#9e6abf"
       }
     },
     {
@@ -5663,6 +5839,22 @@
         "nation": "Shawnee",
         "group": "nation",
         "color": "#c45be8"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.62,
+          39.11
+        ]
+      },
+      "properties": {
+        "slug": "bender-mountain-nature-preserve",
+        "nation": "Myaamia (Miami)",
+        "group": "nation",
+        "color": "#9e6abf"
       }
     },
     {

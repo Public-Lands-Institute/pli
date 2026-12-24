@@ -1,6 +1,53 @@
 PUBLIC LANDS INSTITUTE, SHADOW HISTORY FIELD BIBLIOGRAPHY
 Sources consulted for shadow_history field values.
-Generated 2026-12-10.
+Generated 2026-12-15.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+INDIAN MOUND RESERVE (Greene County, Ohio)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+R.S. Dills, History of Greene County (1881) and M.A. Broadstone, ed., History of Greene County, Ohio, vol. 1 (B.F. Bowen, 1918) (Hagar Straw Board and Paper Company organized and plant built 1892, the town's largest industry; lime burning from 1843 to 1917; Springfield stone worked on Massies Creek; Cedarville Township entirely in the Virginia Military Survey; Massies Creek named for Nathaniel Massie; Old Chillicothe and the 1779, 1780, and 1782 expeditions)
+  https://archive.org/details/historyofgreenec01broa
+
+Greene County Parks & Trails, Wastewater Ponds (high-pH mill wastewater in Massie Creek killing fish and wildlife; three ponds; pond dike under the Gorge Trail; release valve; flume blocks under the Large Overhang)
+  https://www.gcparkstrails.com/wastewater-ponds/
+
+Greene County Parks & Trails, History of Cedar Cliff Falls (1887 stone mill dam, about 40 feet high)
+  https://www.gcparkstrails.com/history-of-cedar-cliff-falls/
+
+Greene County Parks & Trails, Pollock Works (12-acre plateau; excavations since 1981 led by Robert V. Riordan; five building stages over two centuries)
+  https://www.gcparkstrails.com/pollock-works/
+
+Robert V. Riordan, "Enclosed by Stone," in Hopewell Settlement Patterns, Subsistence, and Symbolic Landscapes, ed. A. Martin Byers and DeeAnne Wymer (University Press of Florida, 2010), pp. 215-229 (trench between the north and central gateways; 1,400 stones; hilltop effigy interpretation)
+
+National Park Service, National Register of Historic Places, Pollock Works (NRIS 72001014, listed February 23 1972) and Williamson Mound State Memorial (NRIS 71000639, listed December 13 1971)
+  https://npgallery.nps.gov/AssetDetail/NRIS/72001014
+  https://npgallery.nps.gov/AssetDetail/NRIS/71000639
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ENGLEWOOD METROPARK (Montgomery County, Ohio)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Miami Conservancy District, Englewood Dam (construction February 1918 to December 1921; 4,716 feet long, 110.5 feet high; 3.5 million cubic yards; 7,930 acres and 312,000 acre-feet at the spillway, 23 miles to Covington)
+  https://mcdwater.org/flood-protection/englewood-dam
+
+Miami Conservancy Bulletin, July 1920 (camp schoolhouse a former summer residence acquired within the retarding basin), August 1920 (829.7 acres reserved at Englewood; 3,500,000 wagon loads of excavation), November 1920 (borrow pit about 3,000 feet to the National Road, roughly 200 acres, 15 to 20 feet deep), April 1922 (about 1,800 feet of the Dayton, Covington and Piqua traction line relocated at the spillway)
+  https://archive.org/details/miamiconservajul1920daytuoft
+  https://archive.org/details/miamiconservaaug1920daytuoft
+  https://archive.org/details/miamiconservanov1920daytuoft
+  https://archive.org/details/miamiconservaapr1922daytuoft
+
+Miami Conservancy District, Building Dams, Building Communities: The Remarkable Life of Miami Conservancy Labor Camps (150 to 300 people per camp; separate facilities for African American employees not well documented)
+  https://www.mcdwater.org/blog/history/lifeatconservancycamps
+
+Miami Conservancy District, Removing Low Dams Improves Rivers (Stillwater low dam removed by Five Rivers MetroParks, September 2009, $1.5 million)
+  https://mcdwater.org/blog/safety/removing-low-dams-improves-rivers
+
+Ohio EPA, Section 319 success story, Stillwater River dam removal (7,000 linear feet of channel restored)
+  https://dam.assets.ohio.gov/image/upload/epa.ohio.gov/Portals/35/tmdl/Implementation/Stillwater_StillwaterDamRemoval.pdf
+
+Five Rivers MetroParks, Englewood MetroPark (1,900 acres; leased 1966, opened April 1 1967; low dam removed 2009, 80 years after it was built)
+  https://www.metroparks.org/places-to-go/englewood/
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 CARTER CAVES STATE RESORT PARK (Carter County, Kentucky)
@@ -1307,8 +1354,7 @@ Prescribed Fire at Oak Openings, Metroparks Toledo
   https://metroparkstoledo.com/preservation/highlights/prescribed-fire/
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-FORD MARSH UNIT, DETROIT RIVER INTERNATIONAL WILDLIFE REFUGE
-(Frenchtown Charter Township, Monroe County, Michigan)
+FORD MARSH UNIT, DETROIT RIVER INTERNATIONAL WILDLIFE REFUGE (Frenchtown Charter Township, Monroe County, Michigan)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 River Raisin National Battlefield Park, National Park Service
   https://www.nps.gov/rira/index.htm

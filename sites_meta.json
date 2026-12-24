@@ -1,4 +1,55 @@
 {
+  "englewood-metropark": {
+    "agency": "Five Rivers MetroParks, on Miami Conservancy District land",
+    "agency_type": "County park",
+    "nations": [
+      "Shawnee",
+      "Myaamia"
+    ],
+    "cultures": [],
+    "nations_nld": [
+      "Osage",
+      "Shawnee",
+      "Kaskaskia",
+      "Myaamia (Miami)"
+    ],
+    "nld_retrieved": "2026-12-15"
+  },
+  "charleston-falls-preserve": {
+    "agency": "Miami County Park District",
+    "agency_type": "County park",
+    "nations": [
+      "Shawnee",
+      "Myaamia"
+    ],
+    "cultures": [],
+    "nations_nld": [
+      "Osage",
+      "Shawnee",
+      "Kaskaskia",
+      "Myaamia (Miami)"
+    ],
+    "nld_retrieved": "2026-12-15"
+  },
+  "indian-mound-reserve": {
+    "agency": "Greene County Parks & Trails",
+    "agency_type": "County park",
+    "nations": [
+      "Shawnee",
+      "Myaamia"
+    ],
+    "cultures": [
+      "Adena",
+      "Hopewell"
+    ],
+    "nations_nld": [
+      "Osage",
+      "Shawnee",
+      "Kaskaskia",
+      "Myaamia (Miami)"
+    ],
+    "nld_retrieved": "2026-12-15"
+  },
   "carter-caves-state-resort-park": {
     "agency": "Kentucky Department of Parks",
     "agency_type": "State park",
@@ -1567,7 +1618,8 @@
     "agency": "Arc of Appalachia Preserve System",
     "agency_type": "Private preserve",
     "nations": [
-      "Shawnee"
+      "Shawnee",
+      "Myaamia"
     ],
     "cultures": [
       "Adena",
@@ -1585,7 +1637,8 @@
     "agency": "Cincinnati Parks",
     "agency_type": "Municipal park",
     "nations": [
-      "Shawnee"
+      "Shawnee",
+      "Myaamia"
     ],
     "cultures": [
       "Fort Ancient culture"
@@ -1658,7 +1711,8 @@
     "agency": "Cincinnati Parks",
     "agency_type": "Municipal park",
     "nations": [
-      "Shawnee"
+      "Shawnee",
+      "Myaamia"
     ],
     "cultures": [
       "Fort Ancient culture"
@@ -1672,10 +1726,11 @@
     "nld_retrieved": "2026-10-14"
   },
   "bender-mountain-nature-preserve": {
-    "agency": "Cincinnati Parks",
-    "agency_type": "Municipal park",
+    "agency": "Western Wildlife Corridor",
+    "agency_type": "Private preserve",
     "nations": [
-      "Shawnee"
+      "Shawnee",
+      "Myaamia"
     ],
     "cultures": [
       "Adena",
